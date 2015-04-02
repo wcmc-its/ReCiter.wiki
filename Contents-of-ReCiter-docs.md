@@ -12,6 +12,6 @@
   <tr>
     <td class="tg-031e">Publications-Administrative-User-Interface.key</td>
     <td class="tg-031e">Paul Albert</td>
-    <td class="tg-031e"></td>
+    <td class="tg-031e">Mockup describing appearance and behavior of user interface to be implemented at Weill Cornell Medical College</td>
   </tr>
 </table>
