@@ -1,4 +1,4 @@
-The following are files that may be obtained by request to Michael Bales, meb7002 AT med DOT cornell DOT edu
+Files not available for download here may be obtained by request to Michael Bales, meb7002 AT med DOT cornell DOT edu
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
