@@ -12,9 +12,19 @@ Files not available for download here may be obtained by request to Michael Bale
     <th class="tg-031e">Description</th>
   </tr>
   <tr>
+    <td class="tg-031e">AcademicDegrees-AuthorDisambiguation.csv</td>
+    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Year of bachelor, masters, and doctoral degrees for WCMC faculty</td>
+  </tr>
+  <tr>
     <td class="tg-031e">BoardCertifications</td>
     <td class="tg-031e">Paul Albert</td>
     <td class="tg-031e">Board Certifications for WCMC faculty</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Journal_similarity_20150420.sql</td>
+    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
   </tr>
   <tr>
     <td class="tg-031e">Original_ReCiter_paper.pdf</td>
