@@ -12,7 +12,7 @@ Files not available for download here may be obtained by request to Michael Bale
     <th class="tg-031e">Description</th>
   </tr>
   <tr>
-    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui04062015cbb901fed087a8091395b71490b848ef">xml.7z</a></td>
+    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui04062015cbb901fed087a8091395b71490b848ef">xml.7z</a>; download available until June 3rd, 2015; afterwards, file to be available on request from Michael Bales</td>
     <td class="tg-031e">1.8 GB zipped, 30.3 GB unzipped</td>
     <td class="tg-031e">XML files corresponding to last name, first initial PubMed queries for full-time WCMC faculty</td>
   </tr>
