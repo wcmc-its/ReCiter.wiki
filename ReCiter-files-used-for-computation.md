@@ -8,37 +8,32 @@ Files not available for download here may be obtained by request to Michael Bale
 <table class="tg">
   <tr>
     <th class="tg-031e">File name</th>
-    <th class="tg-031e">Author</th>
+    <th class="tg-031e">File size</th>
     <th class="tg-031e">Description</th>
   </tr>
   <tr>
-    <td class="tg-031e">AcademicDegrees-AuthorDisambiguation.csv</td>
-    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Academic degrees</td>
+    <td class="tg-031e">66 KB</td>
     <td class="tg-031e">Year of bachelor, masters, and doctoral degrees for WCMC faculty</td>
   </tr>
   <tr>
-    <td class="tg-031e">BoardCertifications</td>
-    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Board certifications</td>
+    <td class="tg-031e">286 KB</td>
     <td class="tg-031e">Board Certifications for WCMC faculty</td>
   </tr>
   <tr>
-    <td class="tg-031e">Journal_similarity_20150420.sql</td>
-    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Journal similarities</td>
+    <td class="tg-031e">316.9 MB</td>
     <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
   </tr>
   <tr>
-    <td class="tg-031e">Original_ReCiter_paper.pdf</td>
-    <td class="tg-031e">Stephen Johnson et. al.</td>
-    <td class="tg-031e">Published manuscript describing the original version of ReCiter, with evaluation results</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">PrincipalInvestigators-PhDandMDPhDstudents.xlsx</td>
-    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Students and mentors</td>
+    <td class="tg-031e">115 KB</td>
     <td class="tg-031e">PhD and MD/PhD students and their mentors</td>
   </tr>
   <tr>
-    <td class="tg-031e">Relationships-2015-01-14.xlsx</td>
-    <td class="tg-031e">Paul Albert</td>
+    <td class="tg-031e">Grants</td>
+    <td class="tg-031e">742 KB</td>
     <td class="tg-031e">Grants and WCMC CWIDs</td>
   </tr>
 </table>
