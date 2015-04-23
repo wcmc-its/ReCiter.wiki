@@ -20,12 +20,12 @@
     <td class="tg-031e">Mockup describing appearance and behavior of user interface to be implemented at Weill Cornell Medical College</td>
   </tr>
 <tr>
-    <td class="tg-031e"><a href="../blob/master/docs/PubMedUML.gif" download>PubMedUML.gif</a></td>
+    <td class="tg-031e"><a href="../blob/master/docs/class%20diagrams/PubMedUML.gif">PubMedUML.gif</a></td>
     <td class="tg-031e">Jie Lin</td>
     <td class="tg-031e">Class diagram for PubMed XML data</td>
   </tr>
 <tr>
-    <td class="tg-031e"><a href="../blob/master/docs/ReCiterUML.gif" download>ReCiterUML.gif</a></td>
+    <td class="tg-031e"><a href="../blob/master/docs/class%20diagrams/ReCiterUML.gif">ReCiterUML.gif</a></td>
     <td class="tg-031e">Jie Lin</td>
     <td class="tg-031e">Class diagram for Reciter</td>
   </tr>
