@@ -47,7 +47,7 @@ public class PubMedXmlFetcherExample {
 }
 ```
 Supply the arguments in the Eclipse workspace as follows:
-
+![ReCiter run configurations in Eclipse](https://github.com/wcmc-its/ReCiter/blob/master/img/run_config.jpg)
 Run the the supplied code above with the arguments. In this case we can see that the execution time was around seven seconds.
 
 Now we should be able to see the xml files in the directory <i><b>data/xml/paa2013</b></i>. The file name should be <i>"paa2013_0.xml"</i>. I will explain why the underscore part in a bit. The following screen snippet should show you where to find this file:
