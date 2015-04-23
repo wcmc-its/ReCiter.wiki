@@ -25,7 +25,7 @@ The query method works as follows:
 
 The example code belows shows the first part <b>Search ("Albert", "P", paa2013)</b>:
 
-public class PubMedXmlFetcherExample {<br>
+```public class PubMedXmlFetcherExample {<br>
     public static void main(String[] args) throws MalformedURLException, IOException, SAXException, ParserConfigurationException {<br>
         if (args.length != 3) {<br>
             System.out.println("Please enter last name, first initial, and cwid");<br>
@@ -42,7 +42,7 @@ public class PubMedXmlFetcherExample {<br>
         }<br>
     }<br>
 }<br>
-
+```
 Supply the arguments in the Eclipse workspace as follows:
 
 Run the the supplied code above with the arguments. In this case we can see that the execution time was around seven seconds.
@@ -69,7 +69,7 @@ Now we can get into the question of what happens when a query returns more than 
 
 The time to retrieve will depend on the network speed. I was able to retrieve all 70,294 publications in under 10 minutes. Of course, one can parallelize these steps to make it faster, but it's currently not implemented.
 
-public class ScopusXmlFetcherExample {<br>
+```public class ScopusXmlFetcherExample {<br>
     public static void main(String[] args) {<br>
         if (args.length != 3) {<br>
             System.out.println("Please enter last name, first initial, and cwid");<br>
@@ -85,7 +85,7 @@ public class ScopusXmlFetcherExample {<br>
             System.out.println("Total fetch time: " + elapsedTime + " ms.");<br>
         }<br>
     }<br>
-}<br>
+}<br>```
 
 ### Scopus
 
