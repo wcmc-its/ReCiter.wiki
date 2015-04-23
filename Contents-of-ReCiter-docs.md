@@ -15,17 +15,17 @@
     <td class="tg-031e">Scholarly manuscript evaluating performance of first version of ReCiter</td>
   </tr>
   <tr>
-    <td class="tg-031e">Publications-Administrative-User-Interface.key</td>
+    <td class="tg-031e"><a href="../blob/master/docs/Publications-Administrative-User-Interface.key">Publications-Administrative-User-Interface.key</a></td>
     <td class="tg-031e">Paul Albert</td>
     <td class="tg-031e">Mockup describing appearance and behavior of user interface to be implemented at Weill Cornell Medical College</td>
   </tr>
 <tr>
-    <td class="tg-031e">PubMedUML.gif</td>
+    <td class="tg-031e"><a href="../blob/master/docs/PubMedUML.gif>PubMedUML.gif</a></td>
     <td class="tg-031e">Jie Lin</td>
     <td class="tg-031e">Class diagram for PubMed XML data</td>
   </tr>
 <tr>
-    <td class="tg-031e">ReCiterUML.gif</td>
+    <td class="tg-031e"><a href="../blob/master/docs/ReCiterUML.gif>ReCiterUML.gif</a></td>
     <td class="tg-031e">Jie Lin</td>
     <td class="tg-031e">Class diagram for Reciter</td>
   </tr>
