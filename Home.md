@@ -25,23 +25,23 @@ The query method works as follows:
 
 The example code belows shows the first part <b>Search ("Albert", "P", paa2013)</b>:
 
-public class PubMedXmlFetcherExample {
-    public static void main(String[] args) throws MalformedURLException, IOException, SAXException, ParserConfigurationException {
-        if (args.length != 3) {
-            System.out.println("Please enter last name, first initial, and cwid");
-        } else {
-            String lastName = args[0];
-            String firstInitial = args[1];
-            String cwid = args[2];
-            PubmedXmlFetcher fetcher = new PubmedXmlFetcher();
-            long startTime = System.currentTimeMillis();
-            fetcher.fetch(lastName, firstInitial, cwid); // should store xml for this person.
-            long stopTime = System.currentTimeMillis();
-            long elapsedTime = stopTime - startTime;
-            System.out.println("Total fetch time: " + elapsedTime + " ms.");
-        }
-    }
-}
+public class PubMedXmlFetcherExample {<br>
+    public static void main(String[] args) throws MalformedURLException, IOException, SAXException, ParserConfigurationException {<br>
+        if (args.length != 3) {<br>
+            System.out.println("Please enter last name, first initial, and cwid");<br>
+        } else {<br>
+            String lastName = args[0];<br>
+            String firstInitial = args[1];<br>
+            String cwid = args[2];<br>
+            PubmedXmlFetcher fetcher = new PubmedXmlFetcher();<br>
+            long startTime = System.currentTimeMillis();<br>
+            fetcher.fetch(lastName, firstInitial, cwid); // should store xml for this person.<br>
+            long stopTime = System.currentTimeMillis();<br>
+            long elapsedTime = stopTime - startTime;<br>
+            System.out.println("Total fetch time: " + elapsedTime + " ms.");<br>
+        }<br>
+    }<br>
+}<br>
 
 Supply the arguments in the Eclipse workspace as follows:
 
@@ -69,23 +69,23 @@ Now we can get into the question of what happens when a query returns more than 
 
 The time to retrieve will depend on the network speed. I was able to retrieve all 70,294 publications in under 10 minutes. Of course, one can parallelize these steps to make it faster, but it's currently not implemented.
 
-public class ScopusXmlFetcherExample {
-    public static void main(String[] args) {
-        if (args.length != 3) {
-            System.out.println("Please enter last name, first initial, and cwid");
-        } else {
-            String lastName = args[0];
-            String firstInitial = args[1];
-            String cwid = args[2];
-            ScopusXmlFetcher fetcher = new ScopusXmlFetcher();
-            long startTime = System.currentTimeMillis();
-            fetcher.fetch(lastName, firstInitial, cwid);
-            long stopTime = System.currentTimeMillis();
-            long elapsedTime = stopTime - startTime;
-            System.out.println("Total fetch time: " + elapsedTime + " ms.");
-        }
-    }
-}
+public class ScopusXmlFetcherExample {<br>
+    public static void main(String[] args) {<br>
+        if (args.length != 3) {<br>
+            System.out.println("Please enter last name, first initial, and cwid");<br>
+        } else {<br>
+            String lastName = args[0];<br>
+            String firstInitial = args[1];<br>
+            String cwid = args[2];<br>
+            ScopusXmlFetcher fetcher = new ScopusXmlFetcher();<br>
+            long startTime = System.currentTimeMillis();<br>
+            fetcher.fetch(lastName, firstInitial, cwid);<br>
+            long stopTime = System.currentTimeMillis();<br>
+            long elapsedTime = stopTime - startTime;<br>
+            System.out.println("Total fetch time: " + elapsedTime + " ms.");<br>
+        }<br>
+    }<br>
+}<br>
 
 ### Scopus
 
