@@ -9,6 +9,11 @@
     <th class="tg-031e">Author</th>
     <th class="tg-031e">Description</th>
   </tr>
+<tr>
+    <td class="tg-031e"><a href="../blob/master/docs/Original_ReCiter_paper.pdf">Original_ReCiter_paper.pdf</a></td>
+    <td class="tg-031e">Stephen B. Johnson et al.</td>
+    <td class="tg-031e">Scholarly manuscript evaluating performance of first version of ReCiter</td>
+  </tr>
   <tr>
     <td class="tg-031e">Publications-Administrative-User-Interface.key</td>
     <td class="tg-031e">Paul Albert</td>
