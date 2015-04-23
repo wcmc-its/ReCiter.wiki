@@ -17,7 +17,7 @@ Files not available for download here may be obtained by request to Michael Bale
     <td class="tg-031e">Year of bachelor, masters, and doctoral degrees for WCMC faculty</td>
   </tr>
   <tr>
-    <td class="tg-031e"><a href="../blob/master/docs/BoardCertificationsWCMC">Board certifications</a></td>
+    <td class="tg-031e"><a href="../blob/master/docs/BoardCertificationsWCMC.xls">Board certifications</a></td>
     <td class="tg-031e">286 KB</td>
     <td class="tg-031e">Board Certifications for WCMC faculty</td>
   </tr>
