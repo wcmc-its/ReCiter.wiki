@@ -66,6 +66,8 @@ The PubMed retrieval works in two steps. The first step relies on the ESearch qu
 
 Putting this into your browser should produce something similar to the following (your webenv value is probably different):
 
+![XML files in Eclipse](https://github.com/wcmc-its/ReCiter/blob/master/img/xml_url.png)
+
 Now we can use this webenv value (NCID_1_2018526_130.14.22.215_9001_1425247118_1494784469_0MetA0_S_MegaStore_F_1) to retrieve our desired XML contents for the "Kukafka, R."
 
 <a href="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?retmode=xml&db=pubmed&retstart=retstart&retmax=retmax&query_key=1&WebEnv=webenv">http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?retmode=xml&db=pubmed&retstart=retstart&retmax=retmax&query_key=1&WebEnv=webenv</a>
@@ -73,6 +75,8 @@ Now we can use this webenv value (NCID_1_2018526_130.14.22.215_9001_1425247118_1
 You should replace the value "retstart=retstart" which is the starting UID (unique PubMed id for a publication) with some sensible value (for example 1) and "retmax=retmax" (maximum number of retrieved UIDs) with some value that's suitable (ie: doesn't crash your browser). A value of 100 is fine although PubMed's maximum value for retmax is 10,000. You can try to load 10,000 publications into your browser, but most of the time it won't work.
 
 Now we can get into the question of what happens when a query returns more than 10,000 records. For example, we might be interested in retrieving the XML contents for Yi Wang with this query "Wang Y[au]." As of the time of this writing, the number of publications is 70294 which is a lot of publications! In this case, we will retrieve all these publications 10,000 at a time. This explains the underscore part in the xml file names. For example, the xml files for Wang Y[au] will look like this:
+
+![Appearance of XML files in Eclipse](https://github.com/wcmc-its/ReCiter/blob/master/img/xml_files_downloaded.png)
 
 The time to retrieve will depend on the network speed. I was able to retrieve all 70,294 publications in under 10 minutes. Of course, one can parallelize these steps to make it faster, but it's currently not implemented.
 
