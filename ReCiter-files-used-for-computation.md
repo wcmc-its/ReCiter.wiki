@@ -12,12 +12,12 @@ Files not available for download here may be obtained by request to Michael Bale
     <th class="tg-031e">Description</th>
   </tr>
   <tr>
-    <td class="tg-031e">Academic degrees</td>
+    <td class="tg-031e"><a href="../blob/master/docs/AcademicDegreesWCMC.csv">Academic degrees</a></td>
     <td class="tg-031e">66 KB</td>
     <td class="tg-031e">Year of bachelor, masters, and doctoral degrees for WCMC faculty</td>
   </tr>
   <tr>
-    <td class="tg-031e">Board certifications</td>
+    <td class="tg-031e"><a href="../blob/master/docs/BoardCertificationsWCMC">Board certifications</a></td>
     <td class="tg-031e">286 KB</td>
     <td class="tg-031e">Board Certifications for WCMC faculty</td>
   </tr>
