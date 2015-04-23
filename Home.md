@@ -25,6 +25,24 @@ The query method works as follows:
 
 The example code belows shows the first part <b>Search ("Albert", "P", paa2013)</b>:
 
+public class PubMedXmlFetcherExample {
+    public static void main(String[] args) throws MalformedURLException, IOException, SAXException, ParserConfigurationException {
+        if (args.length != 3) {
+            System.out.println("Please enter last name, first initial, and cwid");
+        } else {
+            String lastName = args[0];
+            String firstInitial = args[1];
+            String cwid = args[2];
+            PubmedXmlFetcher fetcher = new PubmedXmlFetcher();
+            long startTime = System.currentTimeMillis();
+            fetcher.fetch(lastName, firstInitial, cwid); // should store xml for this person.
+            long stopTime = System.currentTimeMillis();
+            long elapsedTime = stopTime - startTime;
+            System.out.println("Total fetch time: " + elapsedTime + " ms.");
+        }
+    }
+}
+
 Supply the arguments in the Eclipse workspace as follows:
 
 Run the the supplied code above with the arguments. In this case we can see that the execution time was around seven seconds.
@@ -50,6 +68,24 @@ You should replace the value "retstart=retstart" which is the starting UID (uniq
 Now we can get into the question of what happens when a query returns more than 10,000 records. For example, we might be interested in retrieving the XML contents for Yi Wang with this query "Wang Y[au]." As of the time of this writing, the number of publications is 70294 which is a lot of publications! In this case, we will retrieve all these publications 10,000 at a time. This explains the underscore part in the xml file names. For example, the xml files for Wang Y[au] will look like this:
 
 The time to retrieve will depend on the network speed. I was able to retrieve all 70,294 publications in under 10 minutes. Of course, one can parallelize these steps to make it faster, but it's currently not implemented.
+
+public class ScopusXmlFetcherExample {
+    public static void main(String[] args) {
+        if (args.length != 3) {
+            System.out.println("Please enter last name, first initial, and cwid");
+        } else {
+            String lastName = args[0];
+            String firstInitial = args[1];
+            String cwid = args[2];
+            ScopusXmlFetcher fetcher = new ScopusXmlFetcher();
+            long startTime = System.currentTimeMillis();
+            fetcher.fetch(lastName, firstInitial, cwid);
+            long stopTime = System.currentTimeMillis();
+            long elapsedTime = stopTime - startTime;
+            System.out.println("Total fetch time: " + elapsedTime + " ms.");
+        }
+    }
+}
 
 ### Scopus
 
