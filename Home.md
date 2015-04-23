@@ -23,7 +23,7 @@ The source files inside the package <b><i>main.pubmed.parser</b></i> handles the
 
 The query method works as follows:
 
-![eFetch process](../../img/eFetch.png)
+![eFetch process](../img/eFetch.png)
 
 The example code belows shows the first part <b>Search ("Albert", "P", paa2013)</b>:
 
