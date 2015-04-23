@@ -29,6 +29,31 @@ Supply the arguments in the Eclipse workspace as follows:
 
 Run the the supplied code above with the arguments. In this case we can see that the execution time was around seven seconds.
 
+Now we should be able to see the xml files in the directory <i><b>data/xml/paa2013</b></i>. The file name should be <i>"paa2013_0.xml"</i>. I will explain why the underscore part in a bit. The following screen snippet should show you where to find this file:
+
+That's it!
+
+Now we will get into the gritty details of the retrieval process.
+
+The PubMed retrieval works in two steps. The first step relies on the ESearch query. The ESearch query returns a webenv (which is a unique id that PubMed gives you so that you can retrieve your xml files) See this link for more information on PubMed query formats: http://www.ncbi.nlm.nih.gov/books/NBK25499/. An example ESearch query is the following:
+
+<a href="http://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=1&usehistory=y&term=Kukafka%20R[au]">http://www.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmax=1&usehistory=y&term=Kukafka%20R[au]</a>
+
+Putting this into your browser should produce something similar to the following (your webenv value is probably different):
+
+Now we can use this webenv value (NCID_1_2018526_130.14.22.215_9001_1425247118_1494784469_0MetA0_S_MegaStore_F_1) to retrieve our desired XML contents for the "Kukafka, R."
+
+<a href="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?retmode=xml&db=pubmed&retstart=retstart&retmax=retmax&query_key=1&WebEnv=webenv">http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?retmode=xml&db=pubmed&retstart=retstart&retmax=retmax&query_key=1&WebEnv=webenv</a>
+
+You should replace the value "retstart=retstart" which is the starting UID (unique PubMed id for a publication) with some sensible value (for example 1) and "retmax=retmax" (maximum number of retrieved UIDs) with some value that's suitable (ie: doesn't crash your browser). A value of 100 is fine although PubMed's maximum value for retmax is 10,000. You can try to load 10,000 publications into your browser, but most of the time it won't work.
+
+Now we can get into the question of what happens when a query returns more than 10,000 records. For example, we might be interested in retrieving the XML contents for Yi Wang with this query "Wang Y[au]." As of the time of this writing, the number of publications is 70294 which is a lot of publications! In this case, we will retrieve all these publications 10,000 at a time. This explains the underscore part in the xml file names. For example, the xml files for Wang Y[au] will look like this:
+
+The time to retrieve will depend on the network speed. I was able to retrieve all 70,294 publications in under 10 minutes. Of course, one can parallelize these steps to make it faster, but it's currently not implemented.
+
+### Scopus
+
+The code for Scopus currently only fetches affiliation information by PMID. An example of Scopus fetching the affiliation is the following. The data fetched by Scopus is stored in data/scopus.
 
 ## Random forest classifier
 Random forest classifier consists of multiple decision trees. The output from each of these decision trees are tallied and the outcome is the majority vote of the list of outputs. More information can be found on the <a href="http://en.wikipedia.org/wiki/Random_forest">random forest page in wikipedia</a>. In the ReCiter case, each cwid (researcher) can have its own random forest classifier. The data consists of publications retrieved using "last name, first initial" query from PubMed. A list of gold standard pmids are also known for this researcher. The data is split into training and testing. The positive examples consist of researcher's publications. The decision trees can select important terms within a corpus of terms in training data that clearly identifies positive correlation. The use case of this classifier is to classify any future publications.
