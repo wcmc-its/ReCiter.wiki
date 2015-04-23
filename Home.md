@@ -103,5 +103,94 @@ public class ScopusXmlFetcherExample {
 
 The code for Scopus currently only fetches affiliation information by PMID. An example of Scopus fetching the affiliation is the following. The data fetched by Scopus is stored in data/scopus.
 
+## ReCiter algorithm
+
+The file <i>ReCiterExample.java</i> provides an example of how the code the set up and run. The file <i>config.properties</i> provides a list of configuration settings.
+
+<i>config.properties</i>:
+
+1. <i>cwid</i>: cwid of the person
+2. <i>firstName</i>: first name of the person
+3. <i>middleName</i>: middle name of the person
+4. <i>lastName</i>: last name of the person
+5. <i>authorAffiliation</i>: author affiliation of the person
+6. <i>authorDepartment</i>: department which the person is associated (not currently used in code)
+7. <i>performRetrievePublication</i>: true if user would like to retrieve the publications for the user
+8. <i>performRetreiveScopus</i>: true if the user would like to retrieve the Scopus publications
+9. <i>useStemming</i>: true if the user would like to use stemming
+
+The ReCiter algorithm uses Lucene for indexing the fields.
+
+It uses the following function to index a particular Lucene document.
+
+```
+public void index(Document document) throws IOException {
+    luceneIndexWriter.addDocument(document);
+}
+```
+Now we can use a Lucene IndexReader to read out the relevant information for a given article.
+
+### Lucene IndexReader
+
+```
+public DocumentVector[] getDocumentVectors(IndexReader indexReader, int documentID, DocumentTerms documentTerms) throws IOException {
+         
+        DocumentVector[] docVectorArray = new DocumentVector[4];
+         
+        int maxDocs = indexReader.maxDoc();
+         
+        docVectorArray[0] = createDocumentVector(
+                indexReader.getTermVector(documentID, DocumentVectorEnum.AFFILIATIONS.name()), 
+                documentID, DocumentVectorEnum.AFFILIATIONS, documentTerms, maxDocs);
+         
+        docVectorArray[1] = createDocumentVector(
+                indexReader.getTermVector(documentID, DocumentVectorEnum.ARTICLE_TITLE.name()), 
+                documentID, DocumentVectorEnum.ARTICLE_TITLE, documentTerms, maxDocs);
+         
+        docVectorArray[2] = createDocumentVector(
+                indexReader.getTermVector(documentID, DocumentVectorEnum.JOURNAL_TITLE.name()),
+                documentID, DocumentVectorEnum.JOURNAL_TITLE, documentTerms, maxDocs);
+         
+        docVectorArray[3] = createDocumentVector(
+                indexReader.getTermVector(documentID, DocumentVectorEnum.KEYWORDS.name()), 
+                documentID, DocumentVectorEnum.KEYWORDS, documentTerms, maxDocs);
+         
+        return docVectorArray;
+    }
+```
+Algorithm: The algorithm uses the object ReCiterCluster to represent a cluster of articles. The class ReCiterClusterer performs the clustering on these articles:
+
+### ReCiterCluster
+```
+public class ReCiterCluster {
+    private final int clusterID;
+    private List<ReCiterArticle> articleCluster;
+    ...
+}
+```
+
+The following function iterates through each article and tries to assign this article to a cluster.
+
+```
+public void cluster(List<ReCiterArticle> articleList, ReCiterAuthor targetAuthor) {
+    ReCiterArticle first = articleList.get(0);
+    ReCiterCluster firstCluster = new ReCiterCluster();
+    firstCluster.add(first);
+    finalCluster.put(firstCluster.getClusterID(), firstCluster);
+    for (int i = 1; i < articleList.size(); i++) {
+        ReCiterArticle article = articleList.get(i);
+        int selection = selectCandidateCluster(article, targetAuthor);
+        if (selection == -1) {
+            // create its own cluster.
+            ReCiterCluster newCluster = new ReCiterCluster();
+            newCluster.add(article);
+            finalCluster.put(newCluster.getClusterID(), newCluster);
+        } else {
+            finalCluster.get(selection).add(article);
+        }
+    }
+}
+```
+
 ## Random forest classifier
 Random forest classifier consists of multiple decision trees. The output from each of these decision trees are tallied and the outcome is the majority vote of the list of outputs. More information can be found on the <a href="http://en.wikipedia.org/wiki/Random_forest">random forest page in wikipedia</a>. In the ReCiter case, each cwid (researcher) can have its own random forest classifier. The data consists of publications retrieved using "last name, first initial" query from PubMed. A list of gold standard pmids are also known for this researcher. The data is split into training and testing. The positive examples consist of researcher's publications. The decision trees can select important terms within a corpus of terms in training data that clearly identifies positive correlation. The use case of this classifier is to classify any future publications.
