@@ -6,6 +6,7 @@ When <a href="../docs/Data_flow_ReCiter.pptx" download>implemented at WCMC</a>, 
 
 ## Pseudocode
 Target individuals are extracted from institutional databases. For each target from a given list, publications are retrieved from a given publication source, sorted and partitioned into groups with different purported authorship. The publications ultimately assigned to each target individual are contained in the attribution group that best matches the characteristics of the target.
+
 1. Append publication data from scholarly databases (Scopus and Medline) to local institutional database
 2. Select target individuals from local database with accompanying descriptive information. 
 3. Identify articles for each target individual:
