@@ -2,10 +2,10 @@ Welcome to the ReCiter wiki!
 
 The original vision for ReCiter is at _[Original vision](original-vision)_. Details on the plan for implementing ReCiter at WCMC are at _[Implementation of ReCiter at WCMC](Implementation-of-ReCiter-at-WCMC)_.
 
-A walkthrough of how ReCiter operates, including pseudocode, is provided at _Technical walkthrough_.
+A walkthrough of how ReCiter operates, including pseudocode, is provided at _[Technical walkthrough](Technical-walkthrough)_.
 
-_Downloads and additional documentation_ provides details on files that are required when developing specific functions within ReCiter. Links to the relevant issue(s) are provided.
+[_Downloads and additional documentation_](_Downloads-and-additional-documentation_) provides details on files that are required when developing specific functions within ReCiter. Links to the relevant issue(s) are provided.
 
-_Error analysis_ provides background on the process of enumerating and documenting errors in ReCiter output, and describes a strategy of improving system performance by identifying and acting on the most common types of errors. A record of ReCiter's overall performance when run against the reference standard is at _Log of performance_. As of April 2015, we have begun investigating the use of various _Machine learning approaches_ to improve overall performance.
+[Error analysis](Error-analysis) provides background on the process of enumerating and documenting errors in ReCiter output, and describes a strategy of improving system performance by identifying and acting on the most common types of errors. A record of ReCiter's overall performance when run against the reference standard is at _[Log of performance](Log-of-performance)_. As of April 2015, we have begun investigating the use of various _[Machine learning approaches](Machine-learning-approaches)_ to improve overall performance.
 
-_Archived and completed issues_ is a list of issues, for reference, that were addressed before ReCiter was moved to GitHub in April 2015.
+_[Archived and completed issues](Archived-and-completed-issues)_ is a list of issues, for reference, that were addressed before ReCiter was moved to GitHub in April 2015.
