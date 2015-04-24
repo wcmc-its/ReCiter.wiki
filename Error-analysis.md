@@ -14,11 +14,52 @@ Errors fit into two main categories, problems with ReCiter and problems with the
 
 ## Error analysis spreadsheet
 A spreadsheet is used to record the findings of the error analysis. As of April 2015 the .csv file was formatted as follows:
-| Similarity Threshold | Article ID | Title | Journal | Authors | Affiliations | Keywords | Cluster to which the article was assigned | Number of articles in the selected cluster | Cluster ultimately selected in Phase 2 matching | Status of ReCiter's determination for this article with respect to reference standard |
-|----------------------|------------|-------------------------------------------------------------------------------------------------|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|--------------------------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------|
-| 0.3 | 16865647 | Genotype-phenotype correlations in Hungarian patients with hereditary medullary thyroid cancer. | Wiener klinische Wochenschrift | Attila Patocs, Izabella Klein, Aniko Szilvasi, Peter Gergics, Miklos Toth, Zsuzsa Valkusz, Erzsebet Forizs, Peter Igaz, Yousuf Al-farhat, Attila Tordai, Andras Varadi, Karoly Racz, Olga Esik, | 2nd Department of Medicine, Faculty of Medicine, Semmelweis University, Szentkiralyi u. 46, 1088 Budapest, Hungary., | Adolescent,Adult,Aged,DNA Mutational Analysis,Female,Genetic Predisposition to Disease,Genetic Testing,Genotype,Heterozygote,Humans,Hungary,Incidence,Male,Middle Aged,Multiple Endocrine Neoplasia Type 2a,Pedigree,Phenotype,Polymorphism, Genetic,Risk Assessment,Risk Factors,Statistics as Topic,Thyroid Neoplasms,Tumor Markers, Biological, | 1 | 172 | No | True Negative |
-| 0.3 | 24292233 | Maternal hematopoietic TNF, via milk chemokines, programs hippocampal development and memory. | Nature neuroscience | Bingfang Liu, Bojana Zupan, Emma Laird, Shifra Klein, Georgia Gleason, Marjan Bozinoski, Judit Gal toth, Miklos Toth, | Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., 1] Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA. [2], Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., The Rockefeller University, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA. | Analysis of Variance,Animals,Animals, Newborn,Animals, Suckling,Cytokines,Female,Glial Fibrillary Acidic Protein,Green Fluorescent Proteins,Hippocampus,Male,Maze Learning,Memory,Mice,Mice, Inbred C57BL,Mice, Transgenic,Milk,Mutation,Nestin,Pregnancy,RNA, Messenger,SOXB1 Transcription Factors,Silver Staining,T-Box Domain Proteins,Tumor Necrosis Factor-alpha, | 2 | 33 | Yes | True Positive |
-
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">Similarity Threshold</th>
+    <th class="tg-031e">Article ID</th>
+    <th class="tg-031e">Title</th>
+    <th class="tg-031e">Journal</th>
+    <th class="tg-031e">Authors</th>
+    <th class="tg-031e">Affiliations</th>
+    <th class="tg-031e">Keywords</th>
+    <th class="tg-031e">Cluster to which the article was assigned</th>
+    <th class="tg-031e">Number of articles in the selected cluster</th>
+    <th class="tg-031e">Cluster ultimately selected in Phase 2 matching</th>
+    <th class="tg-031e">Status of ReCiter's determination for this article with respect to reference standard</th>
+  </tr>
+  <tr>
+    <td class="tg-031e">0.3</td>
+    <td class="tg-031e">16865647</td>
+    <td class="tg-031e">Genotype-phenotype correlations in Hungarian patients with hereditary medullary thyroid cancer.</td>
+    <td class="tg-031e">Wiener klinische Wochenschrift</td>
+    <td class="tg-031e">Attila Patocs, Izabella Klein, Aniko Szilvasi, Peter Gergics, Miklos Toth, Zsuzsa Valkusz, Erzsebet Forizs, Peter Igaz, Yousuf Al-farhat, Attila Tordai, Andras Varadi, Karoly Racz, Olga Esik,</td>
+    <td class="tg-031e">2nd Department of Medicine, Faculty of Medicine, Semmelweis University, Szentkiralyi u. 46, 1088 Budapest, Hungary.,</td>
+    <td class="tg-031e">Adolescent,Adult,Aged,DNA Mutational Analysis,Female,Genetic Predisposition to Disease,Genetic Testing,Genotype,Heterozygote,Humans,Hungary,Incidence,Male,Middle Aged,Multiple Endocrine Neoplasia Type 2a,Pedigree,Phenotype,Polymorphism, Genetic,Risk Assessment,Risk Factors,Statistics as Topic,Thyroid Neoplasms,Tumor Markers, Biological,</td>
+    <td class="tg-031e">1</td>
+    <td class="tg-031e">172</td>
+    <td class="tg-031e">No</td>
+    <td class="tg-031e">True Negative</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">0.3</td>
+    <td class="tg-031e">24292233</td>
+    <td class="tg-031e">Maternal hematopoietic TNF, via milk chemokines, programs hippocampal development and memory.</td>
+    <td class="tg-031e">Nature neuroscience</td>
+    <td class="tg-031e">Bingfang Liu, Bojana Zupan, Emma Laird, Shifra Klein, Georgia Gleason, Marjan Bozinoski, Judit Gal toth, Miklos Toth,</td>
+    <td class="tg-031e">Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., 1] Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA. [2], Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., The Rockefeller University, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA.</td>
+    <td class="tg-031e">Analysis of Variance,Animals,Animals, Newborn,Animals, Suckling,Cytokines,Female,Glial Fibrillary Acidic Protein,Green Fluorescent Proteins,Hippocampus,Male,Maze Learning,Memory,Mice,Mice, Inbred C57BL,Mice, Transgenic,Milk,Mutation,Nestin,Pregnancy,RNA, Messenger,SOXB1 Transcription Factors,Silver Staining,T-Box Domain Proteins,Tumor Necrosis Factor-alpha,</td>
+    <td class="tg-031e">2</td>
+    <td class="tg-031e">33</td>
+    <td class="tg-031e">Yes</td>
+    <td class="tg-031e">True Positive</td>
+  </tr>
+</table>
 ## Protocol
 1. Obtain list of names and known publications (reference standard) and error analysis spreadsheet.
 2. Run ReCiter with verbose output indicating which publications are assigned to the author.
