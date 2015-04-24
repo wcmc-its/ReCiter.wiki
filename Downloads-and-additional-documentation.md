@@ -6,7 +6,7 @@
 
 ## Downloads
 
-Files not available for download here may be obtained by request to Michael Bales, meb7002 AT med DOT cornell DOT edu
+This is a list of files that may be required for developing specific functionality in ReCiter. Some files are planned but not yet available as of April 2015; some are available for download at the links below. Files not available for download here may be obtained by request to Michael Bales, meb7002 AT med DOT cornell DOT edu
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
@@ -35,14 +35,33 @@ Files not available for download here may be obtained by request to Michael Bale
     <td class="tg-031e">Board Certifications for WCMC faculty</td>
   </tr>
   <tr>
+    <td class="tg-031e">Confirmed published paper</td>
+    <td class="tg-031e">N/A; file is planned but does not yet exist</td>
+    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship</td>
+  <tr>
+  <tr>
+    <td class="tg-031e">Departments</td>
+    <td class="tg-031e">N/A; file is planned but does not yet exist</td>
+    <td class="tg-031e">Current and past primary and secondary departmental affiliations for full-time WCMC faculty</td>
+  <tr>
+  <tr>
+    <td class="tg-031e">Institutional affiliations</td>
+    <td class="tg-031e">N/A; file is planned but does not yet exist</td>
+    <td class="tg-031e">Current and past institutional affiliations for full-time WCMC faculty</td>
+  <tr>
     <td class="tg-031e">Journal similarities</td>
     <td class="tg-031e">316.9 MB</td>
     <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
   </tr>
   <tr>
-    <td class="tg-031e">Students and mentors</td>
-    <td class="tg-031e">115 KB</td>
-    <td class="tg-031e">PhD and MD/PhD students and their mentors</td>
+    <td class="tg-031e">Journal similarities</td>
+    <td class="tg-031e">316.9 MB</td>
+    <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">Name variants</td>
+    <td class="tg-031e">N/A; file is planned but does not yet exist</td>
+    <td class="tg-031e">Delimited name variant list for full-time WCMC faculty; for example Kuo Wen-Ting; Kuo W; Kuo WT</td>
   </tr>
   <tr>
     <td class="tg-031e">Grants</td>
