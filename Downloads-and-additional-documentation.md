@@ -37,7 +37,7 @@ This is a list of files that may be required for developing specific functionali
   <tr>
     <td class="tg-031e">Confirmed published paper</td>
     <td class="tg-031e">N/A; planned</td>
-    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship; see issues<a href="../issues/35">35</a> and <a href="../issues/36">36</a></td>
+    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship; see issues <a href="../issues/35">35</a> and <a href="../issues/36">36</a></td>
   <tr>
   <tr>
     <td class="tg-031e">Departments</td>
@@ -51,7 +51,7 @@ This is a list of files that may be required for developing specific functionali
   <tr>
     <td class="tg-031e">Journal similarities</td>
     <td class="tg-031e">316.9 MB</td>
-    <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
+    <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms; see issue <a href="../issues/21">21</a></td>
   </tr>
   <tr>
     <td class="tg-031e">Name variants</td>
