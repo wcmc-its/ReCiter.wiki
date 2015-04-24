@@ -6,6 +6,6 @@ A walkthrough of how ReCiter operates, including pseudocode, is provided at _Tec
 
 _Downloads and additional documentation_ provides details on files that are required when developing specific functions within ReCiter. Links to the relevant issue(s) are provided.
 
-_Error analysis_ provides background on the process of enumerating and documenting errors in ReCiter output, and describes a strategy of improving system performance by identifying and acting on the most common types of errors. A record of ReCiter's overall performance when run against the reference standard is at _Log of performance_.
+_Error analysis_ provides background on the process of enumerating and documenting errors in ReCiter output, and describes a strategy of improving system performance by identifying and acting on the most common types of errors. A record of ReCiter's overall performance when run against the reference standard is at _Log of performance_. As of April 2015, we have begun investigating the use of various _Machine learning approaches_ to improve overall performance.
 
 _Archived and completed issues_ is a list of issues, for reference, that were addressed before ReCiter was moved to GitHub in April 2015.
