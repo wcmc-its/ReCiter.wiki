@@ -27,12 +27,12 @@ This is a list of files that may be required for developing specific functionali
   <tr>
     <td class="tg-031e"><a href="../blob/master/docs/AcademicDegreesWCMC.csv">Academic degrees</a></td>
     <td class="tg-031e">66 KB</td>
-    <td class="tg-031e">Year of bachelor, masters, and doctoral degrees for WCMC faculty</td>
+    <td class="tg-031e">Year of bachelor, masters, and doctoral degrees for WCMC faculty; see issue <a href="../issues/40">40</a></td>
   </tr>
   <tr>
     <td class="tg-031e"><a href="../blob/master/docs/BoardCertificationsWCMC.xls">Board certifications</a></td>
     <td class="tg-031e">286 KB</td>
-    <td class="tg-031e">Board Certifications for WCMC faculty</td>
+    <td class="tg-031e">Board Certifications for WCMC faculty; see issue <a href="../issues/45">45</a></td>
   </tr>
   <tr>
     <td class="tg-031e">Confirmed published paper</td>
@@ -42,12 +42,12 @@ This is a list of files that may be required for developing specific functionali
   <tr>
     <td class="tg-031e">Departments</td>
     <td class="tg-031e">N/A; planned</td>
-    <td class="tg-031e">Current and past primary and secondary departmental affiliations for full-time WCMC faculty</td>
+    <td class="tg-031e">Current and past primary and secondary departmental affiliations for full-time WCMC faculty; see issue <a href="../issues/46">46</a></td>
   <tr>
   <tr>
     <td class="tg-031e">Institutional affiliations</td>
     <td class="tg-031e">N/A; planned</td>
-    <td class="tg-031e">Current and past institutional affiliations for full-time WCMC faculty</td>
+    <td class="tg-031e">Current and past institutional affiliations for full-time WCMC faculty; see issue <a href="../issues/47">47</a></td>
   <tr>
     <td class="tg-031e">Journal similarities</td>
     <td class="tg-031e">316.9 MB</td>
@@ -56,12 +56,12 @@ This is a list of files that may be required for developing specific functionali
   <tr>
     <td class="tg-031e">Name variants</td>
     <td class="tg-031e">N/A; planned</td>
-    <td class="tg-031e">Delimited name variant list for full-time WCMC faculty; for example Kuo Wen-Ting; Kuo W; Kuo WT</td>
+    <td class="tg-031e">Delimited name variant list for full-time WCMC faculty; for example Kuo Wen-Ting; Kuo W; Kuo WT; see issue <a href="../issues/48">48</a></td>
   </tr>
   <tr>
     <td class="tg-031e">Grants</td>
     <td class="tg-031e">742 KB</td>
-    <td class="tg-031e">Grants and WCMC CWIDs</td>
+    <td class="tg-031e">Grants and WCMC CWIDs; see issue <a href="../issues/49">49</a></td>
   </tr>
 </table>
 
