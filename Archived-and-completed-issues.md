@@ -1,3 +1,5 @@
+The following is a list of completed issues, archived from ReCiter wiki hosted at WCMC. This is for reference only:
+
 * Move code from local SVN to GitHub (Jie)
 * Make Paul and Michael administrators (Jie)
 * Meet with Lucas about project management in GitHub (Paul and Michael)
