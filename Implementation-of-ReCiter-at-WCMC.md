@@ -1,3 +1,5 @@
+When <a href="../docs/Data_flow_ReCiter.pptx" download>implemented at WCMC</a>, ReCiter will populate the PubAdmin Database.
+
 ### Users
 * full-time faculty
 * voluntary faculty, affiliated faculty
