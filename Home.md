@@ -1,6 +1,6 @@
 Welcome to the ReCiter wiki!
 
-The original vision for ReCiter is at _[Original vision](original-vision)_. Details on the plan for implementing ReCiter at WCMC are at _Implementation of ReCiter at WCMC_.
+The original vision for ReCiter is at _[Original vision](original-vision)_. Details on the plan for implementing ReCiter at WCMC are at _[Implementation of ReCiter at WCMC](Implementation-of-ReCiter-at-WCMC)_.
 
 A walkthrough of how ReCiter operates, including pseudocode, is provided at _Technical walkthrough_.
 
