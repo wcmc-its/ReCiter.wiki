@@ -38,9 +38,9 @@ A spreadsheet is used to record the findings of the error analysis. As of April 
     <td class="tg-031e">16865647</td>
     <td class="tg-031e">Genotype-phenotype correlations in Hungarian patients with hereditary medullary thyroid cancer.</td>
     <td class="tg-031e">Wiener klinische Wochenschrift</td>
-    <td class="tg-031e">Attila Patocs, Izabella Klein, Aniko Szilvasi, Peter Gergics, Miklos Toth, Zsuzsa Valkusz, Erzsebet Forizs, Peter Igaz, Yousuf Al-farhat, Attila Tordai, Andras Varadi, Karoly Racz, Olga Esik,</td>
-    <td class="tg-031e">2nd Department of Medicine, Faculty of Medicine, Semmelweis University, Szentkiralyi u. 46, 1088 Budapest, Hungary.,</td>
-    <td class="tg-031e">Adolescent,Adult,Aged,DNA Mutational Analysis,Female,Genetic Predisposition to Disease,Genetic Testing,Genotype,Heterozygote,Humans,Hungary,Incidence,Male,Middle Aged,Multiple Endocrine Neoplasia Type 2a,Pedigree,Phenotype,Polymorphism, Genetic,Risk Assessment,Risk Factors,Statistics as Topic,Thyroid Neoplasms,Tumor Markers, Biological,</td>
+    <td class="tg-031e">Attila Patocs, Izabella Klein, ..., Olga Esik</td>
+    <td class="tg-031e">2nd Department of Medicine, Faculty of Medicine, Semmelweis University, Szentkiralyi u. 46, 1088 Budapest, Hungary.</td>
+    <td class="tg-031e">Adolescent,Adult,Aged, ..., Thyroid Neoplasms,Tumor Markers, Biological,</td>
     <td class="tg-031e">1</td>
     <td class="tg-031e">172</td>
     <td class="tg-031e">No</td>
@@ -51,9 +51,9 @@ A spreadsheet is used to record the findings of the error analysis. As of April 
     <td class="tg-031e">24292233</td>
     <td class="tg-031e">Maternal hematopoietic TNF, via milk chemokines, programs hippocampal development and memory.</td>
     <td class="tg-031e">Nature neuroscience</td>
-    <td class="tg-031e">Bingfang Liu, Bojana Zupan, Emma Laird, Shifra Klein, Georgia Gleason, Marjan Bozinoski, Judit Gal toth, Miklos Toth,</td>
-    <td class="tg-031e">Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., 1] Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA. [2], Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA., The Rockefeller University, New York, New York, USA., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA.</td>
-    <td class="tg-031e">Analysis of Variance,Animals,Animals, Newborn,Animals, Suckling,Cytokines,Female,Glial Fibrillary Acidic Protein,Green Fluorescent Proteins,Hippocampus,Male,Maze Learning,Memory,Mice,Mice, Inbred C57BL,Mice, Transgenic,Milk,Mutation,Nestin,Pregnancy,RNA, Messenger,SOXB1 Transcription Factors,Silver Staining,T-Box Domain Proteins,Tumor Necrosis Factor-alpha,</td>
+    <td class="tg-031e">Bingfang Liu, Bojana Zupan, ..., Judit Gal toth, Miklos Toth</td>
+    <td class="tg-031e">Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA, ..., Department of Pharmacology, Weill Cornell Medical College, New York, New York, USA.</td>
+    <td class="tg-031e">Analysis of Variance,Animals, ..., T-Box Domain Proteins,Tumor Necrosis Factor-alpha,</td>
     <td class="tg-031e">2</td>
     <td class="tg-031e">33</td>
     <td class="tg-031e">Yes</td>
