@@ -54,11 +54,6 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
   </tr>
   <tr>
-    <td class="tg-031e">Journal similarities</td>
-    <td class="tg-031e">316.9 MB</td>
-    <td class="tg-031e">Scores indicating the degree to which two journals are similar, based on shared MeSH terms</td>
-  </tr>
-  <tr>
     <td class="tg-031e">Name variants</td>
     <td class="tg-031e">N/A; planned</td>
     <td class="tg-031e">Delimited name variant list for full-time WCMC faculty; for example Kuo Wen-Ting; Kuo W; Kuo WT</td>
