@@ -185,6 +185,3 @@ public void cluster(List<ReCiterArticle> articleList, ReCiterAuthor targetAuthor
     }
 }
 ```
-
-## Random forest classifier
-Random forest classifier consists of multiple decision trees. The output from each of these decision trees are tallied and the outcome is the majority vote of the list of outputs. More information can be found on the <a href="http://en.wikipedia.org/wiki/Random_forest">random forest page in wikipedia</a>. In the ReCiter case, each cwid (researcher) can have its own random forest classifier. The data consists of publications retrieved using "last name, first initial" query from PubMed. A list of gold standard pmids are also known for this researcher. The data is split into training and testing. The positive examples consist of researcher's publications. The decision trees can select important terms within a corpus of terms in training data that clearly identifies positive correlation. The use case of this classifier is to classify any future publications.
