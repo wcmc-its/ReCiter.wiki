@@ -1,6 +1,6 @@
 The purpose of ReCiter error analysis is to identify the cause of author name disambiguation errors. Errors may occur for a variety of reasons, and more than one factor may contribute to errors. We will conduct formal error analysis in an iterative process, identifying errors and making requisite changes to the code, and assessing changes in performance metrics. Publication lists for known authors in our local publications database; these publication lists serve as "ground truth" and comprise a reference standard, which is compared against ReCiter output. Formal error analysis will continue until we determine that additional error analysis will confer little benefit.
 
-## Error Classification
+## Error classification
 
 Errors fit into two main categories, problems with ReCiter and problems with the reference standard:
 
