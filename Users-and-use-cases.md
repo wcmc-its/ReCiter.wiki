@@ -7,9 +7,9 @@
 * alumni, who will use the system to manage their publication lists
 * members of CTSC institutions (?)
 * proxy users
-`* employees in the graduate school, who will manage publications of current students`
-`* administrative and research assistants`
-`* librarians, who will chip in when feedback/actions from others is wanting`
+* employees in the graduate school, who will manage publications of current students`
+* administrative and research assistants`
+* librarians, who will chip in when feedback/actions from others is wanting`
 
 ### Use case #1: Suggest publications for new author
 * Office of Faculty Affairs (OFA) creates record for new faculty in Faculty Information System which includes name and department.
