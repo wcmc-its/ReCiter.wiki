@@ -37,7 +37,7 @@ This is a list of files that may be required for developing specific functionali
   <tr>
     <td class="tg-031e">Confirmed published paper</td>
     <td class="tg-031e">N/A; planned</td>
-    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship</td>
+    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship; see [issue 36](../issues/36)</td>
   <tr>
   <tr>
     <td class="tg-031e">Departments</td>
