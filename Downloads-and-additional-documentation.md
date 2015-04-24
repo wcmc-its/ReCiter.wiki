@@ -35,11 +35,6 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">Board Certifications for WCMC faculty; see issue <a href="../issues/45">45</a></td>
   </tr>
   <tr>
-    <td class="tg-031e">Confirmed published paper</td>
-    <td class="tg-031e">N/A; planned</td>
-    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship; see issues <a href="../issues/35">35</a> and <a href="../issues/36">36</a></td>
-  <tr>
-  <tr>
     <td class="tg-031e">Departments</td>
     <td class="tg-031e">N/A; planned</td>
     <td class="tg-031e">Current and past primary and secondary departmental affiliations for full-time WCMC faculty; see issue <a href="../issues/46">46</a></td>
@@ -93,4 +88,9 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">Jie Lin</td>
     <td class="tg-031e">Class diagram for Reciter</td>
   </tr>
+  <tr>
+    <td class="tg-031e">Confirmed published paper</td>
+    <td class="tg-031e">N/A; planned</td>
+    <td class="tg-031e">Table of publications for which an author has asserted or confirmed authorship; see issues <a href="../issues/35">35</a> and <a href="../issues/36">36</a></td>
+  <tr>
 </table>
