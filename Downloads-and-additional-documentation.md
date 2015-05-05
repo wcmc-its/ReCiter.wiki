@@ -20,7 +20,7 @@ This is a list of files that may be required for developing specific functionali
     <th class="tg-031e">Description</th>
   </tr>
   <tr>
-    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui04062015cbb901fed087a8091395b71490b848ef">xml.7z</a>; download available until June 3rd, 2015; afterwards, file to be available on request from Michael Bales</td>
+    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui04062015cbb901fed087a8091395b71490b848ef">xml.7z</a>; download available until June 3rd, 2015; afterwards, file to be available on request from Michael Bales at the e-mail address above.</td>
     <td class="tg-031e">1.8 GB zipped, 30.3 GB unzipped</td>
     <td class="tg-031e">XML files corresponding to last name, first initial PubMed queries for full-time WCMC faculty</td>
   </tr>
@@ -59,7 +59,7 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">Delimited name variant list for full-time WCMC faculty; for example Kuo Wen-Ting; Kuo W; Kuo WT; see issue <a href="../issues/48">48</a></td>
   </tr>
   <tr>
-    <td class="tg-031e">ReCiter database</td>
+    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui20062015bff6b133bbe5b70d8cbba9a8415d08c9">ReCiter database</a>; download available until June 19th, 2015; afterwards, file to be available on request from Michael Bales at the e-mail address above.</td>
     <td class="tg-031e">323 MB</td>
     <td class="tg-031e">SQL file with ReCiter database and sample data</td>
   </tr>
