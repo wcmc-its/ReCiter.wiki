@@ -6,7 +6,7 @@ The ReCiter database consists of the following tables:
 | rc_identity                      |                                                                                     |
 | rc_identity_board_certifications |                                                                                     |
 | rc_identity_degree               | Year of bachelor, masters, and doctoral degrees for WCMC faculty; see issue <a href="../issues/40">40</a>      |
-| rc_identity_grant                | Grants and WCMC CWIDs                                                               |
+| rc_identity_grant                | Grants and WCMC CWIDs; see issue <a href="../issues/49">49</a>                                                               |
 | rc_identity_person               |                                                                                     |
 | rc_output                        |                                                                                     |
 | wcmc_journals                    |                                                                                     |
