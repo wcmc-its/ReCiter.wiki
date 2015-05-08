@@ -63,11 +63,6 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">323 MB</td>
     <td class="tg-031e">SQL file with ReCiter database and sample data</td>
   </tr>
-  <tr>
-    <td class="tg-031e"><a href="../blob/master/docs/WCMC_reference_standard">WCMC reference standard</a></td>
-    <td class="tg-031e">1.2 MB</td>
-    <td class="tg-031e">Known publications of full-time WCMC faculty, represented as paired CWIDs and PMIDs</td>
-  </tr>
 </table>
 
 ## Additional documentation
