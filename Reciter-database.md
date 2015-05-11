@@ -10,4 +10,4 @@ The ReCiter database consists of the following tables:
 | rc_identity_person               |                                                                                     |
 | rc_output                        | ReCiter output; includes data on whether specific publications have been accepted or rejected; see issue <a href="../issues/46">36</a>                                                                                    |
 | wcmc_journals                    | Journals and journal identifiers                                                                                    |
-| wcmc_matching_journals_journals_compact | Journal-journal similarity scores |
+| wcmc_matching_journals_journals_compact | Journal-journal similarity scores. Scores indicating the degree to which two journals are similar, based on shared MeSH terms; see issue <a href="../issues/21">21</a> |
