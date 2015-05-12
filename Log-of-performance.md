@@ -1,6 +1,6 @@
 ### Testing Sets
 
-- Set 1: 64 CWIDs (include link here)
+- Set 1: 64 CWIDs (https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt)
 
 
 
