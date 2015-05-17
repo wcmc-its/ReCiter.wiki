@@ -12,5 +12,6 @@ Date | Precision | Recall | TimeToComplete  | Conditions | Change
 2015-05-11 | 0.722 | 0.557 | 23.2 minutes | 64 cwids. Journal Similarity, Year Discrepancy
 2015-05-16 | 0.76 | 0.608 | 12.44 minutes | 64 cwids. Journal Similarity, Year Discrepancy, and middle initial.
 2015-05-17 | 0.73 | 0.632 | 32 minutes (including fetching scopus data) | 64 cwids. Journal Similarity, Year Discrepancy, and middle initial, including Scopus affiliation data.
-2015-05-17 | 0.74 | 0.64 | 12.49 | 63 cwids. Journal Similarity, Year Discrepancy, and middle initial, including Scopus affiliation data. (removed cmedina)
+2015-05-17 | 0.74 | 0.64 | 12.49 minutes | 63 cwids. Journal Similarity, Year Discrepancy, and middle initial, including Scopus affiliation data. (removed cmedina)
+2015-05-17 | 0.77 | 0.73 | 12.79 minutes | 63 cwids. Journal Similarity, Year Discrepancy, and middle initial, including Scopus affiliation data. (removed cmedina). For Phase I matching, increased score if current article and the articles in the cluster both contains the text "weill cornell medical college".
 
