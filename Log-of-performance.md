@@ -6,7 +6,7 @@ Date | Precision | Recall | TimeToComplete  | Conditions |
 2015-02-12 |  0.865  | 0.853 |  8 minutes  | ACD  
 2015-05-11 | 0.722 | 0.557 | 23.2 minutes | AEF
 2015-05-16 | 0.76 | 0.608 | 12.44 minutes | AEFG
-2015-05-17 | 0.73 | 0.632 | 32 minutes (including fetching scopus data) | AEFGH
+2015-05-17 | 0.73 | 0.632 | 32 minutes (initial scopus fetch) | AEFGH
 2015-05-17 | 0.74 | 0.64 | 12.49 minutes | BEFGH
 2015-05-17 | 0.77 | 0.73 | 12.79 minutes | BEFGHI 
 2015-05-17 | 0.76 | 0.71 | 12.75 minutes | BEFGHIJ
