@@ -11,7 +11,7 @@ Date | Precision | Recall | TimeToComplete  | Conditions |
 2015-05-17 | 0.77 | 0.73 | 12.79 minutes | BEFGHI 
 2015-05-17 | 0.76 | 0.71 | 12.75 minutes | BEFGHIJ
 2015-05-17 | 0.77 | 0.61 | 12.92 minutes | BEFGHIJK  
-2015-05-21 | | | minutes | BEFGHIL
+2015-05-21 | 0.87 | 0.74 | 18.02 minutes | BEFGHIL
 
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
