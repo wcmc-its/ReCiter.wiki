@@ -24,3 +24,4 @@ Date | Precision | Recall | TimeToComplete  | Conditions |
 - I - For Phase I matching, increased score if current article and the articles in the cluster both contains the text "weill cornell medical college".
 - J - Increased email matching by 30%
 - K - Increased first name matching by 30%. Decreased first name non-matching by 40%.
+- L - May 21 Update to `rc_gold_standard_pmids` by Paul to update false positives.
