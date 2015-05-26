@@ -3,7 +3,7 @@ These results are for trial runs of ReCiter using last name / first initial PubM
 ### Results
 
 Date | Precision | Recall | TimeToComplete  | Conditions |
------------------------ | -------------  | ------------- | ------------- | ------------- |
+------------- | -------------  | ------------- | ------------- | ------------- |
 2015-02-12 |  0.865  | 0.853 |  8 minutes  | ACD  
 2015-05-11 | 0.722 | 0.557 | 23.2 minutes | AEF
 2015-05-16 | 0.76 | 0.608 | 12.44 minutes | AEFG
