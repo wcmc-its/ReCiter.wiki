@@ -1,3 +1,4 @@
+These results are for a run of ReCiter using last name / first initial PubMed queries for a selection of names in the WCMC gold standard. As of 5-26-15 this selection is comprised of 63 unique IDs (CWIDs).
 
 ### Results
 
