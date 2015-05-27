@@ -34,9 +34,9 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">Delimited name variant list for full-time WCMC faculty; for example Kuo Wen-Ting; Kuo W; Kuo WT; see issue <a href="../issues/48">48</a></td>
   </tr>
   <tr>
-    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui20062015bff6b133bbe5b70d8cbba9a8415d08c9">ReCiter database</a>; download available until June 19th, 2015; afterwards, file to be available on request from Michael Bales at the e-mail address above.</td>
-    <td class="tg-031e">323 MB</td>
-    <td class="tg-031e">SQL file with ReCiter database and sample data</td>
+    <td class="tg-031e"><a href="https://dl.dropboxusercontent.com/u/2014679/ReCiterDB_20150527_1650EDT.sql">ReCiter database</a></td>
+    <td class="tg-031e">334 MB</td>
+    <td class="tg-031e">MySQL file with ReCiter database and sample data</td>
   </tr>
 </table>
 
