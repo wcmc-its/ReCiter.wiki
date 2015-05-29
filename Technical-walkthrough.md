@@ -95,6 +95,10 @@ public class ScopusXmlFetcherExample {
 ```
 ### Scopus
 
+The Scopus XML fetcher should be able to fetch XML data from Scopus by providing the PMID of an article.
+Specifications for Scopus XML parser:
+
+
 The code for Scopus currently only fetches affiliation information by PMID. An example of Scopus fetching the affiliation is the following. The data fetched by Scopus is stored in data/scopus.
 
 ## ReCiter algorithm
