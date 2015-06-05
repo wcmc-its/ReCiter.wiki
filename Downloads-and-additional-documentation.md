@@ -20,8 +20,8 @@ This is a list of files that may be required for developing specific functionali
     <th class="tg-031e">Description</th>
   </tr>
   <tr>
-    <td class="tg-031e"><a href="https://transfer.med.cornell.edu/seos/1000/mpd/ui04062015cbb901fed087a8091395b71490b848ef">xml.7z</a>; download available until June 3rd, 2015; afterwards, file to be available on request from Michael Bales at the e-mail address above.</td>
-    <td class="tg-031e">1.8 GB zipped, 30.3 GB unzipped</td>
+    <td class="tg-031e"><a href="https://www.dropbox.com/s/7azace3hajky36w/xml.7z?dl=0">xml.7z</a></td>
+    <td class="tg-031e">13.4 MB zipped, 245.4 MB unzipped</td>
     <td class="tg-031e">XML files corresponding to last name, first initial PubMed queries for full-time WCMC faculty</td>
   </tr>
   <tr>
