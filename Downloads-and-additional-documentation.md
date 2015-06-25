@@ -49,6 +49,11 @@ This is a list of files that may be required for developing specific functionali
     <th class="tg-031e">Description</th>
   </tr>
 <tr>
+    <td class="tg-031e"><a href="../tree/master/src/main/resources/docs/ReCiter_architecture_20150625.pdf">ReCiter Architecture and Data Processing Operations</a></td>
+    <td class="tg-031e">Michael Bales and Paul Albert</td>
+    <td class="tg-031e">System architecture diagram</td>
+  <tr>
+<tr>
     <td class="tg-031e"><a href="../tree/master/src/main/resources/docs/Original_ReCiter_paper.pdf">Original_ReCiter_paper.pdf</a></td>
     <td class="tg-031e">Stephen B. Johnson et al.</td>
     <td class="tg-031e">Scholarly manuscript evaluating performance of first version of ReCiter</td>
