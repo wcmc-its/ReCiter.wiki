@@ -40,7 +40,7 @@ This is a list of files that may be required for developing specific functionali
   </tr>
   <tr>
     <td class="tg-031e"><a href="<tr>
-    <td class="tg-031e"><a href="https://dl.dropboxusercontent.com/u/2014679/ReCiterDB_20150527_1650EDT.sql">YearDiscrepancies.tab</a></td>
+    <td class="tg-031e"><a href="https://www.dropbox.com/s/h6jk84u891lu2uc/DiscrepanciesYears.tab?dl=0">YearDiscrepancies.tab</a></td>
     <td class="tg-031e">480 Bytes.</td>
     <td class="tg-031e">Year Discrepancy data.</td>
   </tr>
