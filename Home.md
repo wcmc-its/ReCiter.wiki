@@ -4,7 +4,7 @@ The original vision for ReCiter is at _[Original vision](original-vision)_. Deta
 
 A walkthrough of how ReCiter operates, including pseudocode, is provided at _[Technical walkthrough](Technical-walkthrough)_.
 
-[_Downloads and additional documentation_](_Downloads-and-additional-documentation_) provides details on files that are required when developing specific functions within ReCiter. Links to the relevant issue(s) are provided.
+[_Downloads and additional documentation_](Downloads-and-additional-documentation) provides details on files that are required when developing specific functions within ReCiter. Links to the relevant issue(s) are provided.
 
 [Error analysis](Error-analysis) provides background on the process of enumerating and documenting errors in ReCiter output, describes error types, and outlines a strategy of improving system performance by identifying and acting on the most common types of errors. A record of ReCiter's overall performance when run against the reference standard is at _[Log of performance](Log-of-performance)_. As of April 2015, we have begun investigating the use of various _[Machine learning approaches](Machine-learning-approaches)_ to improve overall performance.
 
