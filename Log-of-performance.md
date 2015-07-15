@@ -2,18 +2,19 @@ These results are for trial runs of ReCiter using last name / first initial PubM
 
 ### Results
 
-Date | Precision | Recall | TimeToComplete  | Conditions |
-------------- | -------------  | ------------- | ------------- | ------------- |
-2015-02-12 |  0.865  | 0.853 |  8 minutes  | ACD  
-2015-05-11 | 0.722 | 0.557 | 23.2 minutes | AEF
-2015-05-16 | 0.76 | 0.608 | 12.44 minutes | AEFG
-2015-05-17 | 0.73 | 0.632 | 32 minutes (initial scopus fetch) | AEFGH
-2015-05-17 | 0.74 | 0.64 | 12.49 minutes | BEFGH
-2015-05-17 | 0.77 | 0.73 | 12.79 minutes | BEFGHI 
-2015-05-17 | 0.76 | 0.71 | 12.75 minutes | BEFGHIJ
-2015-05-17 | 0.77 | 0.61 | 12.92 minutes | BEFGHIJK  
-2015-05-21 | 0.87 | 0.74 | 18.02 minutes | BEFGHIL
-2015-07-14 | 0.71 | 0.47 | 4.96 minutes |
+Operator | Date | Precision | Recall | TimeToComplete  | Conditions |
+------------- | ------------- | -------------  | ------------- | ------------- | ------------- |
+Jie | 2015-02-12 |  0.865  | 0.853 |  8 minutes  | ACD  
+Jie | 2015-05-11 | 0.722 | 0.557 | 23.2 minutes | AEF
+Jie | 2015-05-16 | 0.76 | 0.608 | 12.44 minutes | AEFG
+Jie | 2015-05-17 | 0.73 | 0.632 | 32 minutes (initial scopus fetch) | AEFGH
+Jie | 2015-05-17 | 0.74 | 0.64 | 12.49 minutes | BEFGH
+Jie | 2015-05-17 | 0.77 | 0.73 | 12.79 minutes | BEFGHI 
+Jie | 2015-05-17 | 0.76 | 0.71 | 12.75 minutes | BEFGHIJ
+Jie | 2015-05-17 | 0.77 | 0.61 | 12.92 minutes | BEFGHIJK  
+Jie | 2015-05-21 | 0.87 | 0.74 | 18.02 minutes | BEFGHIL
+Jie | 2015-07-14 | 0.71 | 0.47 | 4.96 minutes |
+Michael | 2015-07-15 | 0.71 | 0.47 | 3.11 minutes |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
