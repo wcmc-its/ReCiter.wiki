@@ -38,13 +38,6 @@ This is a list of files that may be required for developing specific functionali
     <td class="tg-031e">334 MB</td>
     <td class="tg-031e">MySQL file with ReCiter database and sample data</td>
   </tr>
-  <tr>
-    <td class="tg-031e"><a href="<tr>
-    <td class="tg-031e"><a href="https://www.dropbox.com/s/h6jk84u891lu2uc/DiscrepanciesYears.tab?dl=0">YearDiscrepancies.tab</a></td>
-    <td class="tg-031e">480 Bytes.</td>
-    <td class="tg-031e">Year Discrepancy data.</td>
-  </tr>
-
 </table>
 
 ## Additional documentation
