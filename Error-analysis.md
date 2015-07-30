@@ -88,3 +88,5 @@ A spreadsheet is used to record the findings of the error analysis. As of April 
 * Authors having an identical affiliation and name (typically a common name) and publishing in the same field
 * Family member with same last name in same profession (e.g., father/son)
 * Citation data incomplete or inaccurate
+* ReCiter system malfunction
+* Specific calculation within ReCiter does not work as expected
