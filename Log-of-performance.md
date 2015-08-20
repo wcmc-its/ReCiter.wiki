@@ -17,6 +17,7 @@ Jie | 2015-07-14 | 0.71 | 0.47 | 4.96 minutes | |
 Michael | 2015-07-15 | 0.71 | 0.47 | 3.11 minutes | |
 Michael | 2015-07-16 | 0.71 | 0.48 | 6.97 minutes | | First run after #78, #79, #46, #84, and #82 committed
 Jie | 2015-08-12 | 0.81 | 0.84 | | MNO |
+Michael | 2015-08-20 | 0.89 | 0.85 | | MNO |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
