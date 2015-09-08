@@ -19,6 +19,7 @@ Michael | 2015-07-16 | 0.71 | 0.48 | 6.97 minutes | | First run after #78, #79, 
 Jie | 2015-08-12 | 0.81 | 0.84 | | MNO |
 Michael | 2015-08-20 | 0.89 | 0.85 | | MNO |
 Michael | 2015-08-31 | 0.87 | 0.85 | 6.97 minutes | MNOPQ |
+Michael | 2015-09-08 | 0.85 | 0.91 | 7.11 minutes | RS |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -37,3 +38,5 @@ Michael | 2015-08-31 | 0.87 | 0.85 | 6.97 minutes | MNOPQ |
 - O - Grant co-authors
 - P - Fixed truncated PMIDs
 - Q - Commented out lines with errors in AuthorEducation.java
+- R - Full first-name match
+- S - Journal match
