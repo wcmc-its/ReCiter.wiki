@@ -21,7 +21,7 @@ Michael | 2015-08-20 | 0.89 | 0.85 | | MNO |
 Michael | 2015-08-31 | 0.87 | 0.85 | 6.97 minutes | MNOPQ |
 Michael | 2015-09-08 | 0.85 | 0.91 | 7.11 minutes | RS |
 Michael | 2015-09-09 | 0.86 | 0.91 | 2.27 minutes | T | Ran much faster this time, with database.properties pointing to the ReCiter database at med.cornell.edu rather than to the ReCiter database on my local machine
-Michael | 2015-09-10 | 0.89 | 0.90 | 2.27 minutes | U |
+Michael | 2015-09-10 | 0.89 | 0.90 | 2.71 minutes | U |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
