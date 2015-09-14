@@ -22,7 +22,7 @@ Michael | 2015-08-31 | 0.87 | 0.85 | 6.97 | MNOPQ |
 Michael | 2015-09-08 | 0.85 | 0.91 | 7.11 | RS |
 Michael | 2015-09-09 | 0.86 | 0.91 | 2.27 | T | Ran much faster this time, with database.properties pointing to the ReCiter database at med.cornell.edu rather than to the ReCiter database on my local machine
 Michael | 2015-09-10 | 0.89 | 0.90 | 2.71 minutes | U |
-Michael | 2015-09-14 | 0.88 | 0.92 | 2.34 minutes | V |
+Michael | 2015-09-14 | 0.88 | 0.92 | 2.34 minutes | TV |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -43,6 +43,6 @@ Michael | 2015-09-14 | 0.88 | 0.92 | 2.34 minutes | V |
 - Q - Commented out lines with errors in AuthorEducation.java
 - R - Full first-name match
 - S - Journal match
-- T - Updated gold standard to include 48 recently added PMIDs
+- T - Updated gold standard
 - U - Fixed bug in which the journal matching iterates over already selected articles
 - V - Checking Scopus author affiliation name for the term 'weill cornell' and its variants
