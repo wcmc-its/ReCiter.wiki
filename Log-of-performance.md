@@ -47,4 +47,4 @@ Michael | 2015-09-16 | 0.87 | 0.90 | 5.39 | W |
 - T - Updated gold standard
 - U - Fixed bug in which the journal matching iterates over already selected articles
 - V - Checking Scopus author affiliation name for the term 'weill cornell' and its variants
-- W - First run of ReCiterAlgorithmGeminiMerge
+- W - First run of ReCiterAlgorithmGeminiMerge; phase two enhancements are modularized but are not yet invoked
