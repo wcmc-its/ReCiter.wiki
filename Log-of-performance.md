@@ -4,10 +4,10 @@ These results are for trial runs of ReCiter using last name / first initial PubM
 
 Operator | Date | Precision | Recall | MinToComplete  | Conditions | Notes |
 ------------- | ------------- | ------  | ----- | ------------- | ------------- | ------------------------ |
-Jie | 2015-02-12 |  0.865  | 0.853 |  8 | ACD | 
-Jie | 2015-05-11 | 0.722 | 0.557 | 23.2 | AEF |
-Jie | 2015-05-16 | 0.76 | 0.608 | 12.44 | AEFG |
-Jie | 2015-05-17 | 0.73 | 0.632 | 32 | AEFGH | Running time includes initial Scopus fetch
+Jie | 2015-02-12 |  0.87  | 0.85 |  8 | ACD | 
+Jie | 2015-05-11 | 0.72 | 0.56 | 23.2 | AEF |
+Jie | 2015-05-16 | 0.76 | 0.61 | 12.44 | AEFG |
+Jie | 2015-05-17 | 0.73 | 0.63 | 32 | AEFGH | Running time includes initial Scopus fetch
 Jie | 2015-05-17 | 0.74 | 0.64 | 12.49 | BEFGH |
 Jie | 2015-05-17 | 0.77 | 0.73 | 12.79 | BEFGHI | 
 Jie | 2015-05-17 | 0.76 | 0.71 | 12.75 | BEFGHIJ |
