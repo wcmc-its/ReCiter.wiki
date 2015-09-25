@@ -25,6 +25,7 @@ Michael | 2015-09-10 | 0.89 | 0.90 | 2.71 | U |
 Michael | 2015-09-14 | 0.88 | 0.92 | 2.34 | TV |
 Michael | 2015-09-16 | 0.87 | 0.90 | 5.39 | W | Results archived at rc_analysis_20150916
 Michael | 2015-09-21 | 0.88 | 0.89 | 3.05 | X | Results archived at rc_analysis_20150921
+Michael | 2015-09-24 | 0.91 | 0.86 | did not output | Y | Terminated with "String index out of range" error after 49 names processed; precision and recall are for these 49 names only
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -50,3 +51,4 @@ Michael | 2015-09-21 | 0.88 | 0.89 | 3.05 | X | Results archived at rc_analysis_
 - V - Checking Scopus author affiliation name for the term 'weill cornell' and its variants
 - W - First run of ReCiterAlgorithmGeminiMerge; phase two enhancements are modularized but are not yet invoked
 - X - Added year discrepancy logic for doctoral and bachelor's degrees
+- Y - Updated version of ReCiterAlgorithmGeminiMerge after fix for #16 (normalize Unicode characters to Roman equivalents)
