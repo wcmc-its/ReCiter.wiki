@@ -28,6 +28,7 @@ Michael | 2015-09-21 | 0.88 | 0.89 | 3.05 | X | Results archived at rc_analysis_
 Michael | 2015-09-24 | 0.91 | 0.86 | 2.85* | Y | * Terminated with "String index out of range" error after 49 names processed; precision and recall are for these 49 names only
 Michael | 2015-09-29 | 0.91 | 0.83 | 3.11 | Z | Ran for all 63 names
 Michael | 2015-09-29 | 0.85 | 0.90 | 2.99 | A1 |
+Michael | 2015-11-3 | 0.72 | 0.66 | 0.28 | A2 | Dramatic increase in speed -- ran for the 63 names in just 17 seconds
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -56,3 +57,4 @@ Michael | 2015-09-29 | 0.85 | 0.90 | 2.99 | A1 |
 - Y - Updated version of ReCiterAlgorithmGeminiMerge after fix for #16 (normalize Unicode characters to Roman equivalents)
 - Z - ReCiterAlgorithmGeminiMerge branch
 - A1 - Master branch
+- A2 - First run after major refactoring
