@@ -30,6 +30,7 @@ Michael | 2015-09-29 | 0.91 | 0.83 | 3.11 | Z | Ran for all 63 names
 Michael | 2015-09-29 | 0.85 | 0.90 | 2.99 | A1 |
 Michael | 2015-11-3 | 0.72 | 0.66 | 0.28 | A2 | Dramatic increase in speed -- ran for the 63 names in just 17 seconds
 Michael | 2015-11-13 | 0.89 | 0.83 | 0.69 | A3 |
+Michael | 2015-11-13 | 0.84 | 0.90 | 0.61 | A4 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -60,3 +61,4 @@ Michael | 2015-11-13 | 0.89 | 0.83 | 0.69 | A3 |
 - A1 - Master branch
 - A2 - First run after major refactoring
 - A3 - Fixed error in determining Scopus affiliation
+- A4 - Update to prevent ReCiter from outputting only zeros for the department score
