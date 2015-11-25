@@ -1,5 +1,6 @@
 As of 11-20-15, ReCiter outputs the following scores:
 
+* first name, middle initial, last name: `reciter.algorithm.evidence.targetauthor.name.strategy.NameStrategy`
 * email_score:
 * department_score:
 * known_coinvestigator_score:
