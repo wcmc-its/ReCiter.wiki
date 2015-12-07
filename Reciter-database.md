@@ -1,3 +1,36 @@
+Code to generate the rc_analysis table (last updated 12-7-15)
+
+create table rc_analysis (
+    cwid VARCHAR(50),
+    analysis_status VARCHAR(50),
+    gold_standard INT,
+    target_name VARCHAR(255),
+    pubmed_search_query VARCHAR(255),
+    pmid VARCHAR(50),
+    article_title TEXT,
+    full_journal_title TEXT,
+    publication_year VARCHAR(50),
+    scopus_target_author_affiliation TEXT,
+    scopus_coauthor_affiliation TEXT,
+    pubmed_target_author_affiliation TEXT,
+    pubmed_coauthor_affiliation TEXT,
+    article_keywords TEXT,
+    cluster_originator BOOl,
+    cluster_article_assigned_to INT,
+    count_articles_in_assigned_cluster INT,
+    cluster_selected_in_phase_two_matching INT,
+    email_score DECIMAL,
+    department_score DECIMAL,
+    known_coinvestigator_score DECIMAL,
+    affiliation_score DECIMAL,
+    scopus_score DECIMAL,
+    coauthor_score DECIMAL,
+    journal_score DECIMAL,
+    citizenship_score DECIMAL,
+    bachelors_year_discrepancy_score DECIMAL,
+    doctoral_year_dicrepancy_score DECIMAL
+);
+
 The ReCiter database consists of the following tables:
 
 | Table name                       | Description                                                                         |
