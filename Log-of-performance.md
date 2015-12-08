@@ -33,6 +33,7 @@ Michael | 2015-11-13 | 0.89 | 0.83 | 0.69 | A3 |
 Michael | 2015-11-13 | 0.84 | 0.90 | 0.61 | A4 |
 Michael | 2015-12-04 | 0.86 | 0.90 | 0.66 | A5 |
 Michael | 2015-12-07 | 0.83 | 0.90 | 1.59 | A6 |
+Michael | 2015-12-08 | 0.94 | 0.85 | 0.56 | A7 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -66,3 +67,4 @@ Michael | 2015-12-07 | 0.83 | 0.90 | 1.59 | A6 |
 - A4 - Update to prevent ReCiter from outputting only zeros for the department score
 - A5 - Known co-investigator was null, now set; incorporated year discrepancy; added clustering information to clusterInfo field; added grant class for issue 89
 - A6 - Outputting year discrepancy to the database; used updated data folder; some new publications not yet added to gold standard
+- A7 - Added a function to allow clustering by both journal and name in Phase 1; removed 56 rows from gold standard for which author names are not indexed in Medline; removed 11 rows from gold standard for which MB could find no evidence that author actually wrote the paper.
