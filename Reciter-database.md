@@ -1,36 +1,38 @@
 Code to generate the rc_analysis table (last updated 12-7-15)
-
-create table rc_analysis (<br>
-    cwid VARCHAR(50),<br>
-    analysis_status VARCHAR(50),<br>
-    gold_standard INT,<br>
-    target_name VARCHAR(255),<br>
-    pubmed_search_query VARCHAR(255),<br>
-    pmid VARCHAR(50),<br>
-    article_title TEXT,<br>
-    full_journal_title TEXT,<br>
-    publication_year VARCHAR(50),<br>
-    scopus_target_author_affiliation TEXT,<br>
-    scopus_coauthor_affiliation TEXT,<br>
-    pubmed_target_author_affiliation TEXT,<br>
-    pubmed_coauthor_affiliation TEXT,<br>
-    article_keywords TEXT,<br>
-    cluster_originator BOOl,<br>
-    cluster_article_assigned_to INT,<br>
-    count_articles_in_assigned_cluster INT,<br>
-    cluster_selected_in_phase_two_matching INT,<br>
-    email_score DECIMAL,<br>
-    department_score DECIMAL,<br>
-    known_coinvestigator_score DECIMAL,<br>
-    affiliation_score DECIMAL,<br>
-    scopus_score DECIMAL,<br>
-    coauthor_score DECIMAL,<br>
-    journal_score DECIMAL,<br>
-    citizenship_score DECIMAL,<br>
-    bachelors_year_discrepancy_score DECIMAL,<br>
-    doctoral_year_dicrepancy_score DECIMAL<br>
+```sql
+create table rc_analysis (
+    cwid VARCHAR(50),
+    analysis_status VARCHAR(50),
+    gold_standard INT,
+    target_name VARCHAR(255),
+    pubmed_search_query VARCHAR(255),
+    pmid VARCHAR(50),
+    article_title TEXT,
+    full_journal_title TEXT,
+    publication_year VARCHAR(50),
+    scopus_target_author_affiliation TEXT,
+    scopus_coauthor_affiliation TEXT,
+    pubmed_target_author_affiliation TEXT,
+    pubmed_coauthor_affiliation TEXT,
+    article_keywords TEXT,
+    cluster_originator BOOl,
+    cluster_article_assigned_to INT,
+    count_articles_in_assigned_cluster INT,
+    cluster_selected_in_phase_two_matching INT,
+    email_score DECIMAL,
+    department_score DECIMAL,
+    known_coinvestigator_score DECIMAL,
+    affiliation_score DECIMAL,
+    scopus_score DECIMAL,
+    coauthor_score DECIMAL,
+    journal_score DECIMAL,
+    citizenship_score DECIMAL,
+    bachelors_year_discrepancy_score DECIMAL,
+    doctoral_year_dicrepancy_score DECIMAL,
+    article_title_starts_with_bracket DECIMAL,
+    education_score DECIMAL
 );
-
+```
 The ReCiter database consists of the following tables:
 
 | Table name                       | Description                                                                         |
