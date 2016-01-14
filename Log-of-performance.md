@@ -36,6 +36,7 @@ Michael | 2015-12-07 | 0.83 | 0.90 | 1.59 | A6 |
 Michael | 2015-12-08 | 0.94 | 0.85 | 0.56 | A7 |
 Michael | 2015-12-09 | 0.97 | 0.85 | 16.13 | A8 | Ran ReCiter remotely
 Michael | 2015-12-11 | 0.98 | 0.87 | 0.66 | A9 |
+Michael | 2016-01-13 | 0.99 | 0.89 | 10.62 | A10 | Ran ReCiter remotely
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -72,3 +73,4 @@ Michael | 2015-12-11 | 0.98 | 0.87 | 0.66 | A9 |
 - A7 - Added a function to allow clustering by both journal and name in Phase 1; removed 56 rows from gold standard for which author names are not indexed in Medline; removed 11 rows from gold standard for which MB could find no evidence that author actually wrote the paper.
 - A8 - Added name variants generation
 - A9 - Fixed problem where ReCiter does not match strings when a character is accented; if earliest terminal degree is prior to 1998, set terminal degree discrepancy to six years
+- A10 - Fixed precision problem for J.D. Warren
