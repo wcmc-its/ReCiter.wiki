@@ -36,7 +36,8 @@ Michael | 2015-12-07 | 0.83 | 0.90 | 1.59 | A6 |
 Michael | 2015-12-08 | 0.94 | 0.85 | 0.56 | A7 |
 Michael | 2015-12-09 | 0.97 | 0.85 | 16.13 | A8 | Ran ReCiter remotely
 Michael | 2015-12-11 | 0.98 | 0.87 | 0.66 | A9 |
-Michael | 2016-01-13 | 0.97 | 0.87 | 10.3 | A10 | Re-retrieved data for jdw2003
+Michael | 2016-01-13 | 0.97 | 0.87 | 10.3 | A10 | Re-retrieved data for jdw2003; ran ReCiter remotely
+Michael | 2016-01-25 | 0.97 | 0.90 | 10.4 | A10 | Added implementation for https://github.com/wcmc-its/ReCiter/issues/127; ran ReCiter remotely
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
