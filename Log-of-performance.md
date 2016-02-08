@@ -40,7 +40,7 @@ Michael | 2016-01-13 | 0.97 | 0.87 | 10.3 | A10 | Re-retrieved data for jdw2003;
 Michael | 2016-01-25 | 0.97 | 0.90 | 10.4 | A11 | Ran ReCiter remotely
 Michael | 2016-02-02 | 0.953 | 0.948 | 117.3 | A12 | Downloaded anew
 Michael | 2016-02-02 | 0.956 | 0.950 | 7.92 | A13 |
-Michael | 2016-02-08 | 0.955 | 0.950 | 120.79 | A14 |
+Michael | 2016-02-08 | 0.955 | 0.950 | 120.79 | A14 | Downloaded anew
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
