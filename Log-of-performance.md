@@ -41,6 +41,7 @@ Michael | 2016-01-25 | 0.97 | 0.90 | 10.4 | A11 | Ran ReCiter remotely
 Michael | 2016-02-02 | 0.953 | 0.948 | 117.3 | A12 | Downloaded anew
 Michael | 2016-02-02 | 0.956 | 0.950 | 7.92 | A13 |
 Michael | 2016-02-08 | 0.955 | 0.950 | 120.79 | A14 | Downloaded anew
+Michael | 2016-02-08 | 0.975 | 0.946 | 4.95 | A15 | Significant decrease in speed
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -82,3 +83,4 @@ Michael | 2016-02-08 | 0.955 | 0.950 | 120.79 | A14 | Downloaded anew
 - A12 - Re-retrieved articles based on the query provided in Issue 100
 - A13 - Updated common affiliations query to include Rockefeller
 - A14 - Updated common affiliations query to include additional institutions
+- A15 - Updated code for #136 (Large clusters should have more than one or two pieces of evidence supporting authorship assertion)
