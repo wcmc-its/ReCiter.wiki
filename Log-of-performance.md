@@ -87,3 +87,4 @@ Michael | 2016-02-16 | 0.975 | 0.947 | 5.95 | A17 |
 - A14 - Updated common affiliations query to include additional institutions
 - A15 - Updated code for #136 (Large clusters should have more than one or two pieces of evidence supporting authorship assertion)
 - A16 - Six articles added to gold standard
+- A17 - Added implementation details for parsing `QualifierName` from `MeshHeading` tag in PubMed xml; added model classes for reciter MeSH Heading, MajorTopicYN, DescriptorName, and QualifierName; added implementation details for translating the above from Medline to ReCiter; updated strategy context to allow counting of mesh major terms, looking up the count of a mesh term from sql table, checking of whether a mesh is a major or not; implemention for issue #131 (use MeSH major to improve recall after phase two)
