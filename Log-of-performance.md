@@ -43,6 +43,7 @@ Michael | 2016-02-02 | 0.956 | 0.950 | 7.92 | A13 |
 Michael | 2016-02-08 | 0.955 | 0.950 | 120.79 | A14 | Downloaded anew
 Michael | 2016-02-08 | 0.975 | 0.946 | 4.95 | A15 | Significant decrease in speed
 Michael | 2016-02-08 | 0.976 | 0.946 | 4.90 | A16 |
+Michael | 2016-02-16 | 0.975 | 0.947 | 5.95 | A17 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
