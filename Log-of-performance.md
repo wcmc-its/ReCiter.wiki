@@ -46,6 +46,7 @@ Michael | 2016-02-08 | 0.976 | 0.946 | 4.90 | A16 |
 Michael | 2016-02-16 | 0.975 | 0.947 | 5.95 | A17 |
 Michael | 2016-02-22 | 0.972 | 0.961 | 6.36 | A18 |
 Michael | 2016-02-22 | 0.971 | 0.964 | 6.48 | A19 |
+Michael | 2016-02-22 | 0.971 | 0.967 | 5.84 | A20 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -92,3 +93,4 @@ Michael | 2016-02-22 | 0.971 | 0.964 | 6.48 | A19 |
 - A17 - Added implementation details for parsing `QualifierName` from `MeshHeading` tag in PubMed xml; added model classes for reciter MeSH Heading, MajorTopicYN, DescriptorName, and QualifierName; added implementation details for translating the above from Medline to ReCiter; updated strategy context to allow counting of mesh major terms, looking up the count of a mesh term from sql table, checking of whether a mesh is a major or not; implemention for issue #131 (use MeSH major to improve recall after phase two)
 - A18 - Updated name matching; removed assumption that a mesh heading is a major for all articles.
 - A19 - Changed MeshMajorStrategy threshold from 0.4 to 0.35
+- A20 - Removed assumption that a MeSH heading is a major term for all articles; fixed issue for selecting the wrong author - someone who shares the same surname but has a different first name - when removing articles by name
