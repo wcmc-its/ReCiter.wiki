@@ -4,49 +4,49 @@ These results are for trial runs of ReCiter using last name / first initial PubM
 
 Operator | Date | Precision | Recall | Accuracy | MinToComplete  | Conditions | Notes |
 ------------- | ------------- | ------  | ----- | ----- | ------------- | ------------- | ------------------------ |
-Jie | 2015-02-12 |  0.87  | 0.85 ||  8 | ACD | 
-Jie | 2015-05-11 | 0.72 | 0.56 || 23.2 | AEF |
-Jie | 2015-05-16 | 0.76 | 0.61 || 12.44 | AEFG |
-Jie | 2015-05-17 | 0.73 | 0.63 || 32 | AEFGH | Running time includes initial Scopus fetch
-Jie | 2015-05-17 | 0.74 | 0.64 || 12.49 | BEFGH |
-Jie | 2015-05-17 | 0.77 | 0.73 || 12.79 | BEFGHI | 
-Jie | 2015-05-17 | 0.76 | 0.71 || 12.75 | BEFGHIJ |
-Jie | 2015-05-17 | 0.77 | 0.61 || 12.92 | BEFGHIJK |  
-Jie | 2015-05-21 | 0.87 | 0.74 || 18.02 | BEFGHIL |
-Jie | 2015-07-14 | 0.71 | 0.47 || 4.96 | |
-Michael | 2015-07-15 | 0.71 | 0.47 || 3.11 | |
-Michael | 2015-07-16 | 0.71 | 0.48 || 6.97 | | First run after #78, #79, #46, #84, and #82 committed
-Jie | 2015-08-12 | 0.81 | 0.84 || | MNO |
-Michael | 2015-08-20 | 0.89 | 0.85 || | MNO |
-Michael | 2015-08-31 | 0.87 | 0.85 || 6.97 | MNOPQ |
-Michael | 2015-09-08 | 0.85 | 0.91 || 7.11 | RS |
-Michael | 2015-09-09 | 0.86 | 0.91 || 2.27 | T | Ran much faster this time, with database.properties pointing to the ReCiter database at med.cornell.edu rather than to the ReCiter database on my local machine
-Michael | 2015-09-10 | 0.89 | 0.90 || 2.71 | U |
-Michael | 2015-09-14 | 0.88 | 0.92 || 2.34 | TV |
-Michael | 2015-09-16 | 0.87 | 0.90 || 5.39 | W | Results archived at rc_analysis_20150916
-Michael | 2015-09-21 | 0.88 | 0.89 || 3.05 | X | Results archived at rc_analysis_20150921
-Michael | 2015-09-24 | 0.91 | 0.86 || 2.85* | Y | * Terminated with "String index out of range" error after 49 names processed; precision and recall are for these 49 names only
-Michael | 2015-09-29 | 0.91 | 0.83 || 3.11 | Z | Ran for all 63 names
-Michael | 2015-09-29 | 0.85 | 0.90 || 2.99 | A1 |
-Michael | 2015-11-3 | 0.72 | 0.66 || 0.28 | A2 | Dramatic increase in speed -- ran for the 63 names in just 17 seconds
-Michael | 2015-11-13 | 0.89 | 0.83 || 0.69 | A3 |
-Michael | 2015-11-13 | 0.84 | 0.90 || 0.61 | A4 |
-Michael | 2015-12-04 | 0.86 | 0.90 || 0.66 | A5 |
-Michael | 2015-12-07 | 0.83 | 0.90 || 1.59 | A6 |
-Michael | 2015-12-08 | 0.94 | 0.85 || 0.56 | A7 |
-Michael | 2015-12-09 | 0.97 | 0.85 || 16.13 | A8 | Ran ReCiter remotely
-Michael | 2015-12-11 | 0.98 | 0.87 || 0.66 | A9 |
-Michael | 2016-01-13 | 0.97 | 0.87 || 10.3 | A10 | Re-retrieved data for jdw2003; ran ReCiter remotely
-Michael | 2016-01-25 | 0.97 | 0.90 || 10.4 | A11 | Ran ReCiter remotely
-Michael | 2016-02-02 | 0.953 | 0.948 || 117.3 | A12 | Downloaded anew
-Michael | 2016-02-02 | 0.956 | 0.950 || 7.92 | A13 |
-Michael | 2016-02-08 | 0.955 | 0.950 || 120.79 | A14 | Downloaded anew
-Michael | 2016-02-08 | 0.975 | 0.946 || 4.95 | A15 | Significant decrease in speed
-Michael | 2016-02-08 | 0.976 | 0.946 || 4.90 | A16 |
-Michael | 2016-02-16 | 0.975 | 0.947 || 5.95 | A17 |
-Michael | 2016-02-22 | 0.972 | 0.961 || 6.36 | A18 |
-Michael | 2016-02-22 | 0.971 | 0.964 || 6.48 | A19 |
-Michael | 2016-02-22 | 0.971 | 0.967 || 5.84 | A20 |
+Jie | 2015-02-12 |  0.87  | 0.85 | 0.86 |  8 | ACD | 
+Jie | 2015-05-11 | 0.72 | 0.56 | 0.64 | 23.2 | AEF |
+Jie | 2015-05-16 | 0.76 | 0.61 | 0.69 | 12.44 | AEFG |
+Jie | 2015-05-17 | 0.73 | 0.63 | 0.68 | 32 | AEFGH | Running time includes initial Scopus fetch
+Jie | 2015-05-17 | 0.74 | 0.64 | 0.69 | 12.49 | BEFGH |
+Jie | 2015-05-17 | 0.77 | 0.73 | 0.75 | 12.79 | BEFGHI | 
+Jie | 2015-05-17 | 0.76 | 0.71 | 0.74 | 12.75 | BEFGHIJ |
+Jie | 2015-05-17 | 0.77 | 0.61 | 0.69 | 12.92 | BEFGHIJK |  
+Jie | 2015-05-21 | 0.87 | 0.74 | 0.81 | 18.02 | BEFGHIL |
+Jie | 2015-07-14 | 0.71 | 0.47 | 0.59 | 4.96 | |
+Michael | 2015-07-15 | 0.71 | 0.47 | 0.59 | 3.11 | |
+Michael | 2015-07-16 | 0.71 | 0.48 | 0.60 | 6.97 | | First run after #78, #79, #46, #84, and #82 committed
+Jie | 2015-08-12 | 0.81 | 0.84 | 0.83 | | MNO |
+Michael | 2015-08-20 | 0.89 | 0.85 | 0.87 | | MNO |
+Michael | 2015-08-31 | 0.87 | 0.85 | 0.86 | 6.97 | MNOPQ |
+Michael | 2015-09-08 | 0.85 | 0.91 | 0.88 | 7.11 | RS |
+Michael | 2015-09-09 | 0.86 | 0.91 | 0.89 | 2.27 | T | Ran much faster this time, with database.properties pointing to the ReCiter database at med.cornell.edu rather than to the ReCiter database on my local machine
+Michael | 2015-09-10 | 0.89 | 0.90 | 0.90 | 2.71 | U |
+Michael | 2015-09-14 | 0.88 | 0.92 | 0.90 | 2.34 | TV |
+Michael | 2015-09-16 | 0.87 | 0.90 | 0.89 | 5.39 | W | Results archived at rc_analysis_20150916
+Michael | 2015-09-21 | 0.88 | 0.89 | 0.89 | 3.05 | X | Results archived at rc_analysis_20150921
+Michael | 2015-09-24 | 0.91 | 0.86 | 0.89 | 2.85* | Y | * Terminated with "String index out of range" error after 49 names processed; precision and recall are for these 49 names only
+Michael | 2015-09-29 | 0.91 | 0.83 | 0.87 | 3.11 | Z | Ran for all 63 names
+Michael | 2015-09-29 | 0.85 | 0.90 | 0.88 | 2.99 | A1 |
+Michael | 2015-11-3 | 0.72 | 0.66 | 0.69 | 0.28 | A2 | Dramatic increase in speed -- ran for the 63 names in just 17 seconds
+Michael | 2015-11-13 | 0.89 | 0.83 | 0.86 | 0.69 | A3 |
+Michael | 2015-11-13 | 0.84 | 0.90 | 0.87 | 0.61 | A4 |
+Michael | 2015-12-04 | 0.86 | 0.90 | 0.88 | 0.66 | A5 |
+Michael | 2015-12-07 | 0.83 | 0.90 | 0.87 | 1.59 | A6 |
+Michael | 2015-12-08 | 0.94 | 0.85 | 0.90 | 0.56 | A7 |
+Michael | 2015-12-09 | 0.97 | 0.85 | 0.91 | 16.13 | A8 | Ran ReCiter remotely
+Michael | 2015-12-11 | 0.98 | 0.87 | 0.93 | 0.66 | A9 |
+Michael | 2016-01-13 | 0.97 | 0.87 | 0.92 | 10.3 | A10 | Re-retrieved data for jdw2003; ran ReCiter remotely
+Michael | 2016-01-25 | 0.97 | 0.90 | 0.94 | 10.4 | A11 | Ran ReCiter remotely
+Michael | 2016-02-02 | 0.953 | 0.948 | 0.951 | 117.3 | A12 | Downloaded anew
+Michael | 2016-02-02 | 0.956 | 0.950 | 0.953 | 7.92 | A13 |
+Michael | 2016-02-08 | 0.955 | 0.950 | 0.953 | 120.79 | A14 | Downloaded anew
+Michael | 2016-02-08 | 0.975 | 0.946 | 0.961 | 4.95 | A15 | Significant decrease in speed
+Michael | 2016-02-08 | 0.976 | 0.946 | 0.961 | 4.90 | A16 |
+Michael | 2016-02-16 | 0.975 | 0.947 | 0.961 | 5.95 | A17 |
+Michael | 2016-02-22 | 0.972 | 0.961 | 0.967 | 6.36 | A18 |
+Michael | 2016-02-22 | 0.971 | 0.964 | 0.968 | 6.48 | A19 |
+Michael | 2016-02-22 | 0.971 | 0.967 | 0.969 | 5.84 | A20 |
 Michael | 2016-03-01 | 0.972 | 0.969 | 0.971 | 5.57 | A21 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
