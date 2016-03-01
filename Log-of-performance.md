@@ -47,7 +47,8 @@ Michael | 2016-02-16 | 0.975 | 0.947 | 0.961 | 5.95 | A17 |
 Michael | 2016-02-22 | 0.972 | 0.961 | 0.967 | 6.36 | A18 |
 Michael | 2016-02-22 | 0.971 | 0.964 | 0.968 | 6.48 | A19 |
 Michael | 2016-02-22 | 0.971 | 0.967 | 0.969 | 5.84 | A20 |
-Michael | 2016-03-01 | 0.972 | 0.969 | 0.971 | 5.57 | A21 |
+Michael | 2016-03-01 | 0.9722 | 0.9695 | 0.9708 | 5.57 | A21 |
+Michael | 2016-03-01 | 0.9722 | 0.9696 | 0.9709 | 5.34 | A22 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -96,3 +97,4 @@ Michael | 2016-03-01 | 0.972 | 0.969 | 0.971 | 5.57 | A21 |
 - A19 - Changed MeshMajorStrategy threshold from 0.4 to 0.35
 - A20 - Removed assumption that a MeSH heading is a major term for all articles; fixed issue for selecting the wrong author - someone who shares the same surname but has a different first name - when removing articles by name
 - A21 - Fixed name matching for bsg2001; updated gold standard for four articles
+- A22 - Changed MeshMajorStrategy threshold from 0.35 to 0.38
