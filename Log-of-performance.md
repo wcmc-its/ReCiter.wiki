@@ -49,10 +49,11 @@ Michael | 2016-02-22 | 0.971 | 0.964 | 0.968 | 6.48 | A19 |
 Michael | 2016-02-22 | 0.971 | 0.967 | 0.969 | 5.84 | A20 |
 Michael | 2016-03-01 | 0.9722 | 0.9695 | 0.9708 | 5.57 | A21 |
 Michael | 2016-03-01 | 0.9722 | 0.9696 | 0.9709 | 5.34 | A22 |
+Michael | 2016-03-03 | 0.9725 | 0.9677 | 0.9701 | 5.83 | A23 | Slight decrease in recall
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
-- C - No TF-IDF weigthing
+- C - No TF-IDF weighting
 - D - assuming optimal phase two matching
 - E - Journal similarity
 - F - Year discrepancy
@@ -98,3 +99,4 @@ Michael | 2016-03-01 | 0.9722 | 0.9696 | 0.9709 | 5.34 | A22 |
 - A20 - Removed assumption that a MeSH heading is a major term for all articles; fixed issue for selecting the wrong author - someone who shares the same surname but has a different first name - when removing articles by name
 - A21 - Fixed name matching for bsg2001; updated gold standard for four articles
 - A22 - Changed MeshMajorStrategy threshold from 0.35 to 0.38
+- A23 - Fix for jdw2003 - 20489506 - this is matching to DT Warren but it is not logically conceivable. Cause of bug: When none of the authors in the article matches the name of the target author by last name and first name initial, that article should be removed from the selected cluster.
