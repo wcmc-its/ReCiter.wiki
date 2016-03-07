@@ -50,6 +50,7 @@ Michael | 2016-02-22 | 0.971 | 0.967 | 0.969 | 5.84 | A20 |
 Michael | 2016-03-01 | 0.9722 | 0.9695 | 0.9708 | 5.57 | A21 |
 Michael | 2016-03-01 | 0.9722 | 0.9696 | 0.9709 | 5.34 | A22 |
 Michael | 2016-03-03 | 0.9725 | 0.9677 | 0.9701 | 5.83 | A23 | Slight decrease in recall
+Michael | 2016-03-07 | 0.9737 | 0.9671 | 0.9749 | 41.17 | A24 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -100,3 +101,4 @@ Michael | 2016-03-03 | 0.9725 | 0.9677 | 0.9701 | 5.83 | A23 | Slight decrease i
 - A21 - Fixed name matching for bsg2001; updated gold standard for four articles
 - A22 - Changed MeshMajorStrategy threshold from 0.35 to 0.38
 - A23 - Fix for jdw2003 - 20489506 - this is matching to DT Warren but it is not logically conceivable. Cause of bug: When none of the authors in the article matches the name of the target author by last name and first name initial, that article should be removed from the selected cluster.
+- A24 - Updated fix for jdw2003
