@@ -52,6 +52,7 @@ Michael | 2016-03-01 | 0.9722 | 0.9696 | 0.9709 | 5.34 | A22 |
 Michael | 2016-03-03 | 0.9725 | 0.9677 | 0.9701 | 5.83 | A23 | Slight decrease in recall
 Michael | 2016-03-07 | 0.9737 | 0.9671 | 0.9749 | 41.17 | A24 |
 Michael | 2016-03-15 | 0.9657 | 0.9792 | 0.9724 | 55.00 | A25 |
+Michael | 2016-03-21 | 0.9654 | 0.9757 | 0.9706 | 5.25 | A26 | Added 38 PMIDs to gold standard
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
