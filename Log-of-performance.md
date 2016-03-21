@@ -104,3 +104,4 @@ Michael | 2016-03-15 | 0.9657 | 0.9792 | 0.9724 | 55.00 | A25 |
 - A23 - Fix for jdw2003 - 20489506 - this is matching to DT Warren but it is not logically conceivable. Cause of bug: When none of the authors in the article matches the name of the target author by last name and first name initial, that article should be removed from the selected cluster.
 - A24 - Updated fix for jdw2003
 - A25 - If an author in question doesn't have an "affiliation" listed in the PubMed article, an "affiliation" is selected from the first co-author in the author list in the PubMed article whose affiliation string has length greater than 1.
+- A26 - Added PubMed article retrieval by sponsor award ids.
