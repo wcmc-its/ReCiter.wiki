@@ -53,7 +53,8 @@ Michael | 2016-03-03 | 0.9725 | 0.9677 | 0.9701 | 5.83 | A23 | Slight decrease i
 Michael | 2016-03-07 | 0.9737 | 0.9671 | 0.9749 | 41.17 | A24 |
 Michael | 2016-03-15 | 0.9657 | 0.9792 | 0.9724 | 55.00 | A25 |
 Michael | 2016-03-21 | 0.9654 | 0.9757 | 0.9706 | 5.25 | A26 | Added 38 PMIDs to gold standard
-Jie | 2016-04-13 | 0.9467 | 0.9153 | 0.9310 | unknown (logged by MB) | A27 |
+Jie | 2016-04-12 | 0.9467 | 0.9153 | 0.9310 | unknown (logged by MB) | A27 |
+Jie | 2016-04-13 | 0.9703 | 0.9617 | 0.9660 | 35.65 | A28 |
 ### Conditions
 - A - 64 CWIDs - https://github.com/wcmc-its/ReCiter/blob/master/test_data_64_cwid.txt
 - B - 63 CWIDs (does not include cmedina)
@@ -107,4 +108,5 @@ Jie | 2016-04-13 | 0.9467 | 0.9153 | 0.9310 | unknown (logged by MB) | A27 |
 - A24 - Updated fix for jdw2003
 - A25 - If an author in question doesn't have an "affiliation" listed in the PubMed article, an "affiliation" is selected from the first co-author in the author list in the PubMed article whose affiliation string has length greater than 1.
 - A26 - Added PubMed article retrieval by sponsor award ids.
-- A27 - Update to ESearch handler, issues 119 139 and 142, added ReCiterFetchArticles, updated ReCiter fetcher so that it first checks last name and first initial. 
+- A27 - Update to ESearch handler, issues 119 139 and 142, added ReCiterFetchArticles, updated ReCiter fetcher so that it first checks last name and first initial.
+- A28 - Updated gold standard, then Ran ReCiterFetchArticles.java, ReCiterFetchUpdatedArticles.java, and ReCiterExample.java in sequence. Excludes ajmarcus due to article download problem.`
