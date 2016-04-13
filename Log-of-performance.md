@@ -109,4 +109,4 @@ Jie | 2016-04-13 | 0.9703 | 0.9617 | 0.9660 | 35.65 | A28 |
 - A25 - If an author in question doesn't have an "affiliation" listed in the PubMed article, an "affiliation" is selected from the first co-author in the author list in the PubMed article whose affiliation string has length greater than 1.
 - A26 - Added PubMed article retrieval by sponsor award ids.
 - A27 - Update to ESearch handler, issues 119 139 and 142, added ReCiterFetchArticles, updated ReCiter fetcher so that it first checks last name and first initial.
-- A28 - Updated gold standard, then Ran ReCiterFetchArticles.java, ReCiterFetchUpdatedArticles.java, and ReCiterExample.java in sequence. Excludes ajmarcus due to article download problem.`
+- A28 - Updated gold standard, then Ran ReCiterFetchArticles.java, ReCiterFetchUpdatedArticles.java, and ReCiterExample.java in sequence. Excludes ajmarcus due to article download problem.
