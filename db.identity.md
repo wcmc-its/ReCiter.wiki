@@ -58,14 +58,19 @@ public class Identity {
 ```
 
 # Sample Code
+### find all identity
+
 ```javascript
-// find all identity
 db.identity.find();
+```
 
-// find a single identity
+### find a single identity
+```javascript
 db.identity.find({"cwid": "jil3004"});
+```
 
-// insert a document (i.e., entry)
+### insert a document (i.e., entry)
+```javascript
 db.identity.insert({
 "cwid": "jil3004", 
 "authorName": 
@@ -80,11 +85,15 @@ db.identity.insert({
 	"jil3004@med.cornell.edu"
 ]  	
 });
+```
 
-// deleting an entry
+### deleting an entry
+```javascript
 db.identity.deleteOne({"cwid": "jil3004"});
+```
 
-// updating an entry
+### updating an entry
+```javascript
 db.identity.update(
 	{"cwid": "jil3004"}, 
 	{
