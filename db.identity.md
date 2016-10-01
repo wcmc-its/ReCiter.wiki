@@ -69,7 +69,7 @@ db.identity.find();
 db.identity.find({"cwid": "jil3004"});
 ```
 
-### insert a document (i.e., entry)
+### insert an identity
 ```javascript
 db.identity.insert({
 "cwid": "jil3004", 
@@ -87,12 +87,12 @@ db.identity.insert({
 });
 ```
 
-### deleting an entry
+### deleting an identity
 ```javascript
 db.identity.deleteOne({"cwid": "jil3004"});
 ```
 
-### updating an entry
+### updating an identity
 ```javascript
 db.identity.update(
 	{"cwid": "jil3004"}, 
