@@ -6,6 +6,14 @@ public class ESearchResult {
 	private ESearchPmid eSearchPmid;
 ...
 }
+
+public class ESearchPmid {
+
+	private List<Long> pmids;
+	private String retrievalStrategyName;
+	private LocalDateTime retrievalDate;
+...
+}
 ```
 
 ```javascript
