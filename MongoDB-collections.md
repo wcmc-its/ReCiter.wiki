@@ -61,6 +61,9 @@ public class Identity {
 // find all identity
 db.identity.find();
 
+// find a single identity
+db.identity.find({"cwid": "jil3004"});
+
 // insert a document (i.e., entry)
 db.identity.insert({
 "cwid": "jil3004", 
@@ -76,4 +79,17 @@ db.identity.insert({
 	"jil3004@med.cornell.edu"
 ]  	
 });
+
+// deleting an entry
+db.identity.deleteOne({"cwid": "jil3004"});
+
+// updating an entry
+db.identity.update(
+	{"cwid": "jil3004"}, 
+	{
+	  $set: {
+	    email: ["jie265@gmail.com"]
+	  }
+	}
+);
 ```
