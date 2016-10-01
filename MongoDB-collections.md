@@ -21,3 +21,36 @@ public class Identity {
 	private List<Grant> grants;
 	private List<String> keywords;
 	private List<PubMedAlias> pubMedAliases;
+
+```javascript
+{ 
+    "_id" : ObjectId("57b35b7a96126326707a8065"), 
+    "_class" : "reciter.database.mongo.model.Identity", 
+    "cwid" : "mbe9001", 
+    "authorName" : {
+        "firstName" : "Marc", 
+        "firstInitial" : "M", 
+        "middleName" : "B.", 
+        "middleInitial" : "B", 
+        "lastName" : "Ehrenpreis"
+    }, 
+    "emails" : [
+        "mbe9001@nyp.org"
+    ], 
+    "departments" : [
+        "Anesthesiology"
+    ], 
+    "title" : "Clinical Assistant Professor of Anesthesiology", 
+    "affiliations" : [
+        "New York Presbyterian - Queens"
+    ], 
+    "bachelor" : {
+        "degreeYear" : NumberInt(1976)
+    }, 
+    "masters" : {
+        "degreeYear" : NumberInt(0)
+    }, 
+    "doctoral" : {
+        "degreeYear" : NumberInt(1981)
+    }
+}
