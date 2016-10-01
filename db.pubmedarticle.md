@@ -1,4 +1,6 @@
 #Java class
+
+There are many classes. Here are some of them:
 ```java
 @Document(collection = "pubmedarticle")
 public class PubMedArticle {
@@ -55,4 +57,35 @@ public class MedlineCitationPMID {
 ...
 }
 ```
-etc...
+
+# JSON example
+```javascript
+{ 
+    "_id" : ObjectId("57b3c909febe6a1d38795039"), 
+    "_class" : "reciter.model.pubmed.PubMedArticle", 
+    "medlineCitation" : {
+        "medlineCitationPMID" : {
+            "pmid" : NumberLong(18751071)
+        }, 
+        "article" : {
+            "journal" : {
+                "journalIssue" : {
+                    "pubDate" : {
+                        "year" : "1997"
+                    }
+                }, 
+                "title" : "The Western journal of medicine", 
+                "isoAbbreviation" : "West. J. Med."
+            }, 
+            "articleTitle" : "Poem: the disease.", 
+            "authorList" : [
+                {
+                    "lastName" : "Marcus", 
+                    "foreName" : "A", 
+                    "initials" : "A"
+                }
+            ]
+        }
+    }
+}
+```
