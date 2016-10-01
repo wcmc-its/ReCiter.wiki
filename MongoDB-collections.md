@@ -58,5 +58,22 @@ public class Identity {
 
 # Sample Code
 ```javascript
-db.identity.find(); // find all identity
+// find all identity
+db.identity.find();
+
+// insert a document (i.e., entry)
+db.identity.insert({
+"cwid": "jil3004", 
+"authorName": 
+{
+	"firstName": "Jie",
+	"firstInitial": "J",
+	"middleName": "",
+  	"middleInitial": "",
+  	"lastName": "Lin"
+},
+"email": [
+	"jil3004@med.cornell.edu"
+]  	
+});
 ```
