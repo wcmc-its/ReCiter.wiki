@@ -1,5 +1,6 @@
 Identity has the following fields:
 
+```java
 `@Document(collection = "identity")`
 `public class Identity {`
 
