@@ -1,4 +1,5 @@
 #Java class
+```java
 @Document(collection = "pubmedarticle")
 public class PubMedArticle {
 	
