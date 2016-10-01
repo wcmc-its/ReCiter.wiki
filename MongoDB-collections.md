@@ -1,4 +1,4 @@
-Identity has the following fields:
+# db.identity
 
 ```java
 @Document(collection = "identity")
