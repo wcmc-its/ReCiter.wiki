@@ -17,7 +17,7 @@ public class ESearchPmid {
 ...
 }
 ```
-# Document json format example
+# JSON example
 
 ```javascript
 { 
