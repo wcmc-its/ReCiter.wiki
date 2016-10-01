@@ -22,7 +22,7 @@ public class Identity {
 	private List<String> keywords;
 	private List<PubMedAlias> pubMedAliases;
 ```
-# Document json format example
+# JSON example
 ```javascript
 { 
     "_id" : ObjectId("57b35b7a96126326707a8065"), 
