@@ -1,3 +1,5 @@
+#Java class
+
 ```Java
 @Document(collection = "esearchresult")
 public class ESearchResult {
@@ -15,6 +17,7 @@ public class ESearchPmid {
 ...
 }
 ```
+# Document json format example
 
 ```javascript
 { 
