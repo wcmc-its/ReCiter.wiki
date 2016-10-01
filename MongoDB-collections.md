@@ -55,3 +55,8 @@ public class Identity {
     }
 }
 ```
+
+# Sample Code
+```javascript
+db.identity.find(); // find all identity
+```
