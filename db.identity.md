@@ -1,4 +1,4 @@
-# db.identity
+# Java class
 
 ```java
 @Document(collection = "identity")
