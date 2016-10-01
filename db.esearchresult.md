@@ -4,4 +4,6 @@ public class ESearchResult {
 
 	private String cwid;
 	private ESearchPmid eSearchPmid;
+...
+}
 ```
