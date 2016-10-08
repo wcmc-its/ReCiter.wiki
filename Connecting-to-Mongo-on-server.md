@@ -13,3 +13,5 @@ In order to connect to the Mongo Server on reciter.med.cornell.edu, please follo
 8. Connection should be successful.
 
 ![](https://cloud.githubusercontent.com/assets/5439378/19215751/8b6ef67a-8d74-11e6-8aa8-41bbce482209.PNG)
+9. Do a simple query on collection 'testcollection'.
+![](https://cloud.githubusercontent.com/assets/5439378/19215779/4f7390ee-8d75-11e6-9457-b6826388ce7b.PNG)
