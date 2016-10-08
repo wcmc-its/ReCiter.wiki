@@ -10,6 +10,6 @@ In order to connect to the Mongo Server on reciter.med.cornell.edu, please follo
 6. Edit 'SSH Tunnel' tab as follows:
 ![](https://cloud.githubusercontent.com/assets/5439378/19215739/4cff2b9e-8d74-11e6-83db-ebf7409cec8c.PNG)
 7. Click 'Test Connection' and enter your UNIX password.
-
 8. Connection should be successful.
+
 ![](https://cloud.githubusercontent.com/assets/5439378/19215751/8b6ef67a-8d74-11e6-8aa8-41bbce482209.PNG)
