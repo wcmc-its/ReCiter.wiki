@@ -1,3 +1,0 @@
-Custom sidebar
-* One
-* Two
