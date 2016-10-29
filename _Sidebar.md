@@ -13,5 +13,8 @@
 * [[db.pubmedarticle]]
 * [[db.scopusarticle]]
 
+**Connecting to Server**
+* [[Connecting to Mongo on server]]
+
 **Technical Walkthrough**
 * [[Technical walkthrough]]
