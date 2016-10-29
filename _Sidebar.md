@@ -1,5 +1,5 @@
 **ReCiter**
-* [[Getting started]]
+* [[Home]]
 
 **Installation**
 * [[Server Installation]]
