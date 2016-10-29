@@ -7,7 +7,7 @@
 * [[Database Installation]]
 
 **MongDB Collections**
-* [[MongoDB collection: db.esearchresult]]
+* [[db.esearchresult]]
 
 **Technical Walkthrough**
 * [[Technical walkthrough]]
