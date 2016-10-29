@@ -8,6 +8,10 @@
 
 **MongDB Collections**
 * [[db.esearchresult]]
+* [[db.identity]]
+* [[db.meshterm]]
+* [[db.pubmedarticle]]
+* [[db.scopusarticle]]
 
 **Technical Walkthrough**
 * [[Technical walkthrough]]
