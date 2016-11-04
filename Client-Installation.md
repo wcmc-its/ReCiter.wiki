@@ -1,4 +1,4 @@
-To run ReCiter web interface on your local machine. Please do the following.
+To run ReCiter web interface on your local machine please do the following:
 
 1. Install the latest version of node.js and npm.
 2. git clone `https://github.com/wcmc-its/ReCiter-AdminPanel.git`.
