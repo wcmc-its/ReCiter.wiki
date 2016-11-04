@@ -1,4 +1,4 @@
-## Installation Pre-requisites:
+## Installation prerequisites:
 1. Install [jdk 8] (http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) or higher.
 2. Install `git`.
 3. git clone `https://github.com/wcmc-its/ReCiter.git`
