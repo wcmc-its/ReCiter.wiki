@@ -1,5 +1,24 @@
 Welcome to the ReCiter wiki!
 
+Why ReCiter?
+
+ReCiter uses institutional data to make inferences regarding author identity. ReCiter is designed for use with PubMed data.
+
+What are the basic technologies used in ReCiter?
+
+MongoDB. Used by ReCiter to store data about researchers and publications.
+Spring Framework. Application framework used to implement ReCiter.
+Java. ReCiter is written in Java.
+Scopus (optional). Bibliographic database used to harvest affiliations – this is especially useful for cases where affiliation data is not present in the PubMed record.
+
+How do I use ReCiter?
+
+You'll need to install MongoDB on a server; install the Spring Framework; and import data into MongoDB.
+
+How accurate is ReCiter?
+
+Accuracy depends on the amount of data available to ReCiter. Certain types of data have greater disambiguation power than others. Data on ReCiter's accuracy at Weill Cornell is available at https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003. 
+
 The original vision for ReCiter is at _[Original vision](original-vision)_. Details on the plan for implementing ReCiter at WCMC are at _[Implementation of ReCiter at WCMC](Implementation-of-ReCiter-at-WCMC)_.
 
 A walkthrough of how ReCiter operates, including pseudocode, is provided at _[Technical walkthrough](Technical-walkthrough)_.
