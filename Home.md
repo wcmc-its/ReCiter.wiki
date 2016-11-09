@@ -35,7 +35,7 @@ Accuracy depends on the amount of data available to ReCiter. Certain types of da
 [[Connecting to Mongo on server]]
 
 # Technical Walkthrough
-## A walkthrough of how ReCiter operates, including pseudocode, is provided at _[Technical walkthrough](Technical-walkthrough)_.
+A walkthrough of how ReCiter operates, including pseudocode, is provided at _[Technical walkthrough](Technical-walkthrough)_.
 
 # History of ReCiter
 The original vision for ReCiter is at _[Original vision](original-vision)_. Details on the plan for implementing ReCiter at WCM are at _[Implementation of ReCiter at WCMC](Implementation-of-ReCiter-at-WCMC)_.
