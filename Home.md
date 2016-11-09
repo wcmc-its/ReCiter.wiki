@@ -20,16 +20,16 @@ You'll need to install MongoDB on a server; install the Spring Framework; and im
 Accuracy depends on the amount of data available to ReCiter. Certain types of data have greater disambiguation power than others. Data on ReCiter's accuracy at Weill Cornell is available at https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003.
 
 # Installation
-[[Server Installation]]
-[[Client Installation]]
-[[Database Installation]]
+* [[Server Installation]]
+* [[Client Installation]]
+* [[Database Installation]]
 
 # Importing data
-[[db.esearchresult]]
-[[db.identity]]
-[[db.meshterm]]
-[[db.pubmedarticle]]
-[[db.scopusarticle]]
+* [[db.esearchresult]]
+* [[db.identity]]
+* [[db.meshterm]]
+* [[db.pubmedarticle]]
+* [[db.scopusarticle]]
 
 # Connecting to Server
 [[Connecting to Mongo on server]]
