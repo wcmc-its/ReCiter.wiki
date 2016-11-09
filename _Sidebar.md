@@ -6,7 +6,7 @@
 * [[Client Installation]]
 * [[Database Installation]]
 
-**MongDB Collections**
+**Importing Data**
 * [[db.esearchresult]]
 * [[db.identity]]
 * [[db.meshterm]]
