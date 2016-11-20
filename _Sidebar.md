@@ -31,3 +31,6 @@
 * [[Journal Strategy]]
 * [[Citizenship Strategy]]
 * [[Article Size Strategy]]
+
+**Article Removal Strategies**
+* [[Year Discrepancy Strategy]]
