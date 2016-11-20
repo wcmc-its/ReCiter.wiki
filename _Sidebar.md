@@ -24,3 +24,6 @@
 * [[Department Strategy]]
 * [[Known Coinvestigator Strategy]]
 * [[Weill Cornell Affiliation Strategy]]
+
+**Article Selection Strategies**
+* [[String Matching Affiliation Strategy]]
