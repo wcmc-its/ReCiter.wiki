@@ -2,7 +2,7 @@ This strategy works as follows:
 
 For each author in the article that it is currently considering, if the affiliation contains one of following (case insensitive):
 
-"weill cornell", "weill-cornell", "weill medical", "cornell medical center", "Memorial Sloan-Kettering Cancer Center", "Sloan-Kettering", "Sloan Kettering"
+`"weill cornell", "weill-cornell", "weill medical", "cornell medical center", "Memorial Sloan-Kettering Cancer Center", "Sloan-Kettering", "Sloan Kettering"`
 
 then we select this entire cluster.
 
