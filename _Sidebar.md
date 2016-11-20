@@ -28,3 +28,4 @@
 **Article Selection Strategies**
 * [[String Matching Affiliation Strategy]]
 * [[Coauthor Strategy]]
+* [[Journal Strategy]]
