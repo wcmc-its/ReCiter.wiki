@@ -1,0 +1,3 @@
+This strategy works by comparing the current article that we are considering and all the articles in an already selected cluster. It checks the number of mutual coauthors by checking first name, middle name, and last name. And if the number of mutual coauthors is positive, then it moves this current article into that selected cluster.
+
+[CoauthorStrategy] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/article/coauthor/strategy/CoauthorStrategy.java)
