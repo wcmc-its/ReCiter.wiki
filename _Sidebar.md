@@ -34,3 +34,4 @@
 
 **Article Removal Strategies**
 * [[Year Discrepancy Strategy]]
+* [[Remove By Name Strategy]]
