@@ -1,6 +1,7 @@
 ### esearchResults
 esearchResults contains the PubMed query constructed by ReCiter, number of articles returned for each query, retrieval strategy used and the date of retrieval.
 
+```javascript```
 `"esearchResults": [`
 `{`
 `"cwid": "wcb2001",`
