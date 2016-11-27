@@ -2,8 +2,8 @@
 
 ```javascript```
 "clusterIdToMeshCount": {
-"1": {
-"Peptides": 12,
+"1": { // cluster id
+"Peptides": 12, // meSH and its frequency that appears in the PubMed articles in that cluster id 1
 "Bacillus subtilis": 4,
 "Leucine Zippers": 4,
 "Amides": 4,
