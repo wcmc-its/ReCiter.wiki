@@ -24,38 +24,52 @@ public class Identity {
 ```
 # JSON example
 ```javascript
+
+
 { 
     "_id" : ObjectId("57b35b7a96126326707a8065"), 
     "_class" : "reciter.database.mongo.model.Identity", 
     "cwid" : "mbe9001", 
-    "authorName" : {
+    "primaryName" : {
         "firstName" : "Marc", 
         "firstInitial" : "M", 
         "middleName" : "B.", 
-        "middleInitial" : "B", 
+        "middleInitial" : "B",   /* Is middle initial necessary? Can't it be inferred? */
         "lastName" : "Ehrenpreis"
     }, 
-    "emails" : [
+    "alternateNames" : {
+    	{"firstName":"Marc", "middleName":"Byron", "lastName":"Ehrenpreis"}, 
+    	{"firstName":"Mark", "middleName":"", "lastName":"Ehrenpreis-Smith"}, 
+    }, 
+    "emails" :  {
+        "mbe9001@med.cornell.edu",
         "mbe9001@nyp.org"
-    ], 
-    "departments" : [
-        "Anesthesiology"
-    ], 
+    }, 
+
+    "knownRelationships" : {   
+    	{"firstName":"John", "middleName":"H.", "lastName":"Doe", "type":"advisor"}, 
+    	{"firstName":"Anna", "middleName":"Mary", "lastName":"Smith", "type":"co-investigator"}, 
+    	{"firstName":"Peter", "middleName":"Mark", "lastName":"Jones", "type":"co-investigator"}
+    }, 
+    "grants" :  {
+        "NS048120",
+        "NS030687"
+    }, 
+    "departments" : {
+        "Anesthesiology",
+        "Public Health"
+    }, 
     "title" : "Clinical Assistant Professor of Anesthesiology", 
-    "affiliations" : [
-        "New York Presbyterian - Queens"
-    ], 
-    "bachelor" : {
-        "degreeYear" : NumberInt(1976)
+    "institutions" : {
+        {"New York Presbyterian - Queens", "type":"primaryAffiliation"},
+        {"Weill Cornell", "type":"residency"}
+        {"Hospital for Special Surgery", "type":"education"}
     }, 
-    "masters" : {
-        "degreeYear" : NumberInt(0)
-    }, 
-    "doctoral" : {
-        "degreeYear" : NumberInt(1981)
+    "degreeYear" : {
+		"bachelorYear": NumberInt(1976),
+		"doctoralYear": NumberInt(1982)
     }
-}
-```
+}```
 
 # Sample Code
 ### find all identity
