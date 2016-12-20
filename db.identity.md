@@ -37,39 +37,70 @@ public class Identity {
         "middleInitial" : "B", 
         "lastName" : "Ehrenpreis"
     }, 
-    "alternateNames" : {
+    "alternateNames" : [
     	{"firstName":"Marc", "firstInitial": "M", "middleName":"Byron", "middleInitial": "B", "lastName":"Ehrenpreis"}, 
     	{"firstName":"Mark", "firstInitial": "M", "middleName":"", "middleInitial": "", "lastName":"Ehrenpreis-Smith"}, 
-    }, 
+    ], 
     "emails" :  {
         "mbe9001@med.cornell.edu",
         "mbe9001@nyp.org"
     }, 
 
-    "knownRelationships" : {   
-    	{"name": {"firstName":"John", "firstInitial": "J", "middleName":"H.", "middleInitial": "H", "lastName":"Doe"}, "type":"advisor"}, 
-    	{"name": {"firstName":"Anna", "firstInitial": "A", "middleName":"Mary", "middleInitial": "M", "lastName":"Smith"}, "type":"co-investigator"}, 
-    	{"name:" {"firstName":"Peter", "firstInitial": "P", "middleName":"Mark", "middleInitial": "M", "lastName":"Jones"}, "type":"co-investigator"}
-    }, 
-    "grants" :  {
+    "knownRelationships" : [
+    	"knownRelationships" : [
+            {
+                "cwid" : "nyc2001", 
+                "name" : {
+                    "firstName" : "Noel", 
+                    "firstInitial" : "N", 
+                    "middleName" : "Y", 
+                    "middleInitial" : "Y", 
+                    "lastName" : "Calingasan"
+                }, 
+                "type" : "co-investigator"
+            }, 
+            {
+                "cwid" : "yac2002", 
+                "name" : {
+                    "firstName" : "Yana", 
+                    "firstInitial" : "Y", 
+                    "middleName" : "", 
+                    "middleInitial" : "", 
+                    "lastName" : "Cen"
+                }, 
+                "type" : "co-investigator"
+            }, 
+            {
+                "cwid" : "fbeal", 
+                "name" : {
+                    "firstName" : "M", 
+                    "firstInitial" : "M", 
+                    "middleName" : "Flint", 
+                    "middleInitial" : "F", 
+                    "lastName" : "Beal"
+                }, 
+                "type" : "co-investigator"
+            }
+    ], 
+    "grants" :  [
         "NS048120",
         "NS030687"
-    }, 
-    "departments" : {
+    ], 
+    "departments" : [
         "Anesthesiology",
         "Public Health"
-    }, 
-    "personTypes" : {
+    ], 
+    "personTypes" : [
         "academic",
         "academic-faculty",
         "academic-faculty-weillfulltime"
-    }, 
+    ], 
     "title" : "Clinical Assistant Professor of Anesthesiology", 
-    "institutions" : {
+    "institutions" : [
         {"New York Presbyterian - Queens", "type":"primaryAffiliation"},
         {"Weill Cornell", "type":"residency"}
         {"Hospital for Special Surgery", "type":"education"}
-    }, 
+    ], 
     "degreeYear" : {
 		"bachelorYear": NumberInt(1976),
 		"doctoralYear": NumberInt(1982)
