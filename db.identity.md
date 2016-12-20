@@ -34,7 +34,7 @@ public class Identity {
         "firstName" : "Marc", 
         "firstInitial" : "M", 
         "middleName" : "B.", 
-        "middleInitial" : "B",   /* Is middle initial necessary? Can't it be inferred? */
+        "middleInitial" : "B", 
         "lastName" : "Ehrenpreis"
     }, 
     "alternateNames" : {
