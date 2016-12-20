@@ -12,7 +12,7 @@ public class Identity {
 	private String title; // title of the person
 	private List<String> institutions; // institutions
 	private Education degreeYear; // degreeYear
-	private list<String> personType; // types of person: i.e., academic, academic-faculty, etc...
+	private List<String> personTypes; // types of person: i.e., academic, academic-faculty, etc...
 	private String program; // program the person is in.
 	private List<String> boardCertifications; // board certifications
 	private String citizenship; // citizenship
