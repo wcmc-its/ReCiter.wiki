@@ -38,8 +38,8 @@ public class Identity {
         "lastName" : "Ehrenpreis"
     }, 
     "alternateNames" : {
-    	{"firstName":"Marc", "middleName":"Byron", "lastName":"Ehrenpreis"}, 
-    	{"firstName":"Mark", "middleName":"", "lastName":"Ehrenpreis-Smith"}, 
+    	{"firstName":"Marc", "firstInitial": "M", "middleName":"Byron", "middleInitial": "B", "lastName":"Ehrenpreis"}, 
+    	{"firstName":"Mark", "firstInitial": "M", "middleName":"", "middleInitial": "", "lastName":"Ehrenpreis-Smith"}, 
     }, 
     "emails" :  {
         "mbe9001@med.cornell.edu",
@@ -47,9 +47,9 @@ public class Identity {
     }, 
 
     "knownRelationships" : {   
-    	{"firstName":"John", "middleName":"H.", "lastName":"Doe", "type":"advisor"}, 
-    	{"firstName":"Anna", "middleName":"Mary", "lastName":"Smith", "type":"co-investigator"}, 
-    	{"firstName":"Peter", "middleName":"Mark", "lastName":"Jones", "type":"co-investigator"}
+    	{"name": {"firstName":"John", "firstInitial": "J", "middleName":"H.", "middleInitial": "H", "lastName":"Doe"}, "type":"advisor"}, 
+    	{"name": {"firstName":"Anna", "firstInitial": "A", "middleName":"Mary", "middleInitial": "M", "lastName":"Smith"}, "type":"co-investigator"}, 
+    	{"name:" {"firstName":"Peter", "firstInitial": "P", "middleName":"Mark", "middleInitial": "M", "lastName":"Jones"}, "type":"co-investigator"}
     }, 
     "grants" :  {
         "NS048120",
