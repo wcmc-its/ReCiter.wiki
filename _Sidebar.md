@@ -8,7 +8,7 @@
 
 **Importing Data**
 * [[db.esearchresult]]
-* [[db.identity]]
+* _[Importing identity data](db.identity)_
 * [[db.meshterm]]
 * [[db.pubmedarticle]]
 * [[db.scopusarticle]]
