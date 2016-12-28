@@ -19,22 +19,8 @@
 **Technical Walkthrough**
 * [[Technical walkthrough]]
 
-**Cluster Selection Strategies**
-* [[Email Strategy]]
-* [[Department Strategy]]
-* [[Known Coinvestigator Strategy]]
-* [[Weill Cornell Affiliation Strategy]]
-
-**Article Selection Strategies**
-* [[String Matching Affiliation Strategy]]
-* [[Coauthor Strategy]]
-* [[Journal Strategy]]
-* [[Citizenship Strategy]]
-* [[Article Size Strategy]]
-
-**Article Removal Strategies**
-* [[Year Discrepancy Strategy]]
-* [[Remove By Name Strategy]]
+**ReCiter Strategies**
+* [[Strategies]]
 
 **ReCiter Report**
 * [[report: esearchResults]]
