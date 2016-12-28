@@ -1,4 +1,4 @@
-Strategies-combined.
+This page describes strategies that may be used by ReCiter in matching publications to target authors.
 
 # Cluster selection strategies
 
