@@ -26,7 +26,7 @@ Accuracy depends on the amount of data available to ReCiter. Certain types of da
 
 # Importing data
 * [[db.esearchresult]]
-* [_db.identity_](Importing identity data)
+* [Importing identity data](_db.identity_)
 * [[db.identity]]
 * [[db.meshterm]]
 * [[db.pubmedarticle]]
