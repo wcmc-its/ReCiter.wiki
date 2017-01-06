@@ -25,5 +25,6 @@
 **ReCiter Report**
 * _[Results of eSearch query](report%3A-esearchResults)_
 * [[report: esearchResults]]
+* _[MeSH major terms per cluster](report%3A-clusterIdToMeshCount)_
 * [[report: clusterIdToMeshCount]]
 * [[report: identity]]
