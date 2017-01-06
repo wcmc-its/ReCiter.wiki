@@ -7,7 +7,7 @@
 * [[Database Installation]]
 
 **Importing Data**
-* [[db.esearchresult]]
+* _[Importing data from PubMed](db.esearchresult)_
 * _[Importing identity data](db.identity)_
 * [[db.meshterm]]
 * [[db.pubmedarticle]]
