@@ -1,9 +1,8 @@
 There are two main options for running ReCiter on your local machine. You can run ReCiter as a standalone tool, or you can run it within Eclipse, an integrated development environment (IDE).
 
 ## Installing and running ReCiter as a standalone tool
-
 To run ReCiter web interface on your local machine please do the following:
-1. Open a terminal window
+1. Open a terminal window1. 
 2. Navigate to the directory where you would like to install ReCiter
 3. Enter the command: git clone `https://github.com/wcmc-its/ReCiter-AdminPanel.git`.
 4. Install ReCiter using Apache Maven by running the following command in your terminal window: mvn spring-boot:run
