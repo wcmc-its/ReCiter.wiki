@@ -25,4 +25,4 @@
 **ReCiter Reports**
 * _[Results of eSearch query](Results-of-eSearch-query)_
 * _[MeSH major terms per cluster](MeSH-major-terms-per-cluster)_
-* _[Identity](report%3A-identity)_
+* _[Identity](Identity)_
