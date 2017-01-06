@@ -23,7 +23,7 @@
 * [[Strategies]]
 
 **ReCiter Report**
-* _[Results of eSearch query](report: esearchResults)_
+* _[Results of eSearch query](report%3A-esearchResults)_
 * [[report: esearchResults]]
 * [[report: clusterIdToMeshCount]]
 * [[report: identity]]
