@@ -1,8 +1,7 @@
-There are two main options for running ReCiter on your local machine. You can run ReCiter as a standalone tool, or you can run it within Eclipse, an integrated development environment (IDE).
+There are two main options for running ReCiter on your local machine. If you just want to use ReCiter for author name disambiguation you might wish to run it as a standalone tool. If you want to contribute to ReCiter or if you are using it for research, you may choose to install and run it within Eclipse, an integrated development environment (IDE).
 
-## Installing and running ReCiter as a standalone tool
-To run ReCiter web interface on your local machine please do the following:
-1. Open a terminal window1. 
+## Installing and running ReCiter as a standalone tool.
+1. Open a terminal window.
 2. Navigate to the directory where you would like to install ReCiter
 3. Enter the command: git clone `https://github.com/wcmc-its/ReCiter-AdminPanel.git`.
 4. Install ReCiter using Apache Maven by running the following command in your terminal window: mvn spring-boot:run
@@ -17,3 +16,6 @@ To run ReCiter web interface on your local machine please do the following:
 6. Click Next
 7. In the "URI" box, type https://github.com/wcmc-its/ReCiter-AdminPanel.git
 8. In the Authentication panel, enter your login username and password for the GitHub repository
+9. Once the ReCiter project has finished compiling, right-click on the parent directory for the ReCiter project in the Package Explorer in Eclipse and select "Team, Pull"
+10. In the Package Explorer, right-click on src/main/java/reciter/Application.java and select "Run As, Java Application"
+11. Open a web browser and point it to: localhost:8080/reciter/all/analysis/
