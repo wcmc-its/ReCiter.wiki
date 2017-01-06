@@ -1,4 +1,5 @@
-Report: MeSH major terms per cluster
+Report: MeSH major terms per cluster<br>
+
 `clusterIdToMeshCount` contains a mapping of cluster id to count of meSH major terms in that cluster.
 
 ```javascript```
