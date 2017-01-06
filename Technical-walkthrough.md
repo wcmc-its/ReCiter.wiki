@@ -1,4 +1,4 @@
-
+![ReCiter architecture](https://github.com/wcmc-its/ReCiter/blob/master/ReCiter%20Architecture.png)
 ## Components of ReCiter
 The code for ReCiter consists of four main parts: database storage utilities, PubMed retriever and parser, Scopus retriever and parser, and ReCiter algorithm.
 
