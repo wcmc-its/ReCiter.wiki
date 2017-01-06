@@ -1,4 +1,4 @@
-Report: Identity<br>
+##Report: Identity<br>
 `identity` field in the report contains information regarding the person's first name, last name, affiliations, PubMed aliases (names retrieved from PubMed using email retrieval).
 
 ```javascript```
