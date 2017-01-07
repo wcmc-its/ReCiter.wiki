@@ -13,7 +13,7 @@ ReCiter uses institutional data to make inferences regarding author identity. Re
 
 ## **How do I use ReCiter?**
 
-You'll need to install MongoDB on a server; install the Spring Framework; and import data into MongoDB.
+You'll need to install MongoDB on a server, get a copy of the source code, import data into MongoDB and start the Spring Boot application.
 
 ## **How accurate is ReCiter?**
 
