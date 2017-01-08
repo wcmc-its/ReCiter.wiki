@@ -1,4 +1,5 @@
 [ReCiter Architecture](https://docs.google.com/drawings/d/1ThRdY10fcybautouaejnrTyJkevQZlvMq5aVo3593_w/edit?usp=sharing)
+
 1. Scopus, PubMed articles and person specific data are retrieved and stored into MongoDB on a recurrent basis.
 2. Web interface interacts with REST api exposed by ReCiter.
 3. ReCiter outputs analysis do MongoDB on a recurrent basis.
