@@ -3,7 +3,7 @@ There are two main options for running ReCiter on your local machine. If you jus
 ## Installing and running ReCiter as a standalone tool.
 1. Open a terminal window.
 2. Navigate to the directory where you would like to install ReCiter
-3. Enter the command: git clone `https://github.com/wcmc-its/ReCiter.git`.
+3. Enter the command: git clone https://github.com/wcmc-its/ReCiter.git.
 4. Start ReCiter using Spring-Boot framework by running the following command in your terminal window: mvn spring-boot:run
 5. Open a web browser to run analysis: localhost:8080/reciter/all/analysis/
 
@@ -14,7 +14,7 @@ There are two main options for running ReCiter on your local machine. If you jus
 4. From the Eclipse Welcome screen, click on "Checkout projects from Git"
 5. Click "Clone URI"
 6. Click Next
-7. In the "URI" box, type https://github.com/wcmc-its/ReCiter-AdminPanel.git
+7. In the "URI" box, type https://github.com/wcmc-its/ReCiter.git
 8. In the Authentication panel, enter your login username and password for the GitHub repository
 9. Once the ReCiter project has finished compiling, right-click on the parent directory for the ReCiter project in the Package Explorer in Eclipse and select "Team, Pull"
 10. In the Package Explorer, right-click on src/main/java/reciter/Application.java and select "Run As, Java Application"
