@@ -1,4 +1,9 @@
 ![ReCiter architecture](https://github.com/wcmc-its/ReCiter/blob/master/ReCiter%20Architecture.png)
+
+1. Scopus, PubMed articles and person specific data are retrieved and stored into MongoDB on a recurrent basis.
+2. Web interface interacts with REST api exposed by ReCiter.
+3. ReCiter outputs analysis do MongoDB on a recurrent basis.
+
 ## Components of ReCiter
 The code for ReCiter consists of four main parts: database storage utilities, PubMed retriever and parser, Scopus retriever and parser, and ReCiter algorithm.
 
