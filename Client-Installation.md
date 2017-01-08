@@ -3,7 +3,7 @@ There are two main options for running ReCiter on your local machine. If you jus
 ## Installing and running ReCiter as a standalone tool.
 1. Open a terminal window.
 2. Navigate to the directory where you would like to install ReCiter
-3. Enter the command: git clone `https://github.com/wcmc-its/ReCiter-AdminPanel.git`.
+3. Enter the command: git clone `https://github.com/wcmc-its/ReCiter.git`.
 4. Install ReCiter using Apache Maven by running the following command in your terminal window: mvn spring-boot:run
 5. Open a web browser and point it to: localhost:8080/reciter/all/analysis/
 
