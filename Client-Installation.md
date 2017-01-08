@@ -4,8 +4,8 @@ There are two main options for running ReCiter on your local machine. If you jus
 1. Open a terminal window.
 2. Navigate to the directory where you would like to install ReCiter
 3. Enter the command: git clone `https://github.com/wcmc-its/ReCiter.git`.
-4. Install ReCiter using Apache Maven by running the following command in your terminal window: mvn spring-boot:run
-5. Open a web browser and point it to: localhost:8080/reciter/all/analysis/
+4. Start ReCiter using Spring-Boot framework by running the following command in your terminal window: mvn spring-boot:run
+5. Open a web browser to run analysis: localhost:8080/reciter/all/analysis/
 
 ## Installing and running ReCiter using the Eclipse integrated development environment
 1. Download the latest version of Eclipse from http://www.eclipse.org
