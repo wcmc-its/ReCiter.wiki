@@ -6,7 +6,7 @@
 * [[Client Installation]]
 * [[Database Installation]]
 
-**Importing Data**
+**Reading and writing to MongoDB**
 * _[Searching PubMed](db.esearchresult)_
 * _[Importing identity data](db.identity)_
 * _[Importing MeSH terms](db.meshterm)_
