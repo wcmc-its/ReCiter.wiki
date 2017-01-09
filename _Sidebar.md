@@ -7,8 +7,8 @@
 * [[Database Installation]]
 
 **Reading and writing to MongoDB**
-* _[Searching PubMed](db.esearchresult)_
-* _[Importing identity data](db.identity)_
+* _[Searching PubMed article data](db.esearchresult)_
+* _[Identity metadata](db.identity)_
 * _[Importing MeSH terms](db.meshterm)_
 * _[Importing PubMed article data](db.pubmedarticle)_
 * _[Importing Scopus article data](db.scopusarticle)_
