@@ -29,11 +29,11 @@ Accuracy depends on the amount of data available to ReCiter. Certain types of da
 * [[Database Installation]]
 
 # Importing data
-* [[db.esearchresult]]
-* _[Importing identity data](db.identity)_
-* [[db.meshterm]]
-* [[db.pubmedarticle]]
-* [[db.scopusarticle]]
+* _[Searching PubMed article data](db.esearchresult)_
+* _[Identity metadata](db.identity)_
+* _[Importing MeSH terms](db.meshterm)_
+* _[Importing PubMed article data](db.pubmedarticle)_
+* _[Importing Scopus article data](db.scopusarticle)_
 
 # Connecting to Server
 [[Connecting to Mongo on server]]
