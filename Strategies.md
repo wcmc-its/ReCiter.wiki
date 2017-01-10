@@ -1,6 +1,8 @@
-This page describes strategies that may be used by ReCiter in matching publications to target authors.
+This page describes strategies that may be used by ReCiter in matching publications to target authors. These strategies correspond to three phases: Cluster selection, article selection, and article removal.
 
 # Cluster selection strategies
+
+The purpose of cluster selection is to determine which group of articles (cluster), if any, corresponds to the target author.
 
 ## E-mail
 
@@ -35,6 +37,8 @@ then we select this entire cluster.
 [WeillCornellAffiliationStrategy] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/affiliation/strategy/WeillCornellAffiliationStrategy.java)
 
 # Article selection strategies
+
+The purpose of article selection is to determine whether any additional articles should be added to the cluster selected for the target author.
 
 ## String matching affiliation
 
@@ -74,6 +78,8 @@ Both full first name and matching middle initial (Richard D. Granstein, e.g., 62
 [ArticleSizeStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
 
 # Article removal strategies
+
+The purpose of article removal is to determine whether any articles should be removed from the cluster selected for the target author, on suspicion that they were not actually written by the target author.
 
 ## Year discrepancy
 
