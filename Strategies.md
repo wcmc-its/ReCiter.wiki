@@ -20,7 +20,9 @@ For each co-author in the article that it is currently examining, if the co-auth
 
 [KnownCoinvestigatorStrategy] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/grant/strategy/KnownCoinvestigatorStrategy.java)
 
-## Weill Cornell affiliation
+## CommonAffiliationStrategy
+
+In cases where an author's affiliation is not listed, the presence of a co-author from a frequently collaborating institution significantly increases the likelihood that the article was written by the target author. In the case of Weill Cornell, for example, we have learned that approximately 12 percent of articles for which one or more author affiliations is the Hospital for Special Surgery, also includes at least one author from Weill Cornell. You may want to experiment with different queries to identify the effect on your gold standard.
 
 For each author in the article that it is currently considering, if the affiliation contains one of following (case insensitive):
 
