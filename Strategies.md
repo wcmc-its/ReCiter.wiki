@@ -38,7 +38,7 @@ then we select this entire cluster.
 
 ## String matching affiliation
 
-For the article that it is currently considering, it checks its Scopus article (not PubMed) and if the Scopus article contains any of the following affiliations and the first name from the Scopus article's author matches that of the target author's, then it puts this article into a selected cluster pile.
+For the article that it is currently considering, it checks its Scopus article (not PubMed) and if the Scopus article contains any of the following affiliations and the first name from the Scopus article's author matches that of the target author's, then it puts this article into a selected cluster pile. (Please note that use of Scopus with ReCiter is optional.)
 
 `"weill cornell", "weill-cornell", "weill medical", "cornell medical center", "Memorial Sloan-Kettering Cancer Center", "Sloan-Kettering", "Sloan Kettering"`
 
@@ -58,7 +58,7 @@ This strategy works by comparing the current article that we are considering wit
 
 ## Citizenship
 
-This strategy works by comparing each of the affiliations present in the PubMed and Scopus articles to the target author's citizenship information (string). But first it checks if any of the authors' first name in the article matches that of the target author. If it matches, then we check citizenship using string matching.
+This strategy works by comparing each of the affiliations present in the PubMed and Scopus articles to the target author's citizenship information (string). But first it checks if any of the authors' first name in the article matches that of the target author. If it matches, then we check citizenship using string matching. (Please note that use of Scopus with ReCiter is optional.)
 
 [CitizenshipStrategy] (https://github.com/wcmc-its/ReCiter/blob/8a33c616509e91c15d06ce648e40bab0424cd4f0/src/main/java/reciter/algorithm/evidence/targetauthor/citizenship/strategy/CitizenshipStrategy.java)
 
