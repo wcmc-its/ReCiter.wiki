@@ -1,4 +1,4 @@
-This page describes strategies that may be used by ReCiter in matching publications to target authors. These strategies correspond to three phases: Cluster selection, article selection, and article removal.
+This page describes strategies that may be used by ReCiter in matching publications to target authors. These strategies correspond to three operations that occur after ReCiter has finished sorting the list of articles into individual clusters. The three operations are cluster selection, article selection, and article removal.
 
 # Cluster selection strategies
 
