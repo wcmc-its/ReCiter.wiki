@@ -1,5 +1,7 @@
 [ReCiter Architecture](https://docs.google.com/drawings/d/1ThRdY10fcybautouaejnrTyJkevQZlvMq5aVo3593_w/edit?usp=sharing)
 
+Please note that use of Scopus is optional. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
+
 1. Scopus, PubMed articles and person specific data are retrieved and stored into MongoDB on a recurrent basis.
 2. Web interface interacts with REST api exposed by ReCiter.
 3. ReCiter outputs analysis do MongoDB on a recurrent basis.
