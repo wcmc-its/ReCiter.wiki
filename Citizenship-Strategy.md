@@ -1,3 +1,0 @@
-This strategy works by comparing each of the affiliations present in the PubMed and Scopus articles to the target author's citizenship information (string). But first it checks if any of the authors' first name in the article matches that of the target author. If it matches, then we check citizenship using string matching.
-
-[CitizenshipStrategy] (https://github.com/wcmc-its/ReCiter/blob/8a33c616509e91c15d06ce648e40bab0424cd4f0/src/main/java/reciter/algorithm/evidence/targetauthor/citizenship/strategy/CitizenshipStrategy.java)
