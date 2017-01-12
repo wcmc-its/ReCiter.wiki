@@ -7,8 +7,9 @@ ReCiter uses institutional data to make inferences regarding author identity. Re
 ## **What are the basic technologies used in ReCiter?**
 
 * MongoDB. Used by ReCiter to store data about researchers and publications.
-* Spring Framework. Application framework used to handle REST APIs and server requests.
 * Java. ReCiter's main computation logic is written in Java.
+* Spring Framework. Java-Based Application framework used to handle REST APIs and server requests.
+
 
 ## **What are data sources that are used by ReCiter for computation?**
 * PubMed.
