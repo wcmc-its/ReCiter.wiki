@@ -9,7 +9,7 @@
 **Reading and writing to MongoDB**
 * _[Searching PubMed article data](db.esearchresult)_
 * _[Identity metadata](db.identity)_
-* _[Importing MeSH terms](db.meshterm)_
+* _[Importing MeSH terms](Importing-MeSH-terms)_
 * _[Importing PubMed article data](db.pubmedarticle)_
 * _[Importing Scopus article data](db.scopusarticle)_
 
