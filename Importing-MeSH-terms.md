@@ -1,3 +1,5 @@
+This page describes the list of MeSH terms used for grant recommendations. These may be imported into mysql and then transferred to MongoDB. The details of this strategy is in Issue 131 at https://github.com/wcmc-its/ReCiter/issues/131
+
 # Java class
 ```Java
 @Document(collection = "meshterm")
