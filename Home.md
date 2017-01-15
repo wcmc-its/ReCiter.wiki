@@ -16,6 +16,8 @@ ReCiter uses institutional data to make inferences regarding author identity. Re
 * Scopus (optional). Bibliographic database used to harvest affiliations – this is especially useful for cases where affiliation data is not present in the PubMed record.
 * Institution specific data.
 
+## **What are the system requirements?**
+
 ## **How do I use ReCiter?**
 
 You'll need to install MongoDB on a server, get a copy of the source code, import data into MongoDB and start the Spring Boot application.
