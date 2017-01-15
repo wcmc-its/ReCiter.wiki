@@ -17,7 +17,7 @@ ReCiter's accuracy has been measured at over 95% for current full-time faculty a
 ## **What technologies are used in ReCiter?**
 * ReCiter stores data about researchers and publications in **MongoDB**.
 * Its main computation logic is written in **Java**.
-* It employs the Spring Framework, a Java-Based application framework designed to manage REST APIs and server requests.
+* It employs the **Spring Framework**, a Java-Based application framework designed to manage REST APIs and server requests.
 
 ## **What data sources are used by ReCiter for computation?**
 * **PubMed** search engine, which primarily accesses the Medline database
