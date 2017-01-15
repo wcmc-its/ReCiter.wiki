@@ -10,7 +10,7 @@
 * _[Searching PubMed article data](db.esearchresult)_
 * _[Identity metadata](db.identity)_
 * _[Importing MeSH terms](Importing-MeSH-terms)_
-* _[Importing PubMed article data](db.pubmedarticle)_
+* _[Importing PubMed article data](Understanding-the-organization-of-PubMedArticle)_
 * _[Importing Scopus article data](db.scopusarticle)_
 
 **Connecting to Server**
