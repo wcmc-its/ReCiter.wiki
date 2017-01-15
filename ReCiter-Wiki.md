@@ -1,12 +1,22 @@
 ## **What is ReCiter?**
+ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It may be used to keep author publication lists accurate and up-to-date.
 
-ReCiter is an algorithm and web service for making highly accurate assertions about author identity publication metadata. It may be used to keep publication lists accurate and up-to-date.
+## Why should my institution use ReCiter? 
+ReCiter rapidly and accurately identifies articles by specific authors. 
 
-## **Why ReCiter?**
+ReCiter does this by combining publication data from PubMed (and, optionally, Scopus) with data you provide about your institution's own authors.
 
-ReCiter uses institutional data to make inferences regarding author identity. ReCiter is designed for use with PubMed data.
+With the more complete and efficient searches that result from combining these types of data, your institution can be more productive and save money.
 
-## **What are the basic technologies used in ReCiter?**
+ReCiter's accuracy has been measured at over 95% for current full-time faculty at Weill Cornell Medicine.
+
+## How can my institution use ReCiter? 
+* Currently, we expect every institution to run its own copy of ReCiter.  
+* ReCiter is currently an open source application stack.
+* Your staff will need to install the application.  
+* Your staff will need to populate your own system with data about your authors.
+
+## **What technologies are used in ReCiter?**
 
 * MongoDB. Used by ReCiter to store data about researchers and publications.
 * Java. ReCiter's main computation logic is written in Java.
@@ -59,20 +69,7 @@ The original vision for ReCiter is at _[Original vision](original-vision)_. Deta
 
 In this project some issues involve adding functionality to improve the performance of the algorithm. These issues are to be closed when either 1) A significant improvement in performance is achieved; or 2) It is determined that the enhancement is not likely to achieve a significant improvement in performance. _[Archived and completed issues](Archived-and-completed-issues)_ is a list of issues, for reference, that were addressed before ReCiter was moved to GitHub in April 2015.
 
-## Why Should My Institution Use ReCiter? 
-The purpose of ReCiter is to enable rapid and accurate and complete searching for articles by specific authors who are members of your institution. 
 
-ReCiter does this by combining publication data from PubMed and Scopus with the data you provide about your institution's own authors.
-
-With the more complete and efficient seaches enabled by combining this data, your institution can be made more productive and save money.
-
-ReCiter's accuracy has been measured at over 95% for current full-time faculty at Weill Cornell Medicine.
-
-## How Can My Institution Use ReCiter? 
-* Currently, we expect every institution to run its own copy of ReCiter.  
-* ReCiter is currently an open source application stack.
-* Your staff will need to install the application.  
-* Your staff will need to populate your own system with data about your authors.
 
 ## Who Has Access to the Data? 
 * Data from PubMed about published articles is already publicly available.
