@@ -1,6 +1,7 @@
 #Java class
 
-There are many classes. Here are some of them:
+To view a full list of the attributes that are represented in a PubMed article object, please refer to pubmedarticle.java.
+
 ```java
 @Document(collection = "pubmedarticle")
 public class PubMedArticle {
