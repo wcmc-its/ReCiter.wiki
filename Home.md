@@ -26,6 +26,10 @@ You'll need to install MongoDB on a server, get a copy of the source code, impor
 
 Accuracy depends on the amount of data available to ReCiter. Certain types of data have greater disambiguation power than others. Data on ReCiter's accuracy at Weill Cornell is available at https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003.
 
+## **Who do I contact for help with ReCiter?**
+
+## **License**
+
 # Installation
 * [[Server Installation]]
 * [[Client Installation]]
