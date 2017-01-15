@@ -1,32 +1,28 @@
 ## **What is ReCiter?**
 ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It may be used to keep author publication lists accurate and up-to-date.
 
-## Why should my institution use ReCiter? 
-ReCiter rapidly and accurately identifies articles by specific authors. 
+## **Why should my institution use ReCiter?** 
+ReCiter rapidly and accurately identifies articles by specific authors. It does this by combining publication data from PubMed (and, optionally, Scopus) with data you provide about your institution's own authors.
 
-ReCiter does this by combining publication data from PubMed (and, optionally, Scopus) with data you provide about your institution's own authors.
-
-With the more complete and efficient searches that result from combining these types of data, your institution can be more productive and save money.
+With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive.
 
 ReCiter's accuracy has been measured at over 95% for current full-time faculty at Weill Cornell Medicine.
 
-## How can my institution use ReCiter? 
+## **How can my institution use ReCiter?**
 * Currently, we expect every institution to run its own copy of ReCiter.  
-* ReCiter is currently an open source application stack.
+* ReCiter is an open source application stack.
 * Your staff will need to install the application.  
 * Your staff will need to populate your own system with data about your authors.
 
 ## **What technologies are used in ReCiter?**
+* ReCiter stores data about researchers and publications in **MongoDB**.
+* Its main computation logic is written in **Java**.
+* It employs the Spring Framework, a Java-Based application framework designed to manage REST APIs and server requests.
 
-* MongoDB. Used by ReCiter to store data about researchers and publications.
-* Java. ReCiter's main computation logic is written in Java.
-* Spring Framework. Java-Based Application framework used to handle REST APIs and server requests.
-
-
-## **What are data sources that are used by ReCiter for computation?**
-* PubMed.
-* Scopus (optional). Bibliographic database used to harvest affiliations – this is especially useful for cases where affiliation data is not present in the PubMed record.
-* Institution specific data.
+## **What data sources are used by ReCiter for computation?**
+* **PubMed** search engine, which primarily accesses the Medline database
+* **Scopus** (optional). Bibliographic database used to harvest affiliations – this is especially useful for cases where affiliation data is not present in the PubMed record.
+* Institution-specific data.
 
 ## **What are the system requirements?**
 
