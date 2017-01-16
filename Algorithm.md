@@ -1,12 +1,22 @@
-This page describes strategies that may be used by ReCiter in matching publications to target authors. These strategies correspond to three operations that occur after ReCiter has finished sorting the list of articles into individual clusters. The three operations are cluster selection, article selection, and article removal.
+This page describes how, once information retrieval is complete, ReCiter employs a series of strategies to match publications to target authors.
 
-# Cluster selection strategies
+| Phase |Description |Strategies |
+|------|----|------|
+|**1. Cluster Creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
+|**2. Cluster Selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email Matching</li><li>Department Matching</li><li>Known Co-investigator</li><li>Common Affiliation</li><li>ArticleSize</li></ul> |
+|**3. Individual Article Selection** |Select articles that were not picked up during cluster selection. |    |
+|**4. Individual Article Removal** |Remove individual articles that are unlikely matches. |<ul><li>Year discrepancy</li><li>Remove by name</li></ul>     |
+|**5. Matching MeSH Major** |Add articles that share MeSH major terms with selected articles. | |
 
-The purpose of cluster selection is to determine which group of articles (cluster), if any, corresponds to the target author.
+
+# 1. Cluster Creation
+
+
+# 2. Cluster Selection
 
 ## E-mail
 
-For each author in the article that we are examining, it checks the author's affiliation (from both PubMed and Scopus), and if the affiliation contains the target author's email formats i.e, cwid + one of "@med.cornell.edu", "@mail.med.cornell.edu", "@weill.cornell.edu", or "@nyp.org", then it adds 1 to the output score.
+For each author in the article that we are examining, the algorithm checks the author's affiliation (from both PubMed and Scopus), and if the affiliation contains the target author's email formats i.e, cwid + one of "@med.cornell.edu", "@mail.med.cornell.edu", "@weill.cornell.edu", or "@nyp.org", then it adds 1 to the output score.
 
 Please note that use of Scopus is optional. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
 
@@ -36,7 +46,7 @@ then we select this entire cluster.
 
 [WeillCornellAffiliationStrategy] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/affiliation/strategy/WeillCornellAffiliationStrategy.java)
 
-# Article selection strategies
+# 3. Individual Article Selection
 
 The purpose of article selection is to determine whether any additional articles should be added to the cluster selected for the target author.
 
@@ -60,11 +70,7 @@ This strategy works by comparing the current article that we are considering wit
 
 [JournalStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/article/journal/strategy/JournalStrategy.java)
 
-## Citizenship
 
-This strategy works by comparing each of the affiliations present in the PubMed and Scopus articles to the target author's citizenship information (string). But first it checks if any of the authors' first name in the article matches that of the target author. If it matches, then we check citizenship using string matching. (Please note that use of Scopus with ReCiter is optional.)
-
-[CitizenshipStrategy] (https://github.com/wcmc-its/ReCiter/blob/8a33c616509e91c15d06ce648e40bab0424cd4f0/src/main/java/reciter/algorithm/evidence/targetauthor/citizenship/strategy/CitizenshipStrategy.java)
 
 ## Article size
 
@@ -77,7 +83,7 @@ Both full first name and matching middle initial (Richard D. Granstein, e.g., 62
 
 [ArticleSizeStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
 
-# Article removal strategies
+# 4. Individual Article Removal
 
 The purpose of article removal is to determine whether any articles should be removed from the cluster selected for the target author, on suspicion that they were not actually written by the target author.
 
@@ -105,3 +111,5 @@ Else if the doctoral year is >=1998 and if the difference is < -13, then this ar
 This strategy works by comparing going through each article in the already selected clusters with the target author's information and removes the article based on the series of conditions. It's best to check the logic from the code.
 
 [RemoveByNameStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/name/strategy/RemoveByNameStrategy.java)
+
+# 5. Matching MeSH Major
