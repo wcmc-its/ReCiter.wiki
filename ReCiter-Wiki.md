@@ -8,7 +8,7 @@ With the more complete and efficient searches that result from combining these t
 
 ReCiter's accuracy has been measured at over 95% for current full-time faculty at Weill Cornell Medicine.
 
-## A Use Case: 
+## A use case: 
 **You wish to search for articles by Andrew Schwartz (not his real name!) who currently works at Harvard, but used to work at Union County Community College.**
 
 * The PubMed interface will retrieve over 3,500 results when searching for "A Schwartz" as an author.
@@ -17,7 +17,7 @@ ReCiter's accuracy has been measured at over 95% for current full-time faculty a
 	*  You *could* filter the search by Harvard University, but then would have to search again for papers written when A. Schwartz was at other institutions.  
 	* You would also *have to research A. Schwartz* (e.g., using LinkedIn and Google Scholar) to identify those past affiliations.
 
-### The ReCiter system can handle that search for you in one go, quickly and accurately.
+The ReCiter system can handle that search for you in one go, quickly and accurately.
 
 ## **How can my institution use ReCiter?**
 We support two methods of working with ReCiter:
