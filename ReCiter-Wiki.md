@@ -1,15 +1,16 @@
 ## **What is ReCiter?**
-ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It may be used to keep author publication lists accurate and up-to-date.
+ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It can be used to keep author publication lists accurate and up-to-date. It is optimized for disambiguating authorship in PubMed and, optionally, Scopus.
 
 ## **Why should my institution use ReCiter?** 
-ReCiter rapidly and accurately identifies articles by specific authors. It does this by combining publication data from PubMed (and, optionally, Scopus) with data you provide about your institution's own authors.
+ReCiter rapidly and accurately identifies articles by specific authors. It does this by leveraging institutionally maintained identity data (e.g., departments, relationships, email addresses, year of degree, etc.). It does this by attempting to mimic well-informed human judgment. For example:
+* Dr. X couldn't have written this article. It was published eight years before she got her Bachelor's degree.
+* Dr. Y might have written this article. It lists his department in the author affiliation field.
+* Dr. Z might have written this article. It lists two authors who are also included as co-investigators on an active grant.
 
-With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive.
+With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive. If you run ReCiter daily, you can ensure that the desired users are the first to learn when a new publication has hit PubMed.
 
-ReCiter's accuracy has been measured at over 95% for current full-time faculty at Weill Cornell Medicine.
-
-## A use case: 
-**You wish to search for articles by Andrew Schwartz (not his real name!) who currently works at Harvard, but used to work at Union County Community College.**
+## A simple use case: 
+**Suppose you wish to search for articles by Andrew Schwartz (not his real name!) who currently works at Harvard, but used to work at Union County Community College.**
 
 * The PubMed interface will retrieve over 3,500 results when searching for "A Schwartz" as an author.
 * **Most of these are not authored by the A. Schwartz we are looking for!**
@@ -34,16 +35,18 @@ ReCiter is an open source application stack. Currently, institutions wishing to 
 
 ## **What data sources are used by ReCiter for computation?**
 * **PubMed** search engine, which primarily accesses the **Medline** database
-* **Scopus** (optional), a bibliographic database used to harvest affiliations. Using Scopus data is especially useful in cases where affiliation data is not present in the PubMed record.
-* Institution-specific data.
+* **Scopus** (optional), a bibliographic database used to harvest affiliations. Using Scopus data is especially useful in cases where affiliation data is not present in the PubMed record. In older papers, Scopus is also more likely to index the full name of authors.
+* Institution-specific data
 
-## What data about authors does ReCiter use? 
+## What institutional data about authors does ReCiter use? 
 * name variants (such as nicknames, name changes, and spelling irregularities) 
-* current and former institutional affiliations and departments
-* e-mail addresses
-* years of graduation
-* collaborators
-* journal publication patterns
+* current and former institutional affiliations
+* departmental affiliation
+* e-mail addresses (personal, institutional, etc.)
+* years of degree (bachelor and any terminal degree)
+* relationships  (co-investigatorships, mentor/mentee, people in shared organizational unit)
+* common institutional affiliations (used for everyone)
+* individual institutions (e.g., undergraduate, doctoral, residency, internship, clinical affiliation; used to limit results when someone has an especially common name)
 
 ## **What are the system requirements?**
 
@@ -51,15 +54,39 @@ ReCiter is an open source application stack. Currently, institutions wishing to 
 
 You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application.
 
-## **How accurate is ReCiter?**
 
-Accuracy depends on the amount of data available to ReCiter. Certain types of data have greater disambiguation power than others. Data on ReCiter's accuracy at Weill Cornell is available at https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003.
+## **How accurate is ReCiter?** 
+ReCiter's accuracy (an average of precision and recall as benchmarked against a human-defined gold standard) has been measured at over 95% for current full-time faculty at Weill Cornell Medicine. The exact accuracy of a given person depends on a variety of factors, especially:
+* How much identity data you can provide the ReCiter algorithm 
+* How common a person's name is
+* How prolific an author has been 
 
-## Who has access to the data? 
+For example, ReCiter would typically perform far better for a long-time faculty with a unique name and a lot of publications under his belt as opposed to a student with a common name and only a couple publications.
+
+ReCiter will never be 100% accurate. We are in the process of building an interface to give users an opportunity to provide feedback. This feedback will be fed back into ReCiter and used to further tune ReCiter's judgments.
+
+Data on ReCiter's accuracy at Weill Cornell is available at https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003.
+
+## **Who has access to the data?**
 * Data from PubMed about published articles is already publicly available.
 * Each institution can set its own access rules for personnel information that is used by ReCiter to perform its searches.
 * ReCiter will only run for authors whose data you have populated into ReCiter.
 
-## **Who do I contact for help with ReCiter?**
+## **What about ORCID?**
+ORCID is a persistent digital identifier designed to distinguish one researcher from every other researcher. Users create an account at orcid.org and manually claim their publications. A handful of publishers now require that submitters include their ORCID ID, and there are efforts by institutions, especially libraries, to increase adoption. 
+
+Some issues we have noticed with ORCID:
+* There are a number of duplicate ORCID profiles. 
+* The False Negative problem: A new candidate publication appeared three months ago. Is it not in the person's ORCID profile because he didn't get around to adding it, or because he simply didn't author it?... Our administrators like to be "in the know." Ideally, we would tell them of a new authorship the day it was indexed in PubMed.
+* Our users are notoriously overwhelmed. Absent any significant carrot or stick, getting them to maintain a profile in yet another system is an exercise in frustration. It seems trivial, but even getting them to assign delegation to the library would likewise require a lot of persistence.
+* For reporting purposes, we attempt to track publications authored by users that we can no longer contact and encourage to clean up their ORCID profile. This includes publications by alumni and inactive faculty. These are individuals who would never give us proxy access to their ORCID profiles.
+
+For these reasons, ORCID is not quite mature enough for Weill Cornell Medicine to be able to count on it as a reliable source of truth for author identity. If that changes, and it starts to become a valuable source of data, ReCiter can be updated to include ORCID's assertions of authorship.
+
+
+
+## **Whom do I contact for help with ReCiter?**
+
+Please email Michael Bales at meb7002@med.cornell.edu.
 
 ## **How do I cite ReCiter?**
