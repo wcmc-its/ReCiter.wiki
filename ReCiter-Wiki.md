@@ -25,10 +25,7 @@ We support two methods of working with ReCiter:
 * **stand-alone**, for users only, and
 * **with Eclipse IDE** for those who want to help develop ReCiter or read its source code.
 
-* Currently, we expect every institution to run its own copy of ReCiter.  
-* ReCiter is an open source application stack.
-* Your staff will need to install the application.  
-* Your staff will need to populate your own system with data about your authors.
+ReCiter is an open source application stack. Currently, institutions wishing to use ReCiter need to install a local copy. Your staff will need to install the application and database, then populate your local database with data about your authors.
 
 ## **What technologies are used in ReCiter?**
 * ReCiter stores data about researchers and publications in **MongoDB**.
