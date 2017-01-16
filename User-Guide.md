@@ -2,7 +2,7 @@
 
 Loading person data into ReCiter is done by the class **Uids** at src/main/java/reciter/Uids.java
 
-This class goes through the UIDs line by line. It will pull data from LDAP and Oracle and will pull any existing data for these people.
+This class includes a list of UIDs. It goes through these UIDs line by line. It will pull data from LDAP and Oracle and will pull any existing data for these people.
 
 To load data for a person, first ensure that you are connected to the ReCiter database (you may first need to VPN into your institution's network.) Then, add the UID that you want to test into the string array in Uids.java.
 
