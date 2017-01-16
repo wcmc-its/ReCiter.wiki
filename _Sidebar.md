@@ -1,7 +1,7 @@
 **Getting Started**
 
 **Installation and Administration**
-* [Server installation](#server-installation)
+* [[Server installation]](#server-installation)
 * [[Client Installation]]
 * [[Database Installation]]
 
