@@ -26,9 +26,9 @@ ReCiter's accuracy has been measured at over 95% for current full-time faculty a
 
 ## What data about authors does ReCiter use? 
 * name variants (such as nicknames, name changes, and spelling irregularities) 
-* current and former institutional affiliation and department
+* current and former institutional affiliations and departments
 * e-mail addresses
-* year of graduation
+* years of graduation
 * collaborators
 * journal publication patterns
 
@@ -36,7 +36,7 @@ ReCiter's accuracy has been measured at over 95% for current full-time faculty a
 
 ## **How do I use ReCiter?**
 
-You'll need to install MongoDB on a server, get a copy of the source code, import data into MongoDB and start the Spring Boot application.
+You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application.
 
 ## **How accurate is ReCiter?**
 
