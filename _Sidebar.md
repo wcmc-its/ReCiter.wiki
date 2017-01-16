@@ -6,9 +6,13 @@
 * _[Database installation](Installation-and-Administration)_
 
 **User Guide**
-* _[Results of eSearch query](Results-of-eSearch-query)_
-* _[MeSH major terms per cluster](MeSH-major-terms-per-cluster)_
-* _[Identity](Identity)_
+* _[Load data about a person into ReCiter](User-Guide)_
+* _[Query the MongoDB database](User-Guide)_
+* _[Run ReCiter for an individual](User-Guide)_
+* _[Add articles to the gold standard for a given UID](User-Guide)_
+* _[Remove articles from the gold standard for a given UID](User-Guide)_
+* _[Check performance](User-Guide)_
+* _[Check how often ReCiter runs](User-Guide)_
 
 **Developer Guide**
 
@@ -17,6 +21,9 @@
 **Code Documentation**
 [[Technical walkthrough]]
 * _[Strategies used for disambiguation](Strategies)
+* _[Results of eSearch query](Results-of-eSearch-query)_
+* _[MeSH major terms per cluster](MeSH-major-terms-per-cluster)_
+* _[Identity](Identity)_
 
 **Tutorials**
 * _[Searching PubMed article data](db.esearchresult)_
