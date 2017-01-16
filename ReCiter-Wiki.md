@@ -17,12 +17,20 @@ ReCiter's accuracy has been measured at over 95% for current full-time faculty a
 ## **What technologies are used in ReCiter?**
 * ReCiter stores data about researchers and publications in **MongoDB**.
 * Its main computation logic is written in **Java**.
-* It employs the **Spring Framework**, a Java-Based application framework designed to manage REST APIs and server requests.
+* It employs the **Spring Framework**, a Java-based application framework designed to manage RESTful web services and server requests.
 
 ## **What data sources are used by ReCiter for computation?**
-* **PubMed** search engine, which primarily accesses the Medline database
-* **Scopus** (optional). Bibliographic database used to harvest affiliations – this is especially useful for cases where affiliation data is not present in the PubMed record.
+* **PubMed** search engine, which primarily accesses the **Medline** database
+* **Scopus** (optional), a bibliographic database used to harvest affiliations. Using Scopus data is especially useful in cases where affiliation data is not present in the PubMed record.
 * Institution-specific data.
+
+## What data about authors does ReCiter use? 
+* name variants (such as nicknames, name changes, and spelling irregularities) 
+* current and former institutional affiliation and department
+* e-mail addresses
+* year of graduation
+* collaborators
+* journal publication patterns
 
 ## **What are the system requirements?**
 
@@ -77,14 +85,7 @@ In this project some issues involve adding functionality to improve the performa
 * We would encourage institutions and their staff to consider sharing some or all of their author data for the purposes of ReCiter searches.
 * In the future we plan to enhance ReCiter to facilitate this type of data sharing
 
-## What Additional Data About Authors Does ReCiter Use? 
-* name variants (such as nicknames, name changes, spelling irregularities, etc) 
-* current and former institutional affiliation and department
-* e-mail addresses
-* citizenship
-* graduation year
-* co-authorship 
-* journal publication patterns
+
 
 ## A Use Case: 
 **You wish to search for articles by Andrew Schwartz (not his real name! ) who currently works at Harvard, but used to work at Union County Community College.**
