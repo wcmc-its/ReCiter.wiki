@@ -1,9 +1,9 @@
 **Getting Started**
 
 **Installation and Administration**
-* [[Server installation]](Installation-and-Administration)
-* [[Client Installation]](Installation-and-Administration)
-* [[Database Installation]](Installation-and-Administration)
+* _[Server installation](Installation-and-Administration)_
+* _[Client installation](Installation-and-Administration)_
+* _[Database installation](Installation-and-Administration)_
 
 **User Guide**
 * _[Results of eSearch query](Results-of-eSearch-query)_
