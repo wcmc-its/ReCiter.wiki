@@ -44,6 +44,8 @@ Accuracy depends on the amount of data available to ReCiter. Certain types of da
 
 ## **Who do I contact for help with ReCiter?**
 
+## **How do I cite ReCiter?**
+
 ## **License**
 
 # Installation
