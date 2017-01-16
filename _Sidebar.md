@@ -11,7 +11,7 @@
 * _[Run ReCiter for an individual](User-Guide)_
 * _[Add articles to the gold standard for a given UID](User-Guide)_
 * _[Remove articles from the gold standard for a given UID](User-Guide)_
-* _[Check performance](User-Guide)_
+* _[Check performance](https://github.com/wcmc-its/ReCiter/wiki/User-Guide#check-performance)_
 * _[Check how often ReCiter runs](User-Guide)_
 
 **Developer Guide**
