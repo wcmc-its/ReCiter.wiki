@@ -106,20 +106,20 @@ The use of spaces, dashes, periods, co-mingling first and middle names, etc. pos
 
 After cycling through any known names as indexed in some institutional source, this strategy attempts to anticipate names that aren't explicitly defined in db.identity. The following is a set of examples for how this strategy works.
 
-|Name in db.identity |Name as indexed in article |Decision |Additional condition to fulfill | 
-|------|----|------|
+|Name in db.identity |Name as indexed in article |Decision |Notes / additional condition to fulfill | 
+|------|----|------|------|
 |Juan Miguel |Juan-Miguel |Keep  |  |
 |Juan Miguel |J-M  |Keep  | |
 |Bi-sen |Bisen |Keep | |
 |Bi-sen |B-S |Keep | |
 |Mary J. Roman |MJ Roman |Keep | |
-|Nasser Altorki |Nassar Altorki |Keep (Levenstein distance < 2) |Common Affiliation is also positive) |
-|Massimiliano Szulc  |Massimo Szulc   |Keep (first three characters match) |Common Affiliation is also positive) |
+|Nasser Altorki |Nassar Altorki |Keep |Levenstein distance < 2<br>Common Affiliation is also positive) |
+|Massimiliano Szulc  |Massimo Szulc   |Keep |first three characters match; common affiliation is also positive) |
 |Joan (first name) H.F.(middle name) Drosopoulos (last name) |Joan HF (first name) Drosopoulos (last name) |Keep | |
 |W. Clay Bracken |C. Bracken |Keep | |
 |J. David Warren |DK Warren |Remove | |
-|Anna Bender |Anna M. Bender (middle name indexed in article but not in db.identity) |Remove  |  |
-|Aaron J. Marcus |AO Marcus |Remove |
+|Anna Bender |Anna M. Bender |Remove  |middle name indexed in article but is null in db.identity  |
+|Aaron J. Marcus |AO Marcus |Remove | |
 |W. Clay Bracken |WC Bracken |Keep | |
 
 
