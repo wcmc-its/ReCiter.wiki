@@ -13,7 +13,7 @@ With the more complete and efficient searches that result from combining these t
 
 The Department of Pediatrics tells you that the institution is about to hire a new hot-shot faculty member from Harvard, Dr. Andrew Schwartz, and wants to have an updated list of publications right away. 
 
-* You email Dr. Schwartz and Office of Faculty Affairs requesting a CV, but no one gets back to you. You'll have to do this on your own.
+* You reach out to the department, Dr. Schwartz, Office of Faculty Affairs, etc. requesting a CV, but no one gets back to you. You'll have to do this on your own.
 * The PubMed interface retrieves over 3,500 results when searching for "A Schwartz" as an author.
 * We can assume that most of these candidate publications are not authored by the "A Schwartz" we are looking for! Even the ones with a Harvard affiliation may be written by another A. Schwartz.
 * You search for a LinkedIn, Google Scholar, Academia.edu, ORCID or other such profile - any one of these could be incomplete - and find a handful of publications.
