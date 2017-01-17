@@ -153,7 +153,9 @@ PubMed Central contains a subset of all the occasions when one article cites ano
 * cited by - Article B cites Article A
 * co-citation - Article C cites Article A and Article B
 
-When any one of these cases occurs, the likelihood that both are authored by the target author increases. Articles A, B, and C are all added to the selected cluster.
+When any one of these cases occurs and any one of these is already in the selected cluster, the likelihood that both are authored by the target author increases. Articles A, B, and C are all added to the selected cluster.
+
+ReCiter does not use cited by metadata from Scopus.
 
 See [Citation Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/citation/strategy/CitationStrategy.java)
 
