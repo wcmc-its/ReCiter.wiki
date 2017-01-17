@@ -3,10 +3,10 @@ This page describes how, once information retrieval is complete, ReCiter employs
 | Phase |Description |Strategies |
 |------|----|------|
 |**1. Cluster Creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
-|**2. Cluster Selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email matching</li><li>Department matching</li><li>Known co-investigator</li><li>Common affiliation</li><li>Article size</li></ul> |
+|**2. Cluster Selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email matching</li><li>Department matching</li><li>Known co-investigator</li><li>Common affiliation</li><li>[Article size](#article-size)</li></ul> |
 |**3. Individual Article Selection** |Select articles that were not picked up during cluster selection. |    |
-|**4. Individual Article Removal** |Remove individual articles that are unlikely matches. |<ul><li>Year discrepancy</li><li>Remove by name</li></ul>     |
-|**5. Matching MeSH Major** |Add articles that share MeSH major terms with selected articles. | |
+|**4. Individual Article Removal** |Remove individual articles that are unlikely matches. |<ul><li>[Year discrepancy](#year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
+|**5. Matching MeSH Major** |Add articles that share MeSH major terms with selected articles. |<ul><li>[MeSH Major](#5-matching-mesh-major)</li> |
 
 
 # 1. Cluster Creation
@@ -74,22 +74,27 @@ This strategy works by comparing the current article that we are considering wit
 
 ## Article size
 
-If a person has < 200 candidate publications, assume that the person wrote it in these circumstances:
+Some people have relatively unique names. Using number of candidate records as an indication, we can be more aggressive in assuming such people wrote an article.
 
-1. Matching full first name (Richard Granstein, e.g., 6605225)
-2. Matching first initial and middle initial (RD Granstein, e.g., 8288913)
-3. If a person has < 500 candidate publications, assume that the person wrote it in these circumstances:
-Both full first name and matching middle initial (Richard D. Granstein, e.g., 6231484, or Carl F. Nathan, e.g., 3989315)
+If a target author has < 200 candidate publications, assume that such a person wrote it in these circumstances:
 
-[ArticleSizeStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
+1. Matching full first name (Richard Granstein, e.g., 6605225), or
+2. Matching first initial and middle initial (RD Granstein, e.g., 8288913), or
+
+If a target author has < 500 candidate publications, assume that such a person wrote it in these circumstances:
+
+1. Full first, middle initial, and last name match, and
+2. Matching institutional affiliation
+
+Example: Richard D. Granstein, e.g., 6231484, or Carl F. Nathan, e.g., 3989315)
+
+See [ArticleSizeStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
 
 # 4. Individual Article Removal
-
 
 ## Year discrepancy
 
 See [YearDiscrepancyStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/degree/strategy/YearDiscrepancyStrategy.java)
-
 ### Bachelors
 
 Check the difference between journal publication year of the article and the target author's year of bachelor's degree.  If the candidate article is published any more than one year prior to their bachelor's degree, remove the article from the selected cluster.
@@ -108,6 +113,19 @@ This variability was included because starting around 1998, doctoral students be
 
 This strategy works by comparing going through each article in the already selected clusters with the target author's information and removes the article based on the series of conditions. It's best to check the logic from the code.
 
-[RemoveByNameStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/name/strategy/RemoveByNameStrategy.java)
+See [RemoveByNameStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/name/RemoveByNameStrategyContext.java) 
+
 
 # 5. Matching MeSH Major
+
+National Library of Medicine indexes articles with the MeSH vocabulary. In cases where a MeSH term is judged to be especially relevant to an article, the major designation is also added. 
+
+We have noticed that a given author tends to be recurrently indexed with the same MeSH major terms. As an example, Ronald G. Crystal has published 123 papers in which "adenoviridae" is an indexed MeSH major term. Only 19,097 articles have been so indexed. Dr. Crystal personally accounts for over 0.6% of all papers. That is a lot!
+
+The MeSH major strategy works as follows:
+* Identify papers in the non-selected group that share MeSH major terms with those in the selected group.
+* Count up how often that term is used in the selected pile. Suppose, in all the other selected articles, a MeSH major is used 12 times.
+* Look up how common that MeSH major terms is used in PubMed. Suppose there are 2,000 papers in all of PubMed that also have that term.
+* Multiple 12 * 10,000 (a constant) and then divide by 2,000. If the resulting number exceeds some threshold (currently 0.4), then move the article into the selected pile.
+
+See [MeSHMajorStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/mesh/strategy/MeshMajorStrategy.java) 
