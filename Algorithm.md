@@ -2,7 +2,7 @@ Once information retrieval is complete, ReCiter employs a series of strategies t
 
 | Phase |Description and strategies |
 |------|----|------|
-|**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics.<br><br><ul><li>[Coauthor clustering](#coauthor-clustering)</li><li>[Journal clustering](#journal-clustering)</li></ul> |
+|**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics.<br><br><ul><li>[Seed with known articles](#seed-with-known-articles)</li><li>[Article completeness](#article-completeness)</li><li>[Coauthor clustering](#coauthor-clustering)</li><li>[Journal clustering](#journal-clustering)</li></ul> |
 |**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.<br><br><ul><li>[Email](#email)</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li></ul> |
 |**3. Individual article selection** |Select articles that were not picked up during cluster selection.<br><br><ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Cites, cited by, and co-citation](#cites-cited-by-and-co-citation)</li><li>[Article size](#article-size)</li></ul>   |
 |**4. Individual article removal** |Remove individual articles that are unlikely matches.<br><br><ul><li>[Degree year discrepancy](#degree-year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
@@ -12,15 +12,39 @@ Once information retrieval is complete, ReCiter employs a series of strategies t
 
 # 0. Too many articles strategy
 
-zzzz
+Case where the target author has > 2500 articles. Include this here or not??
 
 # 1. Cluster creation
 
+
+## Seed with known articles
+
+Db.??? contains known publications by a target author. If available, even a couple of known publications can dramatically improve accuracy of the algorithm.
+
+## Article completeness
+Every article is sorted by completeness. This score is based on the presence of:
+* Complete first name
+* Three or more MeSH major terms
+* Scopus affiliation ID of target author
+* E-mail of target author
+* Affiliations for all authors
+* Three or more co-authors
+
+If there is no known publications, the most complete article forms the first cluster. The next most complete article is compared against the most complete article. 
+
+If there is a known publication, those articles form the first cluster. The next most complete article is compared against the cluster originator. 
+
+They are added to the same cluster if one of the following cases occurs...
+
 ## Coauthor clustering
 
-See [Name Matching Clustering Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/cluster/clusteringstrategy/article/NameMatchingClusteringStrategy.java)
+If two articles share the same co-authors (excluding the name of the target author), the pair of articles are clustered together.
 
 ## Journal clustering
+
+If two articles share the same journal, the pair of articles are clustered together.
+
+See [Name Matching Clustering Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/cluster/clusteringstrategy/article/NameMatchingClusteringStrategy.java)
 
 
 
