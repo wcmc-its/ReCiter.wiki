@@ -3,7 +3,7 @@ This page describes how, once information retrieval is complete, ReCiter employs
 | Phase |Description |Strategies |
 |------|----|------|
 |**1. Cluster Creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
-|**2. Cluster Selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email Matching</li><li>Department Matching</li><li>Known Co-investigator</li><li>Common Affiliation</li><li>ArticleSize</li></ul> |
+|**2. Cluster Selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email matching</li><li>Department matching</li><li>Known co-investigator</li><li>Common affiliation</li><li>Article size</li></ul> |
 |**3. Individual Article Selection** |Select articles that were not picked up during cluster selection. |    |
 |**4. Individual Article Removal** |Remove individual articles that are unlikely matches. |<ul><li>Year discrepancy</li><li>Remove by name</li></ul>     |
 |**5. Matching MeSH Major** |Add articles that share MeSH major terms with selected articles. | |
@@ -85,26 +85,24 @@ Both full first name and matching middle initial (Richard D. Granstein, e.g., 62
 
 # 4. Individual Article Removal
 
-The purpose of article removal is to determine whether any articles should be removed from the cluster selected for the target author, on suspicion that they were not actually written by the target author.
 
 ## Year discrepancy
 
-Bachelors:
+See [YearDiscrepancyStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/degree/strategy/YearDiscrepancyStrategy.java)
 
-Check the difference between journal publication year of the article and the target author's bachelors degree year:
+### Bachelors
 
-`difference = year - identity.getBachelor().getDegreeYear()`
+Check the difference between journal publication year of the article and the target author's year of bachelor's degree.  If the candidate article is published any more than one year prior to their bachelor's degree, remove the article from the selected cluster.
 
-If the difference is less than 1, then this article is removed.
+### Doctoral
 
-Doctoral:
+Check the difference between journal publication year of the article and the target author's year of terminal or doctoral degree.  
 
-Check the difference between journal publication year of the article and the target author's doctoral degree year:
+* If the doctoral year is < 1998 and if the difference is < -6, then this article is removed.
+* Else if the doctoral year is >= 1998 and if the difference is < -13, then this article is removed.
 
-If the doctoral year is < 1998 and if the difference is < -6, then this article is removed.
-Else if the doctoral year is >=1998 and if the difference is < -13, then this article is removed.
+This variability was included because starting around 1998, doctoral students became much more likely to author articles with their names indexed as co-authors.
 
-[YearDiscrepancyStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/degree/strategy/YearDiscrepancyStrategy.java)
 
 ## Remove by name
 
