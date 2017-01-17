@@ -1,15 +1,27 @@
-This page describes how, once information retrieval is complete, ReCiter employs a series of strategies to match publications to target authors.
+Once information retrieval is complete, ReCiter employs a series of strategies to match publications to target authors.
 
 | Phase |Description |Strategies |
 |------|----|------|
-|**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
+|**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>[Coauthor clustering](#coauthor-clustering)</li><li>[Journal clustering](#journal-clustering)</li></ul> |
 |**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>[Email](#email)</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li><li>[Article size](#article-size)</li></ul> |
-|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Article size](#article-size)</li></ul>   |
+|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>Cites, cited by, and co-citation(#cites-cited-by-and-co-citation)</li><li>[Article size](#article-size)</li></ul>   |
 |**4. Individual article removal** |Remove individual articles that are unlikely matches. |<ul><li>[Degree year discrepancy](#degree-year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
 |**5. Matching MeSH major** |Add articles that share MeSH major terms with selected articles. |<ul><li>[MeSH Major](#5-matching-mesh-major)</li></ul> |
 
 
+
+# 0. Too many articles strategy
+
+zzzz
+
 # 1. Cluster creation
+
+## Coauthor clustering
+
+See [Name Matching Clustering Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/cluster/clusteringstrategy/article/NameMatchingClusteringStrategy.java)
+
+## Journal clustering
+
 
 
 # 2. Cluster selection
@@ -61,6 +73,17 @@ This strategy works by comparing the current article that we are considering wit
 
 See [Journal Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/journal/strategy/JournalStrategy.java)
 
+## Cites, cited by, and co-citation
+
+PubMed Central contains a subset of all the occasions when one article cites another article. There are three cases that ReCiter uses:
+* cites - Article A cites Article B
+* cited by - Article B cites Article A
+* co-citation - Article C cites Article A and Article B
+
+When any one of these cases occurs, the likelihood that both are authored by the target author increases. Articles A, B, and C are all added to the selected cluster.
+
+See [Citation Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/citation/strategy/CitationStrategy.java)
+
 
 ## Article size
 
@@ -102,7 +125,7 @@ See [Year Discrepancy Strategy](https://github.com/wcmc-its/ReCiter/blob/master/
 
 ## Remove by name
 
-The use of spaces, dashes, periods, co-mingling first and middle names, etc. poses a lot of challenges.
+The variable use of spaces, dashes, periods, co-mingling first and middle names, etc. poses a lot of challenges. Collecting every institutional instance of different aliases of users gets some of the way there. But some author names can, at best, only be predicted.  
 
 After cycling through any known names as indexed in some institutional source, this strategy attempts to anticipate names that aren't explicitly defined in db.identity. The following is a set of examples for how this strategy works.
 
@@ -113,12 +136,12 @@ After cycling through any known names as indexed in some institutional source, t
 |Bi-sen |Bisen |Keep | |
 |Bi-sen |B-S |Keep | |
 |Mary J. Roman |MJ Roman |Keep | |
-|Nasser Altorki |Nassar Altorki |Keep |Levenstein distance < 2<br>Common Affiliation is also positive) |
-|Massimiliano Szulc  |Massimo Szulc   |Keep |first three characters match; common affiliation is also positive) |
+|Nasser Altorki |Nassar Altorki |Keep |Levenstein distance < 2; common affiliation must also be positive) |
+|Massimiliano Szulc  |Massimo Szulc   |Keep |first three characters match; common affiliation is also positive |
 |Joan (first name) H.F.(middle name) Drosopoulos (last name) |Joan HF (first name) Drosopoulos (last name) |Keep | |
 |W. Clay Bracken |C. Bracken |Keep | |
 |J. David Warren |DK Warren |Remove | |
-|Anna Bender |Anna M. Bender |Remove  |middle name indexed in article but is null in db.identity  |
+|Anna Bender |Anna M. Bender |Remove  |middle initial indexed in article but is null in db.identity  |
 |Aaron J. Marcus |AO Marcus |Remove | |
 |W. Clay Bracken |WC Bracken |Keep | |
 
