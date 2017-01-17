@@ -2,6 +2,7 @@ Once information retrieval is complete, ReCiter employs a series of strategies t
 
 | Phase |Description and strategies |
 |------|----|------|
+|**0. Refine search for common names** |If, during initial retrieval, the count of candidate articles exceeds 2,000, ReCiter employs a set of strategies to limit the number of results returned.<br><br><ul><li>[Limit by department](#limit-by-department)</li><li>[Limit by common affiliation](#limit-by-common-affiliation)</li><li>[Limit by institutional affiliation](#limit-by-institutional-affiliation))</li><li>[Limit by grant ID](#limit-by-grant-id)</li><li>[]()</li></ul>    |
 |**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where they share distinctive characteristics.<br><br><ul><li>[Seed with known articles](#seed-with-known-articles)</li><li>[Article completeness](#article-completeness)</li><li>[Coauthor clustering](#coauthor-clustering)</li><li>[Journal clustering](#journal-clustering)</li></ul> |
 |**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.<br><br><ul><li>[Email](#email)</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li></ul> |
 |**3. Individual article selection** |Select articles that were not picked up during cluster selection.<br><br><ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Cites, cited by, and co-citation](#cites-cited-by-and-co-citation)</li><li>[Article size](#article-size)</li></ul>   |
@@ -10,16 +11,67 @@ Once information retrieval is complete, ReCiter employs a series of strategies t
 
 
 
-# 0. Too many articles strategy
+# 0. Refine search for common names
 
-Case where the target author has > 2500 articles. Include this here or not??
+Yi Wang is a radiologist at Weill Cornell. At last count, about 93,795, or 0.3%, of all articles in PubMed were written by a "Y. Wang." Without modification, searching for this name can lead to high computation times and very low precision. In cases where a target author would return more than 2,000 candidate records, ReCiter cancels the initial search (e.g., Wang Y OR email@med.cornell.edu). Instead, ReCiter performs the initial search coupled with each of five more targeted searches. Then, it OR's the results of these searches together. This approach ensures that the number of candidate articles is far more manageable.
+
+
+
+
+## Limit by department
+
+The initial search is combined with the name(s) of any departments listed for the target author in db.identity. For example: "Wang Y AND Radiology[affiliation]."
+
+See [Department Retrieval Srategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/DepartmentRetrievalStrategy.java)
+
+
+## Limit by common affiliation
+
+To capture publications written while at the current institution, ReCiter will append a canned search for all target authors that limits the results set to the institution's (as opposed to the individual's) two dozen or so most common co-authoring institution. For example:
+
+"Wang Y AND ((new york) OR 10065 OR 10021 OR weill OR cornell OR (newyork AND presbyterian) OR (new york AND presbyterian) OR HSS OR (hospital special surgery) OR (North Shore hospital) OR (Long Island Jewish) OR (memorial sloan) OR (sloan kettering) OR sloan-kettering OR hamad OR (mount sinai) OR (methodist houston) OR (National Institute of Mental Health) OR (beth israel) OR (University of Pennsylvania Medicine) OR (Merck Research) OR (New York Medical College) OR (Medicine Dentistry New Jersey) OR Montefiore OR (Lenox Hill) OR (Cold Spring Harbor) OR (St. Luke's-Roosevelt) OR (New York University Medicine) OR Langone OR (SUNY Downstate) OR (Albert Einstein Medicine) OR Yeshiva OR UMDNJ OR Icahn Medicine OR (Mount Sinai) OR (columbia medical) OR (columbia physicians))"
+
+See [Affiliation Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/AffiliationRetrievalStrategy.java)
+
+
+## Limit by institutional affiliation
+
+The initial search is combined with all the institutional affiliations listed for the target author in db.identity. This is the only instance in the code where these institutional affiliations are used. 
+
+For example: "Wang Y AND (Fudan University OR  University of Wisconsin Madison)"
+
+See [Affiliation in DB Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/AffiliationInDbRetrievalStrategy.java)
+
+
+
+## Limit by grant ID
+
+The initial search is combined with the grant IDs listed for the target author in db.identity. For example: "Wang Y AND EB01344[Grant number]."
+
+See [Grant Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/GrantRetrievalStrategy.java)
+
+
+
+
+## Limit by first name
+
+zzz
+
+See (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/FirstNameInitialRetrievalStrategy.java)
+
+
+See [Abstract Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/AbstractRetrievalStrategy.java)
+
+
 
 # 1. Cluster creation
 
 
 ## Seed with known articles
 
-Db.??? contains known publications by a target author. If available, even a couple of known publications can dramatically improve accuracy of the algorithm.
+Db.??? contains known publications by a target author. If available, even a couple of known publications can dramatically improve accuracy of the algorithm. Such articles are used to seed the initial cluster.
+
+See [Gold Standard Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/GoldStandardRetrievalStrategy.java)
 
 ## Article completeness
 Every article is sorted by completeness. This score is based on the presence of:
