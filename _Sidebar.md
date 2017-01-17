@@ -7,8 +7,8 @@
 
 **User Guide**
 * _[Load data about a person into ReCiter](User-Guide#Load-data-about-a-person-into-ReCiter)_
-* _[Query the MongoDB database](User-Guide)_
-* _[Run ReCiter for an individual](User-Guide)_
+* _[Query the MongoDB database](User-Guide#Query-the-MongoDB-database)_
+* _[Run ReCiter for an individual](User-Guide#Run-ReCiter-for-an-individual)_
 * _[Add articles to the gold standard for a given UID](User-Guide)_
 * _[Remove articles from the gold standard for a given UID](User-Guide)_
 * _[Check performance](https://github.com/wcmc-its/ReCiter/wiki/User-Guide#check-performance)_
