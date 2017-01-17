@@ -9,7 +9,7 @@ ReCiter rapidly and accurately identifies articles by specific authors. It does 
 
 With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive. If you run ReCiter daily, you can ensure that the desired users are the first to learn when a new publication has hit PubMed.
 
-## A simple use case
+## A use case
 
 The Department of Pediatrics tells you that the institution is about to hire a new hot-shot faculty member from Harvard, Dr. Andrew Schwartz, and wants to have an updated list of publications right away. 
 
