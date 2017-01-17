@@ -101,7 +101,7 @@ If a target author has < 500 candidate publications, assume that such a person w
 
 Example: Richard D. Granstein, e.g., 6231484, or Carl F. Nathan, e.g., 3989315)
 
-See [ArticleSizeStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
+See [Article Size Strategy] (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
 
 # 4. Individual article removal
 
