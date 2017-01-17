@@ -2,69 +2,68 @@ This page describes how, once information retrieval is complete, ReCiter employs
 
 | Phase |Description |Strategies |
 |------|----|------|
-|**1. Cluster Creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
-|**2. Cluster Selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email matching</li><li>Department matching</li><li>Known co-investigator</li><li>Common affiliation</li><li>[Article size](#article-size)</li></ul> |
-|**3. Individual Article Selection** |Select articles that were not picked up during cluster selection. |    |
-|**4. Individual Article Removal** |Remove individual articles that are unlikely matches. |<ul><li>[Year discrepancy](#year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
-|**5. Matching MeSH Major** |Add articles that share MeSH major terms with selected articles. |<ul><li>[MeSH Major](#5-matching-mesh-major)</li> |
+|**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
+|**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>Email matching</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li><li>[Article size](#article-size)</li></ul> |
+|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul><li>[Common affiliation](#common-affiliation)</li><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Article size](#article-size)</li></ul>   |
+|**4. Individual article removal** |Remove individual articles that are unlikely matches. |<ul><li>[Degree year discrepancy](#degree-year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
+|**5. Matching MeSH major** |Add articles that share MeSH major terms with selected articles. |<ul><li>[MeSH Major](#5-matching-mesh-major)</li> |
 
 
-# 1. Cluster Creation
+# 1. Cluster creation
 
 
-# 2. Cluster Selection
+# 2. Cluster selection
 
 ## E-mail
 
-For each author in the article that we are examining, the algorithm checks the author's affiliation (from both PubMed and Scopus), and if the affiliation contains the target author's email formats i.e, cwid + one of "@med.cornell.edu", "@mail.med.cornell.edu", "@weill.cornell.edu", or "@nyp.org", then it adds 1 to the output score.
+For each author in the article under consideration, ReCiter check the affiliation field (as indexed in both PubMed and Scopus). If the field contains the target author's actual email, then the cluster is selected. Note that at Weill Cornell, there are several different email domains, so ReCiter also looks at other variants of the email (i.e., cwid + one of "@med.cornell.edu", "@mail.med.cornell.edu", "@weill.cornell.edu", or "@nyp.org").
 
-Please note that use of Scopus is optional. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
-
-[EmailStringMatchStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/3b9e0b1f727f49cdf5119f314190f38ae5106e8d/src/main/java/reciter/algorithm/evidence/targetauthor/email/strategy/EmailStringMatchStrategy.java)
+See [EmailStringMatchStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/email/strategy/EmailStringMatchStrategy.java)
 
 ## Department
 
-For each author in the article that it currently is examining, it extracts the department string using regex `Department of (.+?)[\\.,]` and check if the extracted department matches one of the departments that the target author is in. If the department strings match and the first name initials match, then it selects that entire cluster.
+Affiliations in papers often include "Department of...." Especially for smaller departments like Dermatology, this is a strong signal.
 
-[DepartmentStringMatchStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/department/strategy/DepartmentStringMatchStrategy.java)
+For each author in the article that it currently is examining, ReCiter extracts the department string using regex `Department of (.+?)[\\.,]` and checks if the extracted department matches one of the departments that the target author is in. If the department strings match and the first name initials match, then it selects that entire cluster.
 
-## Known co-investigator
+See [DepartmentStringMatchStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/department/strategy/DepartmentStringMatchStrategy.java)
 
-For each co-author in the article that it is currently examining, if the co-author's first initial and last name matches one of the known co-investigator's first initial and last name, then it selects that cluster.
+## Known relationship
 
-[KnownCoinvestigatorStrategy] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/grant/strategy/KnownCoinvestigatorStrategy.java)
+Institutions tend to have a lot of information on how people are connected. Person A and Person B are on the same grant. They're in the same HR unit or sub-unit (e.g. a research lab). They have an advisor/advisee relationship....
 
-## CommonAffiliationStrategy
+Here, ReCiter looks to see if there any co-authors in the candidate cluster that have a last name and first initial which matches a known relationship. ReCiter selects such clusters.
 
-In cases where an author's affiliation is not listed, the presence of a co-author from a frequently collaborating institution significantly increases the likelihood that the article was written by the target author. In the case of Weill Cornell, for example, we have learned that approximately 12 percent of articles for which one or more author affiliations is the Hospital for Special Surgery, also includes at least one author from Weill Cornell. You may want to experiment with different queries to identify the effect on your gold standard.
+See [KnownCoinvestigatorStrategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/knownrelationship/strategy/KnownRelationshipStrategy.java)
 
-For each author in the article that it is currently considering, if the affiliation contains one of following (case insensitive):
 
-`"weill cornell", "weill-cornell", "weill medical", "cornell medical center", "Memorial Sloan-Kettering Cancer Center", "Sloan-Kettering", "Sloan Kettering"`
+## Common affiliation
 
-then we select this entire cluster.
+In cases where an author's affiliation is not listed, the presence of a co-author from a frequently collaborating institution significantly increases the likelihood that the article was written by the target author. In the case of Weill Cornell, for example, we have learned that approximately 12 percent of articles for which one or more author affiliations is the Hospital for Special Surgery, also includes at least one author from Weill Cornell. You may want to experiment with different institutions to identify the effect on performance.
 
-[WeillCornellAffiliationStrategy] (https://github.com/wcmc-its/ReCiter/blob/dee383ebe7035efc22ca2c3968752efe3ebe41ef/src/main/java/reciter/algorithm/evidence/targetauthor/affiliation/strategy/WeillCornellAffiliationStrategy.java)
+If one of these institutions appears in the affiliation string, ReCiter selects the entire cluster.
 
-# 3. Individual Article Selection
+See [WeillCornellAffiliationStrategy] (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/affiliation/strategy/CommonAffiliationStrategy.java)
 
-The purpose of article selection is to determine whether any additional articles should be added to the cluster selected for the target author.
+# 3. Individual article selection
 
-## String matching affiliation
+At this point, ReCiter goes back and looks for cases where it can select individual articles.
+
+## Common affiliation
 
 For the article that it is currently considering, it checks its Scopus article (not PubMed) and if the Scopus article contains any of the following affiliations and the first name from the Scopus article's author matches that of the target author's, then it puts this article into a selected cluster pile. (Please note that use of Scopus with ReCiter is optional.)
 
 `"weill cornell", "weill-cornell", "weill medical", "cornell medical center", "Memorial Sloan-Kettering Cancer Center", "Sloan-Kettering", "Sloan Kettering"`
 
-[StringMatchingAffiliation.java] (https://github.com/wcmc-its/ReCiter/blob/8a33c616509e91c15d06ce648e40bab0424cd4f0/src/main/java/reciter/algorithm/evidence/targetauthor/scopus/strategy/StringMatchingAffiliation.java)
+See [String Matching Affiliation Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/scopus/strategy/StringMatchingAffiliation.java)
 
-## Co-author
+## Common coauthor
 
-This strategy works by comparing the current article that we are considering and all the articles in an already selected cluster. It checks the number of mutual coauthors by checking first name, middle name, and last name. And if the number of mutual coauthors is positive, then it moves this current article into that selected cluster.
+ReCiter compares the current article under consideration against all the articles in an already selected cluster. ReCiter checks if there are any matching mutual coauthors by checking first, middle, and last name. Such a match must be 100% (Junie B. Jones ≠ Junie Jones). If the number of mutual coauthors is at least one, then the article is also selected.
 
-[CoauthorStrategy] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/article/coauthor/strategy/CoauthorStrategy.java)
+See [Coauthor Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/coauthor/strategy/CoauthorStrategy.java)
 
-## Journal
+## Common journal
 
 This strategy works by comparing the current article that we are considering with articles in an already selected cluster. It checks if the journal of the two articles match, then it checks if the two articles' target author share the same first name. If both journal and first name match, then we add this article to that cluster.
 
@@ -90,9 +89,9 @@ Example: Richard D. Granstein, e.g., 6231484, or Carl F. Nathan, e.g., 3989315)
 
 See [ArticleSizeStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/articlesize/strategy/ArticleSizeStrategy.java)
 
-# 4. Individual Article Removal
+# 4. Individual article removal
 
-## Year discrepancy
+## Degree year discrepancy
 
 See [YearDiscrepancyStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/degree/strategy/YearDiscrepancyStrategy.java)
 ### Bachelors
@@ -116,7 +115,7 @@ This strategy works by comparing going through each article in the already selec
 See [RemoveByNameStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/name/RemoveByNameStrategyContext.java) 
 
 
-# 5. Matching MeSH Major
+# 5. Matching MeSH major
 
 National Library of Medicine indexes articles with the MeSH vocabulary. In cases where a MeSH term is judged to be especially relevant to an article, the major designation is also added. 
 
@@ -128,4 +127,4 @@ The MeSH major strategy works as follows:
 * Look up how common that MeSH major terms is used in PubMed. Suppose there are 2,000 papers in all of PubMed that also have that term.
 * Multiple 12 * 10,000 (a constant) and then divide by 2,000. If the resulting number exceeds some threshold (currently 0.4), then move the article into the selected pile.
 
-See [MeSHMajorStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/mesh/strategy/MeshMajorStrategy.java) 
+See [MeSH Major Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/mesh/strategy/MeshMajorStrategy.java) 
