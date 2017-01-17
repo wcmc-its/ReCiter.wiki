@@ -4,7 +4,7 @@ This page describes how, once information retrieval is complete, ReCiter employs
 |------|----|------|
 |**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>Coauthor clustering</li><li>Journal clustering</li></ul> |
 |**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>[Email](#email)</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li><li>[Article size](#article-size)</li></ul> |
-|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul>><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Article size](#article-size)</li></ul>   |
+|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Article size](#article-size)</li></ul>   |
 |**4. Individual article removal** |Remove individual articles that are unlikely matches. |<ul><li>[Degree year discrepancy](#degree-year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
 |**5. Matching MeSH major** |Add articles that share MeSH major terms with selected articles. |<ul><li>[MeSH Major](#5-matching-mesh-major)</li></ul> |
 
@@ -26,7 +26,7 @@ Affiliations in papers often include "Department of...." Especially for smaller 
 
 For each author in the article that it currently is examining, ReCiter extracts the department string using regex `Department of (.+?)[\\.,]` and checks if the extracted department matches one of the departments that the target author is in. If the department strings match and the first name initials match, then it selects that entire cluster.
 
-See [DepartmentStringMatchStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/department/strategy/DepartmentStringMatchStrategy.java)
+See [Department String Match Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/department/strategy/DepartmentStringMatchStrategy.java)
 
 ## Known relationship
 
@@ -34,7 +34,7 @@ Institutions tend to have a lot of information on how people are connected. Pers
 
 Here, ReCiter looks to see if there any co-authors in the candidate cluster that have a last name and first initial which matches a known relationship. ReCiter selects such clusters.
 
-See [KnownCoinvestigatorStrategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/knownrelationship/strategy/KnownRelationshipStrategy.java)
+See [Known Coinvestigator Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/knownrelationship/strategy/KnownRelationshipStrategy.java)
 
 
 ## Common affiliation
