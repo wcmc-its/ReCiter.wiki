@@ -37,9 +37,18 @@ ReCiter is an open source application stack. Currently, institutions wishing to 
 * It employs the **Spring Framework**, a Java-based application framework designed to manage RESTful web services and server requests.
 
 ## What data sources are used by ReCiter for computation?
+* **Institution-specific identity data** including emails, names, known relationships, grant IDs, departmental affiliations, etc.
 * **PubMed** search engine, which primarily accesses the **Medline** database
-* **Scopus** (optional), a bibliographic database used to harvest affiliations. Using Scopus data is especially useful in cases where affiliation data is not present in the PubMed record. In older papers, Scopus is also more likely to index the full name of authors.
-* Institution-specific data
+* **Scopus** (optional), a bibliographic database used to harvest affiliations. 
+
+## How important is it to use Scopus?
+
+Use of Scopus is optional. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
+
+Using Scopus data is especially useful in cases where affiliation data is not present in the PubMed record or the full name of authors isn't indexed. This is more common in older papers. For that reason, Scopus may offer less of an advantage for more recently published papers.
+
+So long as it's okay with your license, it's would be possible to use alternatives to Scopus such as Web of Science. Of course, you would need to figure out how to parse these records, among other things.
+
 
 ## What institutional data about authors does ReCiter use? 
 * name variants (such as nicknames, name changes, and spelling irregularities) 
