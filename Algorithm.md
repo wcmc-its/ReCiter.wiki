@@ -232,6 +232,6 @@ The MeSH major strategy works as follows:
 * Identify papers in the non-selected group that share MeSH major terms with those in the selected group.
 * Count up how often that term is used in the selected pile. Suppose, in all the other selected articles, a MeSH major is used 12 times.
 * Look up how common that MeSH major terms is used in PubMed. Suppose there are 2,000 papers in all of PubMed that also have that term.
-* Multiple 12 * 10,000 (a constant) and then divide by 2,000. If the resulting number exceeds some threshold (currently 0.4), then move the article into the selected pile.
+* Multiply 12 by 10,000 (a constant) and then divide by 2,000 (the raw count in all of PubMed for that term). If the resulting number exceeds some threshold (currently 0.4), then move the article into the selected pile.
 
 See [MeSH Major Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/article/mesh/strategy/MeshMajorStrategy.java) 
