@@ -101,7 +101,7 @@ See [Name Matching Clustering Strategy](https://github.com/wcmc-its/ReCiter/blob
 
 ## Email
 
-For each author in the article under consideration, ReCiter checks the affiliation field (as indexed in both PubMed and Scopus). If the field contains the target author's actual email, then the cluster is selected. Note that at Weill Cornell, there are several different email domains, so ReCiter also looks at other variants of the email (i.e., cwid + one of "@med.cornell.edu", "@mail.med.cornell.edu", "@weill.cornell.edu", or "@nyp.org").
+For each author in the article under consideration, ReCiter checks the affiliation field (as indexed in both PubMed and Scopus). If the field contains the target author's actual email, then the cluster is selected. Note that at Weill Cornell, there are several different email domains, so ReCiter also looks at other variants of the email (i.e., uid + one of "@med.cornell.edu", "@mail.med.cornell.edu", "@weill.cornell.edu", or "@nyp.org").
 
 See [Email String Match Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/email/strategy/EmailStringMatchStrategy.java)
 
