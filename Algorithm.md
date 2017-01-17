@@ -4,7 +4,7 @@ Once information retrieval is complete, ReCiter employs a series of strategies t
 |------|----|------|
 |**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where articles share distinctive characteristics. |<ul><li>[Coauthor clustering](#coauthor-clustering)</li><li>[Journal clustering](#journal-clustering)</li></ul> |
 |**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.      |<ul><li>[Email](#email)</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li><li>[Article size](#article-size)</li></ul> |
-|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>Cites, cited by, and co-citation(#cites-cited-by-and-co-citation)</li><li>[Article size](#article-size)</li></ul>   |
+|**3. Individual article selection** |Select articles that were not picked up during cluster selection. |<ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Cites, cited by, and co-citation](#cites-cited-by-and-co-citation)</li><li>[Article size](#article-size)</li></ul>   |
 |**4. Individual article removal** |Remove individual articles that are unlikely matches. |<ul><li>[Degree year discrepancy](#degree-year-discrepancy)</li><li>[Remove by name](#remove-by-name)</li></ul>     |
 |**5. Matching MeSH major** |Add articles that share MeSH major terms with selected articles. |<ul><li>[MeSH Major](#5-matching-mesh-major)</li></ul> |
 
