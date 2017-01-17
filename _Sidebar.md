@@ -19,8 +19,8 @@
 **API Documentation**
 
 **Code Documentation**
-[[Technical walkthrough]]
-* _[Strategies used for disambiguation](Strategies)
+* _[Technical walkthrough](Technical-walkthrough)_
+* _[Strategies used for disambiguation](Strategies)_
 * _[Results of eSearch query](Results-of-eSearch-query)_
 * _[MeSH major terms per cluster](MeSH-major-terms-per-cluster)_
 * _[Identity](Identity)_
