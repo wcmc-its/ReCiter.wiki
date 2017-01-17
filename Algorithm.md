@@ -2,7 +2,7 @@ Once information retrieval is complete, ReCiter employs a series of strategies t
 
 | Phase |Description and strategies |
 |------|----|------|
-|**0. Refine search for common names** |If, during initial retrieval, the count of candidate articles exceeds 2,000, ReCiter employs a set of strategies to limit the number of results returned.<br><br><ul><li>[Limit by department](#limit-by-department)</li><li>[Limit by common affiliation](#limit-by-common-affiliation)</li><li>[Limit by institutional affiliation](#limit-by-institutional-affiliation))</li><li>[Limit by grant ID](#limit-by-grant-id)</li><li>[]()</li></ul>    |
+|**0. Refine search for common names** |If, during initial retrieval, the count of candidate articles exceeds 2,000, ReCiter employs a set of strategies to limit the number of results returned.<br><br><ul><li>[Limit by department](#limit-by-department)</li><li>[Limit by common affiliation](#limit-by-common-affiliation)</li><li>[Limit by institutional affiliation](#limit-by-institutional-affiliation)</li><li>[Limit by grant ID](#limit-by-grant-id)</li><li>[Limit by first full name](#limit-by-first-full-name)</li></ul>    |
 |**1. Cluster creation**     | Independent of what is know about the target author, group articles in clusters in cases where they share distinctive characteristics.<br><br><ul><li>[Seed with known articles](#seed-with-known-articles)</li><li>[Article completeness](#article-completeness)</li><li>[Coauthor clustering](#coauthor-clustering)</li><li>[Journal clustering](#journal-clustering)</li></ul> |
 |**2. Cluster selection**      |Use what is known about a person (e.g., email address) to select matching clusters.<br><br><ul><li>[Email](#email)</li><li>[Department](#department)</li><li>[Known relationship](#known-relationship)</li><li>[Common affiliation](#common-affiliation)</li></ul> |
 |**3. Individual article selection** |Select articles that were not picked up during cluster selection.<br><br><ul><li>[Common coauthor](#common-coauthor)</li><li>[Common journal](#common-journal)</li><li>[Cites, cited by, and co-citation](#cites-cited-by-and-co-citation)</li><li>[Article size](#article-size)</li></ul>   |
@@ -51,16 +51,12 @@ The initial search is combined with the grant IDs listed for the target author i
 See [Grant Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/GrantRetrievalStrategy.java)
 
 
+## Limit by first full name
 
+The initial search is combined with the first full name of the target author. For example: "Wang Y AND Wang Yi."
 
-## Limit by first name
+See [First Name Initial Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/FirstNameInitialRetrievalStrategy.java)
 
-zzz
-
-See (https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/FirstNameInitialRetrievalStrategy.java)
-
-
-See [Abstract Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/AbstractRetrievalStrategy.java)
 
 
 
@@ -69,7 +65,7 @@ See [Abstract Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/maste
 
 ## Seed with known articles
 
-Db.??? contains known publications by a target author. If available, even a couple of known publications can dramatically improve accuracy of the algorithm. Such articles are used to seed the initial cluster.
+Db.GoldStandard contains known publications by a target author. If available, even a couple of such publications can dramatically improve the accuracy of the algorithm. Known pulications are used to seed the initial cluster.
 
 See [Gold Standard Retrieval Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/xml/retriever/pubmed/GoldStandardRetrievalStrategy.java)
 
