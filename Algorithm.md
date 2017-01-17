@@ -209,7 +209,7 @@ After cycling through any known names as indexed in some institutional source, t
 |Bi-sen |Bisen |Keep | |
 |Bi-sen |B-S |Keep | |
 |Mary J. Roman |MJ Roman |Keep | |
-|Nasser Altorki |Nassar Altorki |Keep |Levenstein distance < 2; common affiliation must also be positive) |
+|Nasser Altorki |Nassar Altorki |Keep |Levenstein distance < 2; common affiliation must also be positive |
 |Massimiliano Szulc  |Massimo Szulc   |Keep |first three characters match; common affiliation is also positive |
 |Joan (first name) H.F.(middle name) Drosopoulos (last name) |Joan HF (first name) Drosopoulos (last name) |Keep | |
 |W. Clay Bracken |C. Bracken |Keep | |
