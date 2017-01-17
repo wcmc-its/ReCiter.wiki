@@ -146,7 +146,7 @@ After cycling through any known names as indexed in some institutional source, t
 |W. Clay Bracken |WC Bracken |Keep | |
 
 
-See [RemoveByNameStrategy.java](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/name/RemoveByNameStrategyContext.java) 
+See [Remove By Name Strategy](https://github.com/wcmc-its/ReCiter/blob/master/src/main/java/reciter/algorithm/evidence/targetauthor/name/RemoveByNameStrategyContext.java) 
 
 
 # 5. Matching MeSH major
