@@ -6,7 +6,7 @@
 * _[Database installation](Installation-and-Administration)_
 
 **User Guide**
-* _[Load data about a person into ReCiter](User-Guide)_
+* _[Load data about a person into ReCiter](User-Guide#Load-data-about-a-person-into-ReCiter)_
 * _[Query the MongoDB database](User-Guide)_
 * _[Run ReCiter for an individual](User-Guide)_
 * _[Add articles to the gold standard for a given UID](User-Guide)_
