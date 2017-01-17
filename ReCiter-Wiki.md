@@ -2,7 +2,7 @@
 ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It is designed with institutions in mind so that they can maintain author publication lists accurate and up-to-date for thousands of people. ReCiter is optimized for disambiguating authorship in PubMed and, optionally, Scopus.
 
 ## Why should my institution use ReCiter?
-ReCiter rapidly and accurately identifies articles by specific authors, including those at previous affiliations. It does this by leveraging institutionally maintained identity data (e.g., departments, relationships, email addresses, year of degree, etc.). ReCiter is designed to mimic well-informed human judgment. For example:
+ReCiter rapidly and accurately identifies articles by specific authors, including those at previous affiliations. It does this by leveraging institutionally maintained identity data (e.g., departments, relationships, email addresses, year of degree, etc.). As you can read about it in the [algorithm documentation](Algorithm), ReCiter is designed to mimic well-informed human judgment. For example:
 * Dr. Y is more likely to have written this article. It lists his department in the author affiliation field.
 * Dr. X couldn't have written this article. It was published eight years before she got her Bachelor's degree.
 * Dr. Z is more likely to have written this article. It lists two authors who are also included as co-investigators on an active grant.
@@ -43,11 +43,11 @@ ReCiter is an open source application stack. Currently, institutions wishing to 
 
 ## How important is it to use Scopus?
 
-Use of Scopus is optional. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
+Use of Scopus, which depends on a standard license, is optional but helpful. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
 
-Using Scopus data is especially useful in cases where affiliation data is not present in the PubMed record or the full name of authors isn't indexed. This is more common in older papers. For that reason, Scopus may offer less of an advantage for more recently published papers.
+Using Scopus data tends to be more useful in cases where affiliation data is not present in the PubMed record or the full name of authors isn't indexed. This is more common in older papers. For that reason, Scopus may offer less of an advantage for more recently published papers.
 
-So long as it's okay with your license, it's would be possible to use alternatives to Scopus such as Web of Science. Of course, you would need to figure out how to parse these records, among other things.
+So long as it's okay with your license, it would be possible to use alternatives to Scopus such as Web of Science. Of course, you would need to figure out how to parse these records, among other things.
 
 
 ## What institutional data about authors does ReCiter use? 
@@ -91,14 +91,14 @@ Some issues we have noticed with ORCID:
 * There are a number of duplicate ORCID profiles. 
 * The False Negative Problem: A new candidate publication appeared three months ago. Is it not in the person's ORCID profile because he didn't get around to adding it, or because he simply didn't author it?... Our administrators like to be "in the know." Ideally, we would tell them of a new authorship the day it was indexed in PubMed, so this poses a problem.
 * Our users are notoriously overwhelmed. Absent any significant carrot or stick, getting them to maintain a profile in yet another system is an exercise in frustration. It seems trivial, but even getting them to assign the library as delegates would likewise require a lot of persistence.
-* For reporting purposes, we attempt to track publications authored by users that we can no longer contact and encourage to clean up their ORCID profile. This includes publications by alumni and inactive faculty. These are individuals who would never give us proxy access to their ORCID profiles.
+* For reporting purposes, we attempt to track publications authored by users that we can no longer contact and would have trouble encouraging them to clean up their ORCID profile. This includes publications by alumni and inactive faculty. These are individuals who would never give us proxy access to their ORCID profiles.
 
-For these reasons, ORCID is not quite mature enough for Weill Cornell Medicine to be able to count on it as a reliable source of truth for author identity. If and when that changes, and it starts to become a valuable source of data, ReCiter can be updated to include ORCID's assertions of authorship.
+For these reasons, ORCID is not quite mature enough for Weill Cornell Medicine to be able to count on it as a reliable source of truth for author identity. If and when that changes, and it starts to become a valuable source of data, ReCiter could be modified to also include ORCID's assertions of authorship.
 
 
 
 ## Whom do I contact for help with ReCiter?
 
-Please email Michael Bales at meb7002@med.cornell.edu.
+Please email Michael Bales at meb7002@med.cornell.edu or Paul Albert at paa2013@med.cornell.edu.
 
 ## How do I cite ReCiter?
