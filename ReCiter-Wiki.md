@@ -51,7 +51,6 @@ So long as it's okay with your license, it would be possible to use alternatives
 
 Note that Scopus is only used as a compliment to PubMed. In other words, ReCiter only uses identifiers (PMID, DOI) to find additional data (namely affiliation and full name) about a candidate article.
 
-
 ## What institutional data about authors does ReCiter use? 
 * name variants (such as nicknames, name changes, and spelling irregularities) 
 * current and former institutional affiliations
@@ -64,10 +63,15 @@ Note that Scopus is only used as a compliment to PubMed. In other words, ReCiter
 
 ## What are the system requirements?
 
+* Running ReCiter on a server
+ReCiter will run on Linux, Mac OS X, and Windows versions 7 and higher. A minimum of 4GB of RAM is required; 16GB of RAM are recommended. An Internet connection is required to download article data from scholarly databases.
+
+* Running ReCiter on a local machine
+ReCiter's API may be run in a browser on any modern machine. The ReCiter server must be accessible to the local machine via a local area network or internet connection. 
+
 ## How do I use ReCiter?
 
 You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application.
-
 
 ## How accurate is ReCiter?
 ReCiter's accuracy (an average of precision and recall as benchmarked against a human-defined gold standard) has been measured at over 95% for current full-time faculty at Weill Cornell Medicine. The exact accuracy of a given person depends on a variety of factors, especially:
@@ -96,8 +100,6 @@ Some issues we have noticed with ORCID:
 * For reporting purposes, we attempt to track publications authored by users that we can no longer contact and would have trouble encouraging them to clean up their ORCID profile. This includes publications by alumni and inactive faculty. These are individuals who would never give us proxy access to their ORCID profiles.
 
 For these reasons, ORCID is not quite mature enough for Weill Cornell Medicine to be able to count on it as a reliable source of truth for author identity. If and when that changes, and it starts to become a valuable source of data, ReCiter could be modified to also include ORCID's assertions of authorship.
-
-
 
 ## Whom do I contact for help with ReCiter?
 
