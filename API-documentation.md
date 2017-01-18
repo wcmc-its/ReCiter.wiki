@@ -1,7 +1,7 @@
 The API calls are for running three jobs:
 * Update identity information for a given UID. Sample URL:
 * Retrieval of PubMed (and, optionally, Scopus) articles. Sample URL: http://localhost:8080/reciter/retrieve/article/by/uid?uid=myuid
-* Run analysis for a given user ID. Sample URL: http://localhost:8080/reciter/analysis/by/cwid?cwid=wcb2001
+* Run analysis for a given user ID. Sample URL: http://localhost:8080/reciter/analysis/by/uid?uid=myuid
 * Run analysis for all user IDs. Sample URL:
 
 To operate the ReCiter RESTful API from a web browser:
