@@ -63,10 +63,10 @@ Note that Scopus is only used as a compliment to PubMed. In other words, ReCiter
 
 ## What are the system requirements?
 
-* Running ReCiter on a server
+* Running ReCiter on a server<br>
 ReCiter will run on Linux, Mac OS X, and Windows versions 7 and higher. A minimum of 4GB of RAM is required; 16GB of RAM are recommended. An Internet connection is required to download article data from scholarly databases.
 
-* Running ReCiter on a local machine
+* Running ReCiter on a local machine<br>
 ReCiter's API may be run in a browser on any modern machine. The ReCiter server must be accessible to the local machine via a local area network or internet connection. 
 
 ## How do I use ReCiter?
