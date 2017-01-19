@@ -1,9 +1,13 @@
 # Server installation
 
-## Installation prerequisites:
-1. Install [jdk 8] (http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) or higher.
-2. Install `git`.
-3. git clone `https://github.com/wcmc-its/ReCiter.git`
+## Installation prerequisites
+To install ReCier on a server you will first need to install three freely available tools.
+1. [Java Platform, Standard Edition Development Kit (JDK)] (http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html), version 8 or higher.
+2. Distributed version control system [Git] (https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+3. [Apache Maven] (http://maven.apache.org/install.html) build automation tool.
+4. Open a terminal window or command prompt as follows:
+* If you are using a Mac (OS X), click the magnifying glass in your menu bar to open Spotlight. Enter "Terminal" in the search box and double-click the application. You can also use Finder to navigate to your Applications folder, open the Utilities folder, and then open the Terminal application.
+* If you are using Windows, instructions for opening a command prompt for Windows 7, 8, and 10 are available [here] (https://www.lifewire.com/how-to-open-command-prompt-2618089).
 
 ## To run ReCiter on your local machine, please do the following.
 
