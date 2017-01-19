@@ -106,3 +106,7 @@ For these reasons, ORCID is not quite mature enough for Weill Cornell Medicine t
 Please email Michael Bales at meb7002@med.cornell.edu or Paul Albert at paa2013@med.cornell.edu.
 
 ## How do I cite ReCiter?
+
+The original ReCiter algorithm may be cited as follows:<br>
+<br>
+Johnson SB, Bales ME, Dine D, Bakken S, Albert PJ, Weng C. Automatic generation of investigator bibliographies for institutional research networking systems. Journal of Biomedical Informatics 2014;51:8–14. Available from URL: http://dx.doi.org/10.1016/j.jbi.2014.03.013
