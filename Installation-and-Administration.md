@@ -29,7 +29,7 @@ Apache Maven is a build automation tool that ensures that additional dependencie
 
 To install ReCiter as a server you will first need to install Java, Git, and Apache Maven, as described above. These tools are freely available.
 
-## Install ReCiter as a server to your local machine without using Eclipse
+## Install ReCiter as a server without using Eclipse
 1. Open a terminal window or command prompt as follows:<br>
 * If you are using a Mac (OS X), click the magnifying glass in your menu bar to open Spotlight. Enter "Terminal" in the search box and double-click the application. You can also use Finder to navigate to your Applications folder, open the Utilities folder, and then open the Terminal application.
 * If you are using Windows, instructions for opening a command prompt for Windows 7, 8, and 10 are available [here] (https://www.lifewire.com/how-to-open-command-prompt-2618089).
@@ -42,7 +42,7 @@ To install ReCiter as a server you will first need to install Java, Git, and Apa
 5. Open your web browser, where you may access the API commands used to run ReCiter. For example, to run ReCiter for all UIDs, enter the following:
 `localhost:8080/reciter/all/analysis/`
 
-## Install ReCiter as a server to your local machine with Eclipse
+## Install ReCiter as a server with Eclipse
 1. Download the latest version of Eclipse from http://www.eclipse.org
 2. Install Eclipse using the install method appropriate for your operating system
 3. Run Eclipse
@@ -54,8 +54,8 @@ To install ReCiter as a server you will first need to install Java, Git, and Apa
 9. Once the ReCiter project has finished compiling, right-click on the parent directory for the ReCiter project in the Package Explorer in Eclipse and select "Team, Pull"
 10. In the Package Explorer, right-click on src/main/java/reciter/Application.java and select "Run As, Java Application"
 
-## Run ReCiter on the server on your local machine
-After installing ReCiter with either of the two methods above (i.e., with or without Eclipse), open your web browser. You may then run ReCiter by entering the API commands used to run ReCiter. For example, to run ReCiter for all UIDs, enter the following:
+## Run ReCiter on the server
+After installing ReCiter with either of the two methods above (i.e., with or without Eclipse), open your web browser. You may then run ReCiter by entering the API commands used to run ReCiter. For example, if the ReCiter server is on your local machine, to run ReCiter for all UIDs, enter the following:
 `localhost:8080/reciter/all/analysis/`
 
 # Database installation
