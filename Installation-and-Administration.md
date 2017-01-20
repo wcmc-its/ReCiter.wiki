@@ -29,7 +29,7 @@ Apache Maven is a build automation tool that ensures that additional dependencie
 
 To install ReCiter as a server you will first need to install Java, Git, and Apache Maven, as described above. These tools are freely available.
 
-## Install ReCiter as a server without using Eclipse
+## Install ReCiter as a server without Eclipse
 1. Open a terminal window or command prompt as follows:<br>
 * If you are using a Mac (OS X), click the magnifying glass in your menu bar to open Spotlight. Enter "Terminal" in the search box and double-click the application. You can also use Finder to navigate to your Applications folder, open the Utilities folder, and then open the Terminal application.
 * If you are using Windows, instructions for opening a command prompt for Windows 7, 8, and 10 are available [here] (https://www.lifewire.com/how-to-open-command-prompt-2618089).
