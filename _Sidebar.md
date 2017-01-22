@@ -1,14 +1,5 @@
 **Getting Started**
 
-**User Guide**
-* _[Load data about a person into ReCiter](User-Guide#load-data-about-a-person-into-reciter)_
-* _[Query the MongoDB database](User-Guide#query-the-mongodb-database)_
-* _[Run ReCiter for an individual](User-Guide#run-reciter-for-an-individual)_
-* _[Add articles to the gold standard for a given UID](User-Guide#add-articles-to-the-gold-standard-for-an-individual)_
-* _[Remove articles from the gold standard for a given UID](User-Guide#remove-articles-from-the-gold-standard-for-a-given-uid)_
-* _[Check performance](User-Guide#check-performance)_
-* _[Check how often ReCiter runs](User-Guide#check-how-often-reciter-runs)_
-
 **Developer Guide**
 
 **API Documentation**
