@@ -1,10 +1,5 @@
 **Getting Started**
 
-**Installation and Administration**
-* _[Server installation](Installation-and-Administration#server-installation)_
-* _[Client installation](Installation-and-Administration#client-installation)_
-* _[Database installation](Installation-and-Administration#database-installation)_
-
 **User Guide**
 * _[Load data about a person into ReCiter](User-Guide#load-data-about-a-person-into-reciter)_
 * _[Query the MongoDB database](User-Guide#query-the-mongodb-database)_
