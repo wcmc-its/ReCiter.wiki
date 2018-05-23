@@ -1,1 +1,2 @@
-Please check [ReCiter Wiki](https://jl987-jie.gitbooks.io/reciter-wiki/content/) for documentation.
+About ReCiter# 
+ReCiter is an algorithm.
