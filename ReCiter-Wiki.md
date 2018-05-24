@@ -1,6 +1,8 @@
 # About ReCiter
 ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It is designed with institutional users in mind so that they can maintain accurate and up-to-date author publication lists for thousands of people. ReCiter is optimized for disambiguating authorship in PubMed and, optionally, Scopus.
 
+ReCiter is freely available and open source. The code is available [here](https://github.com/wcmc-its/ReCiter).
+
 ReCiter rapidly and accurately identifies articles by specific authors, including those at previous affiliations. It does this by leveraging institutionally maintained identity data (e.g., departments, relationships, email addresses, year of degree, etc.)
 
 With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive. If you run ReCiter daily, you can ensure that the desired users are the first to learn when a new publication has hit PubMed.
