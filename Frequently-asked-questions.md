@@ -61,7 +61,7 @@ ReCiter will run on Linux, Mac OS X, and Windows versions 7 and higher. A minimu
 ReCiter's API may be run in a browser on any modern machine. The ReCiter server must be accessible to the local machine via a local area network or internet connection.
 # How do I use ReCiter?
 
-You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application. Instructions on installing are available here.
+You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application. Instructions on installing are available [here](https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003).
 # How accurate is ReCiter?
 
 ReCiter's accuracy (an average of precision and recall as benchmarked against a human-defined gold standard) has been measured at over 95% for current full-time faculty at Weill Cornell Medicine. The exact accuracy of a given person depends on a variety of factors, especially:
