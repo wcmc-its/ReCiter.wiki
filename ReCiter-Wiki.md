@@ -11,6 +11,6 @@ As described in the [algorithm documentation](Algorithm), ReCiter is designed to
 
 [This page](Installing-and-using) describes how to install and use ReCiter.
 
-Additional information about ReCiter is available on the [FAQ](faq) page.
+Additional information about ReCiter is available on the [FAQ](Frequently-asked-questions) page.
 
 The source code (Copyright 2017, Weill Cornell Medical College) is licensed under the Apache License, Version 2.0 (the “License”); you may not use ReCiter except in compliance with the License. You may obtain a copy of the License at http://www.apache.or/licenses/LICENSE-2.0. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an “as is” basis, without warranties or conditions of any kind, either express or implied. See the License for the specific language governing permissions and limitations under the License.
