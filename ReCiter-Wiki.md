@@ -7,7 +7,7 @@ ReCiter rapidly and accurately identifies articles by specific authors, includin
 
 With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive. If you run ReCiter daily, you can ensure that the desired users are the first to learn when a new publication has hit PubMed.
 
-As described in the algorithm documentation, ReCiter is designed to mimic well-informed human judgment.
+As described in the [algorithm documentation](Algorithm), ReCiter is designed to mimic well-informed human judgment.
 
 [This page](Installing-and-using) describes how to install and use ReCiter.
 
