@@ -1,7 +1,5 @@
 ## What is ReCiter?
 
-This is a test. [Testing 123](Testing)
-
 ReCiter is an algorithm and web service for making highly accurate assertions about author identity in publication metadata. It is designed with institutions in mind so that they can maintain author publication lists accurate and up-to-date for thousands of people. ReCiter is optimized for disambiguating authorship in PubMed and, optionally, Scopus.
 
 ## Would ReCiter be useful at my institution?
