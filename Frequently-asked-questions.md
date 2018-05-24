@@ -69,14 +69,14 @@ ReCiter's API may be run in a browser on any modern machine. The ReCiter server 
 
 # How do I use ReCiter?
 
-You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application. Instructions on installing are available [here](https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003).
+You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application. Instructions on installing are available [here](installation).
 
 # How accurate is ReCiter?
 
 ReCiter's accuracy (an average of precision and recall as benchmarked against a human-defined gold standard) has been measured at over 95% for current full-time faculty at Weill Cornell Medicine. The exact accuracy of a given person depends on a variety of factors, especially:
 * How much identity data you can provide the ReCiter algorithm
 * How common a person's name is
-* How prolific an author has been For example, ReCiter would typically perform far better for a long-time faculty with a unique name and a lot of publications under his belt as opposed to a student with a common name and only a couple publications. Knowing the email a faculty used at a prior affiliation (your Office of Faculty Affairs has this, at least at Weill Cornell) is a huge help. ReCiter will never be 100% accurate. We are in the process of building an interface to give users an opportunity to provide feedback. This feedback (accepts and rejects) will be fed back into ReCiter and used to further tune ReCiter's judgments. Data on ReCiter's accuracy at Weill Cornell is available here.
+* How prolific an author has been For example, ReCiter would typically perform far better for a long-time faculty with a unique name and a lot of publications under his belt as opposed to a student with a common name and only a couple publications. Knowing the email a faculty used at a prior affiliation (your Office of Faculty Affairs has this, at least at Weill Cornell) is a huge help. ReCiter will never be 100% accurate. We are in the process of building an interface to give users an opportunity to provide feedback. This feedback (accepts and rejects) will be fed back into ReCiter and used to further tune ReCiter's judgments. Data on ReCiter's accuracy at Weill Cornell is available [here](https://figshare.com/articles/Update_on_ReCiter_Author_Disambiguation_Engine/3750003).
 
 # Who has access to the data?
 
