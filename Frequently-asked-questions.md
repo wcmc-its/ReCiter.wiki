@@ -69,7 +69,7 @@ ReCiter's API may be run in a browser on any modern machine. The ReCiter server 
 
 # How do I use ReCiter?
 
-You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application. Instructions on installing are available [here](installation).
+You'll need to install Java, Maven, and MongoDB on a server; get a copy of the source code; import data into MongoDB; and start the Spring Boot application. Instructions on installing are available [here](Installing-and-using).
 
 # How accurate is ReCiter?
 
