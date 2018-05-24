@@ -8,7 +8,7 @@ The Department of Pediatrics tells you that the institution is about to hire a n
 * You search for a LinkedIn, Google Scholar, Academia.edu, ORCID or other such profile - any one of these could be incomplete - and find a handful of publications.
 * You look through the candidate articles for clues. What's the institutional affiliation? What department is listed in the affiliation string? Is a known institutional email listed? Are there any grants indexed on which A. Schwartz was listed as a co-author.
 * You're feeling especially attentive to detail, so you look at see if certain journals or co-authors names from a known publication (where Dr. Schwartz's email is indexed), are shared with other candidate publications.
-* This isn't your first rodeo, so you complete this work in about 20 minutes. Good for you!<p>
+* This isn't your first rodeo, so you complete this work in about 20 minutes. Good for you!/*<p>
 Properly populated with identity data, the ReCiter system can handle all this for you in one go, quickly and accurately. Furthermore, if it's set up to work automatically on a daily basis, you can do this every day, for thousands of people. At Weill Cornell Medicine, we use ReCiter for all full-time faculty (n=1700) and PhD/MD-PhD students (n=650). We are looking to expand its use for PhD alumni, among others.
 # How can my institution use ReCiter?
 
