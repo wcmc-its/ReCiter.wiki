@@ -1,5 +1,3 @@
-# Installing the database
-
 ## Installing MongoDB
 
 Follow the steps on the [MongoDB installation page](https://docs.mongodb.com/manual/installation/?jmp=footer) to install it onto your operating system.
