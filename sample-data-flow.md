@@ -8,5 +8,4 @@ The below diagram describes how Weill Cornell uses ReCiter in our publication ma
 2. ReCiter conducts analysis daily and outputs results to the database.
 3. We are developing a web interface to ReCiter, planned for release by the end of 2017. This web interface will interact with the ReCiter RESTful API.
 
-
-![](/assets/ReCiter_data_flow_20170202.gif)
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/ReCiter_data_flow_20170202.gif]]
