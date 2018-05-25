@@ -10,4 +10,6 @@ If you are using a Mac (OS X, click the magnifying glass in your menu bar to ope
 
 Enter "Terminal" in the search box and double-click the application.
 
-![](../src/main/resources/images/magnifying glass.png)
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/magnifying%20glass.png]]
+
+test
