@@ -75,4 +75,3 @@ Prior to running ReCiter, you must first [install the database](database-install
 If ReCiter runs successfully, you should see the "Success" message appear in your browser window.
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/reciter-ran-success.png]]
-text
