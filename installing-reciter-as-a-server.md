@@ -13,23 +13,25 @@ If you are using a Mac (OS X, click the magnifying glass in your menu bar to ope
 
 Enter "Terminal" in the search box and double-click the application.
 
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/terminal-s.png]]
+
 You can also use Finder to navigate to your Applications folder, open the Utilities folder, and then open the Terminal application.
 
 If you are using Windows, instructions for opening a command prompt for Windows 7, 8, and 10 are available [here](https://www.lifewire.com/how-to-open-command-prompt-2618089).
 
 * Use the change directory command `cd` to navigate to the directory where you would like to install ReCiter. For example: `cd /Users/myaccount/reciter`
 
-[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/terminal-s.png]]
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/cd-reciter-command.png]]
 
 * Enter the following command to use git to clone ReCiter to your local machine: `git clone https://github.com/wcmc-its/ReCiter.git`
 
-[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/cd-reciter-command.png]]
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/git-command.png]]
 
 * Enter the following command to star ReCiter by using the Spring Boot framework: `mvn spring-boot:run`
 
-[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/git-command.png]]
-
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/mvn-spring-boot-command.png]]
+
+
 text
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/projects-from-git.png]]
