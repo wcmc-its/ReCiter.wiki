@@ -1,5 +1,4 @@
-#
-Installing the database
+# Installing the database
 
 ## Installing MongoDB
 
