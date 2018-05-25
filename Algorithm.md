@@ -1,5 +1,3 @@
-# Algorithm
-
 Once information retrieval is complete, ReCiter employs a series of strategies to match publications to target authors.
 
 | Phase | Description and strategies |
