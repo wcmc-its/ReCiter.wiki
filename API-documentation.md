@@ -1,5 +1,3 @@
-# API Documentation
-
 This section describes how to use the ReCiter RESTful API. the API is currently limited in functionality. Extending the functionality of the API is a possibility for future development.
 
 The Java classes that handle API calls are:
