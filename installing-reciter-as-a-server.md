@@ -10,4 +10,4 @@ If you are using a Mac (OS X, click the magnifying glass in your menu bar to ope
 
 Enter "Terminal" in the search box and double-click the application.
 
-![](ReCiter/src/main/resources/images/magnifying glass.png)
+![](../src/main/resources/images/magnifying glass.png)
