@@ -1,5 +1,4 @@
-#
-Importing Scopus article data
+# Importing Scopus article data
 
 ## Java class
 ```Java
