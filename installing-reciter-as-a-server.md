@@ -12,7 +12,11 @@ Enter "Terminal" in the search box and double-click the application.
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/magnifying%20glass.png]]
 
-text
+You can also use Finder to navigate to your Applications folder, open the Utilities folder, and then open the Terminal application.
+
+If you are using Windows, instructions for opening a command prompt for Windows 7, 8, and 10 are available [here](https://www.lifewire.com/how-to-open-command-prompt-2618089).
+
+* Use the change directory command `cd` to navigate to the directory where you would like to install ReCiter. For example: cd /Users/myaccount/reciter
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/terminal-s.png]]
 
@@ -49,5 +53,4 @@ text
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/reciter-ran-success.png]]
 text
-
 
