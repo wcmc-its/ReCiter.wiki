@@ -7,7 +7,7 @@ In typical use, data about target authors are automatically added to the ReCiter
 
 If you wish to run ReCiter for an individual person \(target author\) you must first ensure that there is data corresponding to the target author's UID in the `identity` collection in MongoDB. To do so using MongoChef, click on IntelliShell and enter this command `db.identity.find()`, then click the "Execute entire script" button \(the round button with a triangle\), or press F5:
 
-![](/assets/Intellishell.png)
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/Intellishell.png]]
 
 This will display MongoDB documents corresponding to all of the UIDs currently in the database.
 
