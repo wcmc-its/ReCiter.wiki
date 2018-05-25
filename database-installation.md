@@ -19,7 +19,7 @@ use reciter;
 
 In the `Text` window, you should see the message "switched to db reciter".
 
-![](/assets/mongochef-use-reciter.png)
+[[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/mongochef-use-reciter3.png]]
 
 ## Importing Sample ReCiter data
 
