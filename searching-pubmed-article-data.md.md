@@ -1,5 +1,4 @@
-#
-Searching PubMed article data
+# Searching PubMed article data
 
 ## Java class
 
