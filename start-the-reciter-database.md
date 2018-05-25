@@ -1,5 +1,4 @@
-#
-Starting the database
+# Starting the database
 
 To start the database:
 
