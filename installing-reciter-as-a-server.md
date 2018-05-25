@@ -31,27 +31,48 @@ If you are using Windows, instructions for opening a command prompt for Windows 
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/mvn-spring-boot-command.png]]
 
+## Install ReCiter as a server with Eclipse
 
-text
+Download the latest version of [Eclipse](http://www.eclipse.org/)
+* Install Eclipse using the install method appropriate for your operating system
+* Run Eclipse
+* From the `File` menu, select `Import`
+* Click the triangle next to `Git`, then select `Projects from Git` and click the `Next` button.
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/projects-from-git.png]]
-text
+
+* From the Eclipse welcome screen, click on "Checkout projects from Git". (If you do not see the Eclipse welcome screen it may be accessed by selecting "Help", then "Welcome".)
+* Click "Clone URI"
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/clone-uri.png]]
-text
+
+* Click Next
+* In the "URI" box, type `https://github.com/wcmc-its/ReCiter.git`
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/eclipse-reciter-git.png]]
-text
+
+* In the Authentication panel, enter your login username and password for the GitHub repository and click the `Finish` button
+* Once the ReCiter project has finished compiling, right-click on the parent directory for the ReCiter project in the Package Explorer in Eclipse and select "Team, Pull"
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/eclipse-team-pull.png]]
-text
+
+* In the Package Explorer, right-click on `src/main/java/reciter/Application.java` and select "Run As, Java Application"
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/eclipse-run-as-java-application.png]]
-text
+
+* After running ReCiter, you can look at the results by [querying the database](query-the-mongodb-database).
+
+## Run ReCiter on the server
+
+After installing ReCiter with either of the two methods above (i.e., with or without Eclipse), you can use the RESTful API to operate ReCiter.
+
+Prior to running ReCiter, you must first [install the database](database-installation), populate it with identity data for the target author(s), and [connect to the database](connecting-to-mongo-on-server).
+
+* To use API calls to run ReCiter, open your web browser, where you may operate ReCiter by using [API commands](reciter-api). For example, if the ReCiter server is on your local machine, to run ReCiter for all UIDs, enter the following: `localhost:8080/reciter/all/analysis/`
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/run-rc-browser.png]]
 
-text
+If ReCiter runs successfully, you should see the "Success" message appear in your browser window.
 
 [[https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/images/reciter-ran-success.png]]
 text
