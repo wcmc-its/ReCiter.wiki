@@ -1,5 +1,5 @@
 This section describes the steps required to install and maintain ReCiter.
-* [Supported environments and technical requirements](what-is-required-for-me-to-use-reciter)
+* [Supported environments and technical requirements](Supported-environments-and-technical-requirements)
 * [Installing on a server](installing-reciter-as-a-server)
 * [Installing the database](database-installation)
 * [Starting the database](start-the-reciter-database)
