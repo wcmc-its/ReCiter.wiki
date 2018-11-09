@@ -1,23 +1,24 @@
-* ReCiter Wiki
-* About ReCiter
+**Table of contents**
+* [ReCiter Wiki](https://github.com/wcmc-its/ReCiter/wiki/]
+* [About ReCiter](https://github.com/wcmc-its/ReCiter/wiki/About-ReCiter]
 * [Frequently asked questions](https://github.com/wcmc-its/ReCiter/wiki/Frequently-asked-questions)
-* Installing and using
-  * Supported environments and technical requirements
-  * Installing on a server
-  * Installing the database
-  * Starting the database
-  * Connecting to the database
-  * Running for a target author
-  * Querying the database
-  * Configuring the application.properties file
-  * Sample data flow
-* Algorithm
-* API documentation
-* Code documentation
-  * Pseudocode
-  * Querying PubMed
-  * Searching PubMed article data
-  * Importing PubMed article data
-  * Importing Scopus article data
-  * Working with identity data
-  * Importing MeSH terms
+* [Installing and using](https://github.com/wcmc-its/ReCiter/wiki/Installing-and-using)
+  * [Supported environments and technical requirements](https://github.com/wcmc-its/ReCiter/wiki/Supported-environments-and technical requirements)
+  * [Installing on a server](https://github.com/wcmc-its/ReCiter/wiki/Installing-on-a-server)
+  * [Installing the database](https://github.com/wcmc-its/ReCiter/wiki/Installing-the-database)
+  * [Starting the database](https://github.com/wcmc-its/ReCiter/wiki/Starting-the-database)
+  * [Connecting to the database](https://github.com/wcmc-its/ReCiter/wiki/Connecting-to-the-database)
+  * [Running for a target author](https://github.com/wcmc-its/ReCiter/wiki/Running-for-a-target-author)
+  * [Querying the database](https://github.com/wcmc-its/ReCiter/wiki/Querying-the-database)
+  * [Configuring the application.properties file](https://github.com/wcmc-its/ReCiter/wiki/Configuring-the-application.properties-file)
+  * [Sample data flow](https://github.com/wcmc-its/ReCiter/wiki/Sample-data-flow)
+* [Algorithm](https://github.com/wcmc-its/ReCiter/wiki/Algorithm)
+* [API documentation](https://github.com/wcmc-its/ReCiter/wiki/API-documentation)
+* [Code documentation](https://github.com/wcmc-its/ReCiter/wiki/Code documentation)
+  * [Pseudocode](https://github.com/wcmc-its/ReCiter/wiki/Pseudocode)
+  * [Querying PubMed](https://github.com/wcmc-its/ReCiter/wiki/Querying-PubMed)
+  * [Searching PubMed article data](https://github.com/wcmc-its/ReCiter/wiki/Searching-PubMed-article-data)
+  * [Importing PubMed article data](https://github.com/wcmc-its/ReCiter/wiki/Importing-PubMed-article-data)
+  * [Importing Scopus article data](https://github.com/wcmc-its/ReCiter/wiki/Importing-Scopus-article data)
+  * [Working with identity data](https://github.com/wcmc-its/ReCiter/wiki/Working-with-identity-data)
+  * [Importing MeSH terms](https://github.com/wcmc-its/ReCiter/wiki/Importing-MeSH-terms)
