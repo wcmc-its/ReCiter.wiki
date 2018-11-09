@@ -1,6 +1,6 @@
 **Table of contents**
-* [ReCiter Wiki](https://github.com/wcmc-its/ReCiter/wiki/]
-* [About ReCiter](https://github.com/wcmc-its/ReCiter/wiki/About-ReCiter]
+* [ReCiter Wiki](https://github.com/wcmc-its/ReCiter/wiki/)
+* [About ReCiter](https://github.com/wcmc-its/ReCiter/wiki/About-ReCiter)
 * [Frequently asked questions](https://github.com/wcmc-its/ReCiter/wiki/Frequently-asked-questions)
 * [Installing and using](https://github.com/wcmc-its/ReCiter/wiki/Installing-and-using)
   * [Supported environments and technical requirements](https://github.com/wcmc-its/ReCiter/wiki/Supported-environments-and technical-requirements)
@@ -19,6 +19,6 @@
   * [Querying PubMed](https://github.com/wcmc-its/ReCiter/wiki/Querying-PubMed)
   * [Searching PubMed article data](https://github.com/wcmc-its/ReCiter/wiki/Searching-PubMed-article-data)
   * [Importing PubMed article data](https://github.com/wcmc-its/ReCiter/wiki/Importing-PubMed-article-data)
-  * [Importing Scopus article data](https://github.com/wcmc-its/ReCiter/wiki/Importing-Scopus-article data)
+  * [Importing Scopus article data](https://github.com/wcmc-its/ReCiter/wiki/Importing-Scopus-article-data)
   * [Working with identity data](https://github.com/wcmc-its/ReCiter/wiki/Working-with-identity-data)
   * [Importing MeSH terms](https://github.com/wcmc-its/ReCiter/wiki/Importing-MeSH-terms)
