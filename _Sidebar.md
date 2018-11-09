@@ -1,6 +1,5 @@
 **Table of contents**
 * [ReCiter Wiki](https://github.com/wcmc-its/ReCiter/wiki/)
-* [About ReCiter](https://github.com/wcmc-its/ReCiter/wiki/About-ReCiter)
 * [Frequently asked questions](https://github.com/wcmc-its/ReCiter/wiki/Frequently-asked-questions)
 * [Installing and using](https://github.com/wcmc-its/ReCiter/wiki/Installing-and-using)
   * [Supported environments and technical requirements](https://github.com/wcmc-its/ReCiter/wiki/Supported-environments-and-technical-requirements)
