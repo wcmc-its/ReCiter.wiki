@@ -3,7 +3,7 @@
 * [About ReCiter](https://github.com/wcmc-its/ReCiter/wiki/About-ReCiter]
 * [Frequently asked questions](https://github.com/wcmc-its/ReCiter/wiki/Frequently-asked-questions)
 * [Installing and using](https://github.com/wcmc-its/ReCiter/wiki/Installing-and-using)
-  * [Supported environments and technical requirements](https://github.com/wcmc-its/ReCiter/wiki/Supported-environments-and technical requirements)
+  * [Supported environments and technical requirements](https://github.com/wcmc-its/ReCiter/wiki/Supported-environments-and technical-requirements)
   * [Installing on a server](https://github.com/wcmc-its/ReCiter/wiki/Installing-on-a-server)
   * [Installing the database](https://github.com/wcmc-its/ReCiter/wiki/Installing-the-database)
   * [Starting the database](https://github.com/wcmc-its/ReCiter/wiki/Starting-the-database)
@@ -14,7 +14,7 @@
   * [Sample data flow](https://github.com/wcmc-its/ReCiter/wiki/Sample-data-flow)
 * [Algorithm](https://github.com/wcmc-its/ReCiter/wiki/Algorithm)
 * [API documentation](https://github.com/wcmc-its/ReCiter/wiki/API-documentation)
-* [Code documentation](https://github.com/wcmc-its/ReCiter/wiki/Code documentation)
+* [Code documentation](https://github.com/wcmc-its/ReCiter/wiki/Code-documentation)
   * [Pseudocode](https://github.com/wcmc-its/ReCiter/wiki/Pseudocode)
   * [Querying PubMed](https://github.com/wcmc-its/ReCiter/wiki/Querying-PubMed)
   * [Searching PubMed article data](https://github.com/wcmc-its/ReCiter/wiki/Searching-PubMed-article-data)
