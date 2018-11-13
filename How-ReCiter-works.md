@@ -4,7 +4,7 @@
 - [Options for the feature generator API](#Options-for-the-feature-generator-API)
 - [Retrieving candidate records from PubMed](#Retrieving-candidate-records-from-PubMed)
   - [Leninent mode](#lenient-mode)
-  - [Strict mode])(#strict-mode)
+  - [Strict mode](#strict-mode)
 - [](#)
 - [](#)
 - [](#)
