@@ -1,7 +1,7 @@
 ## Table of contents
 
-- [Options for the feature generator API](Options-for-the-feature-generator-API)
-- [Retrieving candidate records from PubMed](Retrieving-candidate-records-from-PubMed)
+- [Options for the feature generator API](#Options-for-the-feature-generator-API)
+- [Retrieving candidate records from PubMed](#Retrieving-candidate-records-from-PubMed)
   - [Leninent mode](#lenient-mode)
 
 
