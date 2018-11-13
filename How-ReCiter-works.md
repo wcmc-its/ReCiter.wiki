@@ -3,38 +3,29 @@
 - [Introduction](#Introduction)
 - [Options for the feature generator API](#Options-for-the-feature-generator-API)
 - [Retrieving candidate records from PubMed](#Retrieving-candidate-records-from-PubMed)
-  - [Leninent mode](#lenient-mode)
+  - [Lenient mode](#lenient-mode)
   - [Strict mode](#strict-mode)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+  - [Limit by date](#Limit-by-date)
+  - [Get complimentary data from Scopus (optional)](#Get-complimentary-data-from-Scopus-(optional))
+- [Identify target author](#Identify-target-author)
+- [Create clusters](#Create-clusters)
+  - [Tepid clustering](#Tepid-clustering)
+  - [Definitive clustering](#Definitive-clustering)
+- [Scoring the evidence](#Scoring-the-evidence)
+  - [Name evidence](#Name-evidence)
+  - [Organizational unit evidence](#Organizational-unit-evidence)
+  - [Email evidence](#Email-evidence)
+  - [Journal category evidence](#Journal-category-evidence)
+  - [Affiliation evidence](#Affiliation-evidence)
+  - [Relationship evidence](#Relationship-evidence)
+  - [Grant evidence](#Grant-evidence)
+  - [Education year evidence](#Education-year-evidence)
+  - [Person type evidence](#Person-type-evidence)
+  - [Article count evidence](#Article-count-evidence)
+  - [Average clustering evidence](#Average-clustering-evidence)
+- [Map article to a standardized score](#Map-article-to-a-standardized-score)
+- [Compute accuracy](#Compute-accuracy)
+
 
 ## Introduction
 This article describes from a functionality perspective, as opposed to a technical one, how ReCiter retrieves, processes, and suggests articles. Key prerequisites include:
@@ -85,7 +76,7 @@ Here's how ReCiter retrieves articles:
 
 6. Retrieve count of records from PubMed. (lastNameFirstInitialRetrievalStrategy)
 
-7. Count the number of candidate records returned. Does this count exceed the value set in searchStrategy-leninent-threshold? 
+7. Count the number of candidate records returned. Does this count exceed the value set in searchStrategy-lenient-threshold? 
 - If yes, we're going into "strict mode", in which we limit our search by additional qualifiers.
 - If no, we use "lenient mode", in which no such qualifiers are used.
 
@@ -339,7 +330,7 @@ Sample output:
 For more, see [Issue 223](https://github.com/wcmc-its/ReCiter/issues/223).
 
 
-### Journal category scoring
+### Journal category evidence
 
 Authors in certain organizational units are far more likely to publish in journals associated with one or two specialties compared to others. Authors may switch up journals, but there are certain fields where people publish again and again in the same specialty. For example, Weill Cornell faculty in Orthopaedic Surgery are 200 times more likely to author papers in journals assigned to the "Orthopedics" subfield/category (as assigned by ScienceMetrix) compared to random chance. The odds ratio for librarians to publish in Medical Library journals is on the order of 2,000.
 
