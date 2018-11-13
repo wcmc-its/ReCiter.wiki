@@ -45,16 +45,16 @@ Think of a feature like a characteristic. With the feature generator API, we can
 
 
 The following options that can be passed in as parameters at runtime.
-- uid - unique institutional identifier associated with your target person; no default
-- totalStandardizedArticleScore - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
-- useGoldStandard - assertions that your target author did or did not write an article are store in the GoldStandard table in DynamoDB. You have two options for electing how such assertions are used: 
+- **uid** - unique institutional identifier associated with your target person; no default
+- **totalStandardizedArticleScore** - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
+- **useGoldStandard** - assertions that your target author did or did not write an article are store in the GoldStandard table in DynamoDB. You have two options for electing how such assertions are used: 
   - Option #1: AS_EVIDENCE - assertions are used during cluster scoring (as opposed to clustering); in cases where we know a candidate article was written by an author, the score of every other article in that cluster increases; in cases where we know a candidate article was not written by an author, the score of every other article in that cluster decreases  
   - Option #2: FOR_TESTING_ONLY - assertions are not used during cluster scoring; they only come into play once it's time to determine whether an article is a true positive, false positive, true negative, or false negative
-- filterByFeedback - allows you to specify articles by the type of feedback you have on record in the GoldStandard table; you have the option to return varying combinations of articles that are accepted, rejected, and/or null 
-- analysisRefreshFlag 
+- **filterByFeedback** - allows you to specify articles by the type of feedback you have on record in the GoldStandard table; you have the option to return varying combinations of articles that are accepted, rejected, and/or null 
+- **analysisRefreshFlag** 
   - Option #1: if "TRUE", ReCiter will re-compute analyses; this is useful if you're changing settings in application.properties
   - Option #2: if "FALSE", ReCiter will not re-compute its suggested publications unless there are no existing analyses as stored in DynamoDB's Analysis table and/or S3
-- retrievalRefreshFlag
+- **retrievalRefreshFlag**
   - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
   - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
   - Option #3: "FALSE" does not do any new search
@@ -96,12 +96,12 @@ In strict mode, we have our `lastName firstInitial` search as well as one of sev
 
 Here are the additional limiters:
 
-1. strictRetrievalStrategy-knownRelationships - firstInitial and lastName of knownRelationship
-2. strictRetrievalStrategy-fullName - full name of target author
-3. strictRetrievalStrategy-grants - grant identifiers from identity.grants
-4. strictRetrievalStrategy-institutions - keywords from homeInstitution-keywords as defined in `strategy.authorAffiliationScoringStrategy.homeInstitution-keywords` in application.properties
-5. strictRetrievalStrategy-departments - departments from identity.departments
-6. strictRetrievalStrategy-secondInitial - first two capital letters in the user's first name or middle name
+1. **strictRetrievalStrategy-knownRelationships** - firstInitial and lastName of knownRelationship
+2. **strictRetrievalStrategy-fullName** - full name of target author
+3. **strictRetrievalStrategy-grants** - grant identifiers from identity.grants
+4. **strictRetrievalStrategy-institutions** - keywords from homeInstitution-keywords as defined in `strategy.authorAffiliationScoringStrategy.homeInstitution-keywords` in application.properties
+5. **strictRetrievalStrategy-departments** - departments from identity.departments
+6. **strictRetrievalStrategy-secondInitial** - first two capital letters in the user's first name or middle name
 
 If number of results returned for any one of these additional searches exceeds searchStrategy-strict-threshold, as controlled in application.properties, the records are not discarded. We've seen this occur if a person has a common name and their departmental affiliation is Medicine.
 
@@ -171,10 +171,10 @@ For more, see [Issue 217](https://github.com/wcmc-its/ReCiter/issues/217).
 With "tepid clustering", we're looking for features, which are somewhat uncommon (frequency of around 100,000 records or fewer out of a corpus of 30+ million). By themselves, these features are not positively conclusive. But if a certain proportion of features between any two articles share these features, we conclude they were written by the same person, and they are clustered.
 
 The features used in tepid clustering are:
-- journal name
-- co-author name excluding cases where targetAuthor=TRUE and very common co-author names as defined in namesIgnoredCoauthors in application.properties
-- [MeSH major term](https://www.nlm.nih.gov/bsd/disted/meshtutorial/principlesofmedlinesubjectindexing/majortopics/) where count in the MeSHTerm table is < 100,000; by using MeSH major, we are excluding a lot of common terms (e.g., humans, female, neoplasms); some individuals at Weill Cornell have published papers where they account for a whole 0.6% of all of PubMed for a given MeSH major topic (e.g., [Ronald Crystal and adenoviridae](https://www.ncbi.nlm.nih.gov/pubmed/?term=adenoviridae%5Bmajr%5D+crystal+r%5Bau%5D))!
-- Scopus Affiliation ID for targetAuthor
+- **journal name**
+- **co-author name** excluding cases where targetAuthor=TRUE and very common co-author names as defined in namesIgnoredCoauthors in application.properties
+- **[MeSH major term]**(https://www.nlm.nih.gov/bsd/disted/meshtutorial/principlesofmedlinesubjectindexing/majortopics/) where count in the MeSHTerm table is < 100,000; by using MeSH major, we are excluding a lot of common terms (e.g., humans, female, neoplasms); some individuals at Weill Cornell have published papers where they account for a whole 0.6% of all of PubMed for a given MeSH major topic (e.g., [Ronald Crystal and adenoviridae](https://www.ncbi.nlm.nih.gov/pubmed/?term=adenoviridae%5Bmajr%5D+crystal+r%5Bau%5D))!
+- **Scopus Affiliation ID** for targetAuthor
 
 Create an array.
 
@@ -195,10 +195,10 @@ Compare the overlap between different clusters using some basic algebra describe
 With definitive clustering, we're looking to combine clusters where features generally occur thousands or fewer times in a corpus of 30 million records. Because they occur so infrequently, we will merge clusters whenever there is a single piece of evidence. No proportion of overlap required.
 
 Any article that shares any of these features with another article should be in the same cluster as that other article:
-- email
-- grant identifiers excluding papers that mention more grants than listed in clusteringGrants-threshold as defined in application.properties
-- cites or cited by
-- MeSH major where global raw count in MeSH table < 4,000
+- **email**
+- **grant identifiers** excluding papers that mention more grants than listed in clusteringGrants-threshold as defined in application.properties
+- **cites or cited by**
+- **MeSH major** where global raw count in MeSH table < 4,000
 
 
 ## Scoring the evidence
@@ -650,7 +650,7 @@ With averageClusteringScore, we take advantage of the fact that articles in the 
 
 3. If the cluster score (`clusterScoreAverage`) is higher than that of the target article (`totalArticleScoreWithoutClustering`), then the target article's raw score is increased. If it's lower, the target article's raw score is decreased. `clusterScore-Factor` located in application.properties controls the extent to which this is the case.
 
-4. Clustering is generally reliable. When it's not, it can make matters worse. For this reason, we also compute a "cluster reliability score." With a cluster reliability score, we're looking to gauge the extent to which a target author's verbose first name where it exists is consistent within a given cluster. For example, look at the first names of the targetAuthor for articles in this cluster. How valid is this cluster?
+4. Clustering is generally reliable; in testing, it seems to work > 90% of the time. When it's not working as intended, it can make matters worse. For this reason, we also compute a "cluster reliability score." With a cluster reliability score, we're looking to gauge the extent to which a target author's verbose first name where it exists is consistent within a given cluster. For example, look at the first names of the targetAuthor for articles in this cluster. How valid is this cluster?
 
 ```
 firstName=[RaeKwon]
@@ -669,7 +669,7 @@ firstName=[RyeoJin]
 firstName=[RyeoJin]
 firstName=[RyoonHo]
 ```
-Not valid at all. For this strategy, we're looking just at lower case letters. Where first name is inconsistent, the cluster reliability score quickly decays. The above cluster has 14 records, and only 5 of them have the same first name. As far as clusters go, that's a dud. Then, the cluster reliability score, out of a maximum of 1, would be 0.0455, a reduction of > 95%! The cluster reliability score is then multiplied by the clusterScore-Factor to affect the overall extent to which an article is affected by the scores of other members of the cluster.
+Not valid at all. For this sub-strategy, we're looking just at lower case letters. Where first name is inconsistent, the cluster reliability score quickly decays. The above cluster has 14 records, and only 5 of them have the same first name. As far as clusters go, that's a dud. Then, the cluster reliability score, out of a maximum of 1, would be 0.0455, a reduction of > 95%! The cluster reliability score is then multiplied by the clusterScore-Factor to affect the overall extent to which an article is affected by the scores of other members of the cluster.
 
 As you can imagine, the feedback authors provide helps the system more appropriately score articles in the same cluster. This is how: feedback on one article can affect the score of another article and why it's important not only that we select the correct articles, but to score them appropriately. Score an article too high, and every other member in that cluster gets too high a score. Score too low, and every other member in that cluster gets too low a score. 
 
