@@ -1,9 +1,40 @@
 ## Table of contents
 
+- [Introduction](#Introduction)
 - [Options for the feature generator API](#Options-for-the-feature-generator-API)
 - [Retrieving candidate records from PubMed](#Retrieving-candidate-records-from-PubMed)
   - [Leninent mode](#lenient-mode)
-
+  - [Strict mode])(#strict-mode)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
+- [](#)
 
 ## Introduction
 This article describes from a functionality perspective, as opposed to a technical one, how ReCiter retrieves, processes, and suggests articles. Key prerequisites include:
@@ -166,7 +197,7 @@ Create an array.
 }
 ```
 
-Compare the overlap between differrent clusters using some basic algebra described in [issue 217](https://github.com/wcmc-its/ReCiter/issues/217). If the score exceeds the score defined in cluster.similarity.threshold.score in application.properties, these articles are combined into a single cluster. Then, we keep combining clusters until there is no overlap. 
+Compare the overlap between different clusters using some basic algebra described in [issue 217](https://github.com/wcmc-its/ReCiter/issues/217). If the score exceeds the score defined in cluster.similarity.threshold.score in application.properties, these articles are combined into a single cluster. Then, we keep combining clusters until there is no overlap. 
 
 ### Definitive clustering
 
@@ -236,7 +267,7 @@ Here's how the departmentScoringStrategy works.
 
 2. Retrieve org units from identity.departments.
 
-3. Sanitize by removing commases and dashes. Create aliases if possible by substituting certain other terms like "and".
+3. Sanitize by removing commas and dashes. Create aliases if possible by substituting certain other terms like "and".
 
 4. Add organizational unit aliases in the form of organizational unit synonyms. We do this by looking in strategy.orgUnitScoringStrategy.organizationalUnitSynonym in application.properties. For example, Weill Cornell uses the follow synonyms for Otolaryngology:
 - Otolaryngology - Head and Neck Surgery
@@ -249,7 +280,7 @@ Here's how the departmentScoringStrategy works.
 - ENT
 Such synonyms are separated by a "|" delimiter while distinct groups of synonyms are separated by the "," delimiter.
 
-5. We attempt to match between article affiliation and identity.departments. If an org unit is long (e.g., Center for Integrative Medicine), then we look for that string (or any of its synonyms or aliases) as a substring in article affiliation. If it's not, then it needs to be preceeded by "Department of", "Division of", etc. Or, it needs to be succeed by "Department" or "Division." If an affiliation is defined as a program we also look for that to be preceded by "Program of."
+5. We attempt to match between article affiliation and identity.departments. If an org unit is long (e.g., Center for Integrative Medicine), then we look for that string (or any of its synonyms or aliases) as a substring in article affiliation. If it's not, then it needs to be preceded by "Department of", "Division of", etc. Or, it needs to be succeed by "Department" or "Division." If an affiliation is defined as a program we also look for that to be preceded by "Program of."
 
 6. Finally, we notice that a lot of authors have an affiliation with the Department of Medicine, so if that's a match, that score is modified, and there's a slight decrease in the score output.
 
@@ -515,7 +546,7 @@ For more, see [issue 226](https://github.com/wcmc-its/ReCiter/issues/225).
 
 When known NIH grants for a given person are indexed in candidate articles, the likelihood a target person has authored a paper increase. Here's how this strategy works:
 
-1. Get all grant identifiers from identity.grants and all grants, in postprocessed form, from article.grants. A given article may have N grants.
+1. Get all grant identifiers from identity.grants and all grants, in post-processed form, from article.grants. A given article may have N grants.
 2. Look for cases where there is overlap between article.grants and identity.grants.
 3. In cases where there is overlap, we output the grant from article.grants and identity.grants.
 
