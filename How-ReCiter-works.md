@@ -173,7 +173,7 @@ With "tepid clustering", we're looking for features, which are somewhat uncommon
 The features used in tepid clustering are:
 - **journal name**
 - **co-author name** excluding cases where targetAuthor=TRUE and very common co-author names as defined in namesIgnoredCoauthors in application.properties
-- **[MeSH major term]**(https://www.nlm.nih.gov/bsd/disted/meshtutorial/principlesofmedlinesubjectindexing/majortopics/) where count in the MeSHTerm table is < 100,000; by using MeSH major, we are excluding a lot of common terms (e.g., humans, female, neoplasms); some individuals at Weill Cornell have published papers where they account for a whole 0.6% of all of PubMed for a given MeSH major topic (e.g., [Ronald Crystal and adenoviridae](https://www.ncbi.nlm.nih.gov/pubmed/?term=adenoviridae%5Bmajr%5D+crystal+r%5Bau%5D))!
+- **[MeSH major term](https://www.nlm.nih.gov/bsd/disted/meshtutorial/principlesofmedlinesubjectindexing/majortopics/)** where count in the MeSHTerm table is < 100,000; by using MeSH major, we are excluding a lot of common terms (e.g., humans, female, neoplasms); some individuals at Weill Cornell have published papers where they account for a whole 0.6% of all of PubMed for a given MeSH major topic (e.g., [Ronald Crystal and adenoviridae](https://www.ncbi.nlm.nih.gov/pubmed/?term=adenoviridae%5Bmajr%5D+crystal+r%5Bau%5D))!
 - **Scopus Affiliation ID** for targetAuthor
 
 Create an array.
