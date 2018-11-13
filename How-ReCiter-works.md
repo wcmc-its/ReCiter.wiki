@@ -25,7 +25,7 @@
   - [Average clustering evidence](#Average-clustering-evidence)
 - [Map article to a standardized score](#Map-article-to-a-standardized-score)
 - [Compute accuracy](#Compute-accuracy)
-
+- [Output results](#Output-results)
 
 ## Introduction
 This article describes from a functionality perspective, as opposed to a technical one, how ReCiter retrieves, processes, and suggests articles. Key prerequisites include:
@@ -717,3 +717,12 @@ Now we can calculate recall, precision, and overall accuracy.
 People sometimes ask what ReCiter's accuracy is. It depends. If we measure ReCiter against longstanding faculty at Weill Cornell in cases where we have a rich set of identity data and a lot of publications in which there are common features which we can analyze, we do relatively well. For new users or those with short careers, we do worse. 
 
 Additionally, take someone like Yi Wang who is a faculty at Weill Cornell. `Wang Y` returns 120,000 publications. Suppose we correctly identify only two publications and erroneously recommend 40 publications for this researcher. Do we count some 119,900 publications among the True Negatives? Should the precision be 99.999%. That would give a misleading accuracy score. In this case, we only count publications from articles that we consider - unless they are false negatives.
+
+
+## Output results
+
+ReCiter will now output the following data:
+- Precision, recall, and overall accuracy
+- Article metadata including: PMID, publication date, article title, journal title, ISSN, DOI, and list of authors with the putative targetAuthor marked as true
+- Scores for each article and each evidence type
+- A raw score for each article as well as a standardized score
