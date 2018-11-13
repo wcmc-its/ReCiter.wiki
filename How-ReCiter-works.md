@@ -703,16 +703,16 @@ There are two types of assertions a user can make: ACCEPTED and REJECTED. These 
 The Feature Generator API will return all suggestions for the target person where the suggested articles have a score meeting or exceeding the totalStandardizedArticleScore threshold. If filterByFeedback=ALL, ReCiter also includes rejected articles. Displaying rejected articles is useful for display in the user interface, especially when we can't count on the fact that the only person giving feedback is the target person themself.
 
 The common practice for testing diagnostic/recommendation systems is to divide the recommendations into one of four categories:
-- True positive - ReCiter suggests an article; the article has been accepted in the Gold Standard
-- False positive - ReCiter suggests an article; the article is either explicitly rejected or receives no feedback in the Gold Standard
-- True negative - ReCiter fails to suggest an article; the article is either explicitly rejected or receives no feedback in the Gold Standard
-- False negative - ReCiter fails to suggest an article; the article has been accepted in the Gold Standard
+- **True positive** - ReCiter suggests an article; the article has been accepted in the Gold Standard
+- **False positive** - ReCiter suggests an article; the article is either explicitly rejected or receives no feedback in the Gold Standard
+- **True negative** - ReCiter fails to suggest an article; the article is either explicitly rejected or receives no feedback in the Gold Standard
+- **False negative** - ReCiter fails to suggest an article; the article has been accepted in the Gold Standard
 
 Now we can calculate recall, precision, and overall accuracy.
 
-- Recall = (True Positives) / (True Positives + False Negatives)
-- Precision = (True Negatives) / (True Negatives + False Positives)
-- Overall accuracy = (Recall + Precision) / 2
+- **Recall** = (True Positives) / (True Positives + False Negatives)
+- **Precision** = (True Negatives) / (True Negatives + False Positives)
+- **Overall accuracy** = (Recall + Precision) / 2
 
 People sometimes ask what ReCiter's accuracy is. It depends. If we measure ReCiter against longstanding faculty at Weill Cornell in cases where we have a rich set of identity data and a lot of publications in which there are common features which we can analyze, we do relatively well. For new users or those with short careers, we do worse. 
 
