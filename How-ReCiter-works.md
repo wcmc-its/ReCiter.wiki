@@ -29,10 +29,10 @@
 
 ## Introduction
 This article describes from a functionality perspective, as opposed to a technical one, how ReCiter retrieves, processes, and suggests articles. Key prerequisites include:
-- Install application
-- Populate the Identity table with information about your target author
-- Populate the GoldStandard table with publications, as designated by PMIDs, that you know your target author did or did not author
-- Configure application.properties
+- Installing the application
+- Populating the Identity table with information about your target author
+- Populating the GoldStandard table with publications, as designated by PMIDs, that you know your target author did or did not author
+- Configuring application.properties
 
 Now it's time to compute suggestions!
 
