@@ -61,7 +61,7 @@ Here's how ReCiter retrieves articles:
 For more, see [Issue 259](https://github.com/wcmc-its/ReCiter/issues/259)
 
 
-### Leninent mode
+### Lenient mode
 
 We do a simple `lastName1 firstInitial1 OR lastName2 firstInitial2...` search. 
 
