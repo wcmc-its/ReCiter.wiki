@@ -726,3 +726,5 @@ ReCiter will now output the following data:
 - Article metadata including: PMID, publication date, article title, journal title, ISSN, DOI, and list of authors with the putative targetAuthor marked as true
 - Scores for each article and each evidence type
 - A raw score for each article as well as a standardized score
+
+...Are you serious? Did you really read the whole article?! The first person mentions this message will get a crisp new dollar bill from Paul.
