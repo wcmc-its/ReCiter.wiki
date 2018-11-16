@@ -6,9 +6,18 @@ DynamoDB is Amazon Web Services' NoSQL solution for storing data and providing d
 
 This article walks through the different DynamoDB tables that ReCiter uses and how. We can group the tables into three categories.
 - [Tables a ReCiter administrator needs to maintain](#Tables-a-ReCiter-administrator-needs-to-maintain)
+  - [Identity](#Identity)
+  - [GoldStandard](#GoldStandard)
 - [Tables a ReCiter administrator can update if need be](#Tables-a-ReCiter-administrator-can-update-if-need-be)
+  - [InstitutionAfid](#InstitutionAfid)
+  - [MeshTerm](#MeshTerm)
+  - [ScienceMetrix](#ScienceMetrix)
+  - [ScienceMetrixDepartmentCategory](#ScienceMetrixDepartmentCategory)
 - [Tables the application independently updates and maintains](#Tables-the-application-independently-updates-and-maintains)
-
+  - [ESearchResult](#ESearchResult)
+  - [PubMedArticle](#PubMedArticle)
+  - [ScopusArticle](#ScopusArticle)
+  - [Analysis](#Analysis)
 
 ## Tables a ReCiter administrator needs to maintain
 
