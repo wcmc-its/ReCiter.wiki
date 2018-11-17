@@ -28,7 +28,21 @@
 - [Output results](#Output-results)
 
 ## Introduction
-This article describes from a functionality perspective, as opposed to a technical one, how ReCiter retrieves, processes, and suggests articles. Key prerequisites include:
+This article describes from a functionality perspective, as opposed to a technical one, how ReCiter retrieves, processes, and suggests articles. 
+
+Here's how ReCiter works, in a nutshell:
+1. Create a search in PubMed (e.g., `Albert P[au]`) based on data stored in the Identity table.
+2. Retrieve candidate records from PubMed and store them in the PubMed article table. If there are too many results, employ different strategies to limit the number of results.
+3. If we have received feedback that a given person has written certain articles in PubMed as stored in the GoldStandard table, look those up as well.
+4. Optional: look up any complimentary record in Scopus. Store the record in the ScopusArticle table.
+5. Identify the target author – which author among the authors listed for a given article were possibly written by our person of interest.
+6. Identify similarities between candidate articles to create clusters or groups of articles.
+7. Use a variety of evidence about our person of interest to score each article across different types of evidence.
+8. Create a raw total score, which speaks to the overall confidence that our target person wrote an article. We store this output in the Analysis table unless it's too large, in which case it's stored in S3, AWS's file hosting service.
+9. Map to a standardized score.
+10. In using the API, administrator can select which types of articles to return, e.g., only accepted articles, only articles above a certain score, etc.
+
+Key prerequisites include:
 - Installing the application
 - Populating the Identity table with information about your target author
 - Populating the GoldStandard table with publications, as designated by PMIDs, that you know your target author did or did not author
