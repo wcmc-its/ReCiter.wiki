@@ -1,3 +1,0 @@
-This strategy works by comparing going through each article in the already selected clusters with the target author's information and removes the article based on the series of conditions. It's best to check the logic from the code.
-
-[RemoveByNameStrategy.java] (https://github.com/wcmc-its/ReCiter/blob/a216dbfe6a658599bb1cff671ea978d02376ee34/src/main/java/reciter/algorithm/evidence/targetauthor/name/strategy/RemoveByNameStrategy.java)
