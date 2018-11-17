@@ -1,5 +1,4 @@
-C
-onfiguring the application.properties file
+Configuring the application.properties file
 The application.properties file is used to store: 1. database and server connection details 2. the location of the ReCiter log file, and 3. parameters that can be customized to run ReCiter in different modes.
 
 The application.properties file resides in /src/main/resources/. A sample format for this file is at the bottom of this page. To use the file, you will need to fill in details that correspond to your own ReCiter install configuration. Instructions on doing so are below.
