@@ -274,7 +274,7 @@ Here's how the departmentScoringStrategy works.
 
 3. Sanitize by removing commas and dashes. Create aliases if possible by substituting certain other terms like "and".
 
-4. Add organizational unit aliases in the form of organizational unit synonyms. We do this by looking in strategy.orgUnitScoringStrategy.organizationalUnitSynonym in application.properties. For example, Weill Cornell uses the follow synonyms for Otolaryngology:
+4. Add organizational unit aliases in the form of organizational unit synonyms. (Names vary for a variety of reasons including name changes, misspellings, donor names, abbreviations, truncations, and poor indexing.) We do this by looking in strategy.orgUnitScoringStrategy.organizationalUnitSynonym in application.properties. For example, Weill Cornell uses the follow synonyms for Otolaryngology:
 - Otolaryngology - Head and Neck Surgery
 - Otolaryngology Head and Neck Surgery
 - Ear Nose & Throat (Otolaryngology)
