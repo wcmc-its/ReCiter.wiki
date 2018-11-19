@@ -703,7 +703,7 @@ Sample output:
 
 We now have a final raw score for each candidate article, which ReCiter stores as `totalArticleScoreNonStandardized`. This value is not user-friendly and may change both as we tweak the constants in application.properties and identify additional identity data to populate in DynamoDB.
 
-To insulate users from changing raw scores and its non-intuitive range ("How good is 12.1?"), we map the raw score it to a 1-10 scale. Articles with scores between the 1st and 2nd term in standardizedScoreMapping (as stored in application.properties) have a score of 1. Articles with scores between the 2nd and 3rd term in standardizedScoreMapping have a score of 2. Etc.
+To insulate users from changing raw scores and its non-intuitive range ("How good is 12.1?"), we map the raw score to a 1-10 scale. Articles with scores between the 1st and 2nd term in standardizedScoreMapping (as stored in application.properties) have a score of 1. Articles with scores between the 2nd and 3rd term in standardizedScoreMapping have a score of 2. Etc.
 
 Some people who use ReCiter have asked to see a confidence percentage. Yes, that would be nice, but it's not valid. Absent more analysis, we simply can't conclude a certain score corresponds to a certain accuracy percentage.
 
