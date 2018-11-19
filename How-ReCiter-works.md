@@ -236,7 +236,7 @@ There's a lot of logic here, but here's how it works at a summary level:
 5. Score the first name in cases where identity.middleName is null.
 6. Otherwise, score the first and middle name.
 
-Similar to the way the targetAuthor is identified, the name scores uses both primary and alternate names; we begin with an attempt to make a match in as rigorous a manner as possible. For example, a match against "full and complete match" of identity.primaryName or identity.alternateNames when matched against article.forename would score highly whereas a match in which just the first initial was a positive match would score relatively poorly. Check out the "ScoreByNameStrategy Score" stanza in application.properties to see all the possible scores used for matching names.
+Similar to the way the targetAuthor is identified, the name scores uses both primary and any available alternate names; we begin with an attempt to make a match in as rigorous a manner as possible. For example, a match against "full and complete match" of identity.primaryName or identity.alternateNames when matched against article.forename would score highly whereas a match in which just the first initial was a positive match would score relatively poorly. Check out the "ScoreByNameStrategy Score" stanza in application.properties to see all the possible scores used for matching names.
 
 Sample output:
 ```
