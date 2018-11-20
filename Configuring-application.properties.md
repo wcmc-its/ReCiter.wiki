@@ -1,84 +1,57 @@
-Configuring the application.properties file
-The application.properties file is used to store: 1. database and server connection details 2. the location of the ReCiter log file, and 3. parameters that can be customized to run ReCiter in different modes.
+Most institution-specific configuration occurs within the [application.properties file](https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/application.properties). This file, which contains inline documentation, is currently populated with a variety of settings including those that are Weill Cornell-specific.
 
-The application.properties file resides in /src/main/resources/. A sample format for this file is at the bottom of this page. To use the file, you will need to fill in details that correspond to your own ReCiter install configuration. Instructions on doing so are below.
+It may be easy to become overwhelmed by the sheer number of options in application.properties. The purpose of this article is to both help ReCiter users prioritize which values are the most important and to understand how the value in this file affect the functionality of the application. 
 
-Spring MongoDB connection
+Any changes you make to application.properties will only be used the next time you restart the application.
 
-Next to spring.data.mogodb.host=, indicate your host. For example, xyz.myhost.com.
-Next to spring.data.mongodb.port=, enter the port number. For example, 12345.
-Next to spring.data.mongodb.database=, if your database is called "reciter", enter reciter.
-In the following lines enter your database username and password.
-ReCiter log file output Next to logging file=, enter the path to your log file. For example, logs/reciter.log
 
-Tomcat server port number Next to server.port=, enter the port used by your Tomcat server. For example, 8080
 
-Enable/disable different strategies To enable a given strategy, set the value to true. To disable, set the value to false.
+## Local database configuration 
 
-Enable/Disable use of Scopus If you wish to enable the use of Scopus data, set the value to true. If not, set the value to false.
+You have the option to install the DynamoDB database on Amazon AWS or locally. The latter is free. If you install it locally, you need to set `aws.dynamoDb.local=false`. The remaining fields are invoked in your environment variables.
 
-Enable/Disable usage of gold standard as evidence By default, use of the gold standard as evidence is enabled. If you wish ReCiter to use the gold standard as evidence in assigning publications, set the value to true. Otherwise, set the value to false.
 
-LDAP connection info If you are using ReCiter to connect to an institutional database using LDAP, enter the configuration settings here.
+## Evidence parameters and scores
 
-Next to ldap.bind.dn=, enter the bind DN attributes (using LDAP syntax) for the user authenticating to the LDAP Directory. For example, cn=user1,ou=east,dc=my,dc=university,dc=edu
-Next to ldap.bind.password=, enter the password configured for LDAP authentication.
-Next to ldap.hostname=, enter the computer name, IP address, or domain name that hosts LDAP. For example, myserver.myuniversity.edu.
-Next to ldap.port=, enter the LDAP port number of the port on the server that hosts LDAP.
-Next to ldap.base.dn=, enter the base DN attributes (using LDAP syntax) for the user authenticating to the LDAP Directory. For example, ou=mydb,dc=my,dc=university,dc=edu
-Oracle connection info If you are using ReCiter to connect to an institutional Oracle database, enter the configuration settings here.
+Most of application.properties consists of attributes and scores. This section highlights which fields ReCiter user might want to look most closely at updating. 
 
-If applicable, enter the username and password for the Oracle database that you are connecting to ReCiter.
-Next to oracle.db.url=, enter the URL for the Oracle database. For example, oracle.db.url=jdbc:oracle:thin:@//mydept-abc-server.my.university.edu:9999/XYZ.
-Sample application.properties file format
-# Spring MongoDB connection
-spring.data.mongodb.host=
-spring.data.mongodb.port=
-spring.data.mongodb.database=
-spring.data.mongodb.username=
-spring.data.mongodb.password=
+The current list of scores has been chosen through trial and error at one institution, Weill Cornell Medicine. To be most effective at populating these fields, we suggest identifying a corpus of known publications and figuring out, for example which email domains known author use. In an indictment of indexing practices or our researchers' spelling, we learned that there are [242 papers](https://www.ncbi.nlm.nih.gov/pubmed/?term=weil+cornell%5Bad%5D) which have an affiliation statement in PubMed is for "Weil[sic] Cornell." We consider the values in this configuration file to be a first pass. There's certainly an opportunity for us to optimize these values using linear regression and other advanced techniques. 
 
-# ReCiter log file output
-logging.file=
+One of ReCiter's goals is to assign scores to an article which meaningfully speak to how compelling a piece of evidence is. This is useful not only for selecting a given article, but also the nature of clustering where the score of one article affects the scores of other articles in a cluster. You could assign an evidence score of a million in cases where there's a match for email, but that would mean all other scores in that cluster would automatically exceed most thresholds – even in cases where the clustering accidentally comingled candidate articles by different people. Or, you could assign a score of -1,000 if an article has been rejected, but that would mean other articles in that cluster would not be suggested no matter how compelling their evidence was.
 
-# Tomcat server port number
-server.port=
+Note that the article [How ReCiter works](https://github.com/wcmc-its/ReCiter/wiki/How-ReCiter-works#Scoring-the-evidence) describes how these fields are used in the context of the algorithm.
 
-# Enable/Disable different strategies
 
-strategy.email=
-strategy.department=
-strategy.known.relationship=
-strategy.affiliation=
-strategy.scopus.common.affiliation=
-strategy.coauthor=
-strategy.journal=
-strategy.citizenship=
-strategy.education=
-strategy.grant=
-strategy.citation=
-strategy.cocitation=
-strategy.article.size=
-strategy.bachelors.year.discrepancy=
-strategy.doctoral.year.discrepancy=
-strategy.remove.by.name=
-strategy.cluster.size=
-strategy.mesh.major=
 
-# Enable/Disable usage of Scopus
-use.scopus.articles=
+### Affiliation evidence
 
-# Enable/Disable usage of gold standard as evidence
-use.gold.standard.evidence=
+- `authorAffiliationScoringStrategy.homeInstitution-keywords` - Terms or combinations of terms appearing in PubMed affiliation statements that highly suggest someone from your institution is an author on a paper. This could include names, zip codes, and email address domains.
+- `authorAffiliationScoringStrategy.homeInstitution-scopusInstitutionIDs` - If you're using Scopus, include any Scopus Institution identifiers that correspond to your home institution. Scopus makes a number of splitting errors, so you may have a dozen or more.
+- `authorAffiliationScoringStrategy.collaboratingInstitutions-scopusInstitutionIDs` - If you're using Scopus, include any Scopus Institution identifiers that correspond to common institutional collaborators of your home institution. For example, Hospital for Special Surgery is in the same complex as Weill Cornell Medicine, and many Hospital for Special Surgery papers have a Weill Cornell co-author. So, if a paper lists HSS as an affiliation, it would be common that a Weill Cornell person would be a co-author. The way we came up with this list is to count the most common affiliates and benchmark against the total number of papers that institution has authored in Scopus. HSS has only 11,031 publications in Scopus of which a whopping 2,888, or 26%, have a Weill Cornell co-author. Columbia University College of Physicians and Surgeons, which is only four miles away from Weill Cornell, has 49,360 publications and only 1,009 collaborations, only 2%. This field picks up not only common collaborations but cases where individuals from one institution are more likely to move to a second institution.
+- `strategy.authorAffiliationScoringStrategy.collaboratingInstitutions-keywords` - Terms or combinations of terms appearing in PubMed affiliation statements that highly suggest someone is at another institution that commonly collaborates with your institution is an author on a paper. This could include names, zip codes, and email address domains.
 
-# LDAP connection info
-ldap.bind.dn=
-ldap.bind.password=
-ldap.hostname=
-ldap.port=
-ldap.base.dn=
+### Email evidence
 
-# Oracle connection info
-oracle.db.username=
-oracle.db.password=
-oracle.db.url=
+- `strategy.email.default.suffixes` - any domains associated with the home institution; here we're looking to see if `"uid" + [domain]` is listed in the affiliation statement
+
+
+### Organizational unit evidence
+
+- `orgUnitScoringStrategy.organizationalUnitSynonym` - Despite the pleadings of External Affairs, your institution's authors can be inconsistent with how they refer to an organizational unit. Here you get a chance to designate certain terms as org unit synonyms. "Otolaryngology" = "Otorhinolaryngology" = "ENT", etc. This is used in several places including Organizational Unit scoring and Journal Category scoring.
+
+
+### Person type evidence
+
+- `personTypeScoringStrategy.personTypeScore-academic-faculty-weillfulltime` - You can increase or decrease the weighting of candidate articles for broad designations of people where "academic-faculty-weillfulltime" is the person type as stored in identity.personTypes. At Weill Cornell, we've noticed that our full-time faculty are more likely to author paper than MD students. An analysis could also show that tenure-faculty or that individuals on the research/investigation pathway are more likely to author articles.
+
+
+### Average clustering evidence
+
+- `strategy.acceptedRejectedScoringStrategy.feedbackScore-accepted`, `strategy.acceptedRejectedScoringStrategy.feedbackScore-rejected`, `strategy.acceptedRejectedScoringStrategy.feedbackScore-null` - These scores are only used during cluster scoring. This strategy and these scores allow us to upweight articles in clusters that have already been accepted and downweight articles that have been rejected.
+
+
+## Scoring 
+
+- `standardizedScoreMapping` - ReCiter outputs both a raw or non-standardized and standardized scores. To insulate users from changing raw scores and its non-intuitive range ("How good is 12.1?"), we map the raw score to a 1-10 scale. Articles with scores between the 1st and 2nd term in standardizedScoreMapping have a score of 1. Articles with scores between the 2nd and 3rd term in standardizedScoreMapping have a score of 2. 
+- `totalArticleScore-standardized-default` - If an admin does not select any global score, the system defaults to this score. 
+- `reciter.minimumStorageThreshold` - sets a lower limit for storing ReCiter's output in the "Analysis" DynamoDB table. 
