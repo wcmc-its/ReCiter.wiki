@@ -12,7 +12,7 @@ ReCiter is freely available and open source. The code is available [here](https:
   - [Accuracy](#accuracy)
   - [Privacy](#privacy)
   - [Identifying the publications of authors at other institutions](#Identifying-the-publications-of-authors-at-other-institutions)
-  - [What about ORCID?](#what-about-ORCID?)
+  - [What about ORCID?](#what-about-ORCID)
 - [Follow up](#follow-up)
 - [Citing this work](#citing-this-work)
 - [License](#license)
