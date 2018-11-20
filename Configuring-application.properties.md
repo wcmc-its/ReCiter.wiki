@@ -1,17 +1,24 @@
-Most institution-specific configuration occurs within the [application.properties file](https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/application.properties). This file, which contains inline documentation, is currently populated with a variety of settings including those that are Weill Cornell-specific.
+Most institution-specific configuration occurs within the [application.properties file](https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/application.properties). This file, which contains a lot of inline documentation, is currently populated with a variety of settings including those that are Weill Cornell-specific.
 
-It may be easy to become overwhelmed by the sheer number of options in application.properties. The purpose of this article is to both help ReCiter users prioritize which values are the most important and to understand how the value in this file affect the functionality of the application. 
+It may be easy to become overwhelmed by the sheer number of options in application.properties. The purpose of this article is to both help ReCiter users prioritize which values are the most important to configure. To understand how the application functions, please see [How ReCiter works](https://github.com/wcmc-its/ReCiter/wiki/How-ReCiter-works).
 
 Any changes you make to application.properties will only be used the next time you restart the application.
 
-
+- [Local database configuration](#local-database-configuration)
+- [Select evidence parameters and scores](#select-evidence-parameters-and-scores)
+  - [Affiliation evidence](#affiliation-evidence)
+  - [Email evidence](#email-evidence)
+  - [Organizational unit evidence](#organizational-unit-evidence)
+  - [Person type evidence](#person-type-evidence)
+  - [Average clustering evidence](#average-clustering-evidence)
+- [Scoring](#Scoring)
 
 ## Local database configuration 
 
 You have the option to install the DynamoDB database on Amazon AWS or locally. The latter is free. If you install it locally, you need to set `aws.dynamoDb.local=false`. The remaining fields are invoked in your environment variables.
 
 
-## Evidence parameters and scores
+## Select evidence parameters and scores
 
 Most of application.properties consists of attributes and scores. This section highlights which fields ReCiter user might want to look most closely at updating. 
 
