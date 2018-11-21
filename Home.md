@@ -36,16 +36,6 @@ You may choose to run ReCiter on either:
 - **A server** - ReCiter will run on Linux, Mac OS X, and Windows versions 7 and higher. A minimum of 4GB of RAM is required; 16GB of RAM are recommended. An Internet connection is required to download article data from scholarly databases.
 - **A local machine** - ReCiter's APIs may be run in a browser on any modern machine. The ReCiter server must be accessible to the local machine via a local area network or internet connection.
 
-Key technologies include:
-* ReCiter stores data about researchers and publications in **DynamoDB**, which can be hosted on Amazon AWS on installed locally.
-* Its main computation logic is written in **Java**.
-* It employs the **Spring Framework**, a Java-based application framework designed to manage RESTful web services and server requests.
-
-You may choose to run ReCiter on either:
-- **A server** - ReCiter will run on Linux, Mac OS X, and Windows versions 7 and higher. A minimum of 4GB of RAM is required; 16GB of RAM are recommended. An Internet connection is required to download article data from scholarly databases.
-- **A local machine** - ReCiter's APIs may be run in a browser on any modern machine. The ReCiter server must be accessible to the local machine via a local area network or internet connection.
-
-
 
 
 ### Code repositories
