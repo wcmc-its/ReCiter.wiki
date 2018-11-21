@@ -2,7 +2,7 @@ ReCiter is a system for making highly accurate guesses about author identity in 
 
 ReCiter rapidly and accurately identifies articles, including those at previous affiliations, by a given person. It does this by leveraging institutionally maintained identity data (e.g., departments, relationships, email addresses, year of degree, etc.) With the more complete and efficient searches that result from combining these types of data, you can save time and your institution can be more productive. If you run ReCiter daily, you can ensure that the desired users are the first to learn when a new publication has hit PubMed.
 
-ReCiter is freely available and open source. The code is available [here](https://github.com/wcmc-its/ReCiter). 
+ReCiter is freely available and open source.  
 
 - [Code repositories](#code-repositories)
 - [Technical](#technical)
