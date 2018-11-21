@@ -127,8 +127,8 @@ ReCiter's accuracy (an average of precision and recall as benchmarked against a 
 
 ### Privacy
 
-* Data from PubMed about published articles is already publicly available.
-* Each institution can set its own access rules for personnel information that is used by ReCiter to perform its searches.
+* Data from PubMed and Scopus about published articles is already publicly available.
+* Each institution can set its own access rules for personnel information that is used by ReCiter to perform its searches. At Weill Cornell, the only non-public data we use is personal email and names of mentees, and we don't expose these data.
 * ReCiter will only run for authors whose data you have populated into ReCiter.
 
 
@@ -141,7 +141,7 @@ ReCiter depends on institutionally-maintained data to make highly accurate asser
 
 ### What about ORCID?
 
-ORCID is a persistent digital identifier designed to distinguish one researcher from every other researcher. Users create an account at orcid.org and manually claim their publications. A handful of publishers now require that submitters include their ORCID ID, and there are efforts by institutions, especially libraries, to increase adoption. Some issues we have noticed with ORCID:
+ORCID is a persistent digital identifier designed to distinguish one researcher from every other researcher. Users create an account at orcid.org and manually claim their publications. Some publishers now require that submitters include their ORCID ID, and there are efforts by institutions, especially libraries, to increase adoption. Some issues we have noticed with ORCID:
 * Less than 1% of articles that Weill Cornell cares about have an ORCID identifier indexed in PubMed for even one author.
 * There are a number of duplicate ORCID profiles.
 * The False Negative Problem: A new candidate publication appeared three months ago. Is it not in the person's ORCID profile because he didn't get around to adding it, or because he simply didn't author it?... Our administrators like to be "in the know." Ideally, we would tell them of a new authorship the day it was indexed in PubMed, so this poses a problem.
@@ -168,4 +168,4 @@ Johnson SB, Bales ME, Dine D, Bakken S, Albert PJ, Weng C. Automatic generation 
 
 ## License
 
-The source code (Copyright 2017, Weill Cornell Medical College) is licensed under the Apache License, Version 2.0 (the “License”); you may not use ReCiter except in compliance with the License. You may obtain a copy of the License at http://www.apache.or/licenses/LICENSE-2.0. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an “as is” basis, without warranties or conditions of any kind, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+The source code (Copyright 2018, Weill Cornell Medical College) is licensed under the Apache License, Version 2.0 (the “License”); you may not use ReCiter except in compliance with the License. You may obtain a copy of the License at http://www.apache.or/licenses/LICENSE-2.0. Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an “as is” basis, without warranties or conditions of any kind, either express or implied. See the License for the specific language governing permissions and limitations under the License.
