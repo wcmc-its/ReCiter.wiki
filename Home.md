@@ -92,6 +92,8 @@ Some examples of reasoning used in ReCiter include:
 * Dr. X couldn't have written this article. It was published eight years before she got her Bachelor's degree.
 * Dr. Z is more likely to have written this article. It lists two authors who are also included as co-investigators on an active grant.
 
+All together, ReCiter can use up to 11 pieces of evidence for a given individual as well as eight different features that allow us to cluster articles with each other.
+
 The article [How ReCiter works](https://github.com/wcmc-its/ReCiter/wiki/How-ReCiter-works) and issues it links to details how the algorithm works in more detail.
 
 
