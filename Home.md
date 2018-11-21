@@ -20,6 +20,8 @@ ReCiter is freely available and open source. The code is available [here](https:
 
 ## Technical
 
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ArchitecturalDiagram.png](https://github.com/wcmc-its/ReCiter/blob/master/files/ArchitecturalDiagram.png)
+
 Key technologies include:
 * ReCiter stores data about researchers and publications in **DynamoDB**, which can be hosted on Amazon AWS on installed locally.
 * Its main computation logic is written in **Java**.
