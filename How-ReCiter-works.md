@@ -57,22 +57,7 @@ Start with the feature generator API. The feature generator API `/reciter/featur
 
 Think of a feature like a characteristic. With the feature generator API, we can see not only the recommended articles and all their associated metadata (journal, pages, DOI, etc.), but how strong the evidence or features are for a given suggestion.
 
-
-The following options that can be passed in as parameters at runtime.
-- **uid** - unique institutional identifier associated with your target person; no default
-- **totalStandardizedArticleScore** - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
-- **useGoldStandard** - assertions that your target author did or did not write an article are store in the GoldStandard table in DynamoDB. You have two options for electing how such assertions are used: 
-  - Option #1: AS_EVIDENCE - assertions are used during cluster scoring (as opposed to clustering); in cases where we know a candidate article was written by an author, the score of every other article in that cluster increases; in cases where we know a candidate article was not written by an author, the score of every other article in that cluster decreases  
-  - Option #2: FOR_TESTING_ONLY - assertions are not used during cluster scoring; they only come into play once it's time to determine whether an article is a true positive, false positive, true negative, or false negative
-- **filterByFeedback** - allows you to specify articles by the type of feedback you have on record in the GoldStandard table; you have the option to return varying combinations of articles that are accepted, rejected, and/or null 
-- **analysisRefreshFlag** 
-  - Option #1: if "TRUE", ReCiter will re-compute analyses; this is useful if you're changing settings in application.properties
-  - Option #2: if "FALSE", ReCiter will not re-compute its suggested publications unless there are no existing analyses as stored in DynamoDB's Analysis table and/or S3
-- **retrievalRefreshFlag**
-  - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
-  - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
-  - Option #3: "FALSE" does not do any new search
-
+For more, see the [Using the APIs article](https://github.com/wcmc-its/ReCiter/wiki/Using-the-APIs)
 
 ## Retrieving candidate records from PubMed
 
