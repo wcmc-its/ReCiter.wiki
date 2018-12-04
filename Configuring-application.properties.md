@@ -1,6 +1,6 @@
 Most institution-specific configuration occurs within the [application.properties file](https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/application.properties). This file, which contains a lot of inline documentation, is currently populated with a variety of settings including those that are Weill Cornell-specific.
 
-It may be easy to become overwhelmed by the sheer number of options in application.properties. The purpose of this article is to both help ReCiter users prioritize which values are the most important to configure. To understand how the application functions, please see [How ReCiter works](https://github.com/wcmc-its/ReCiter/wiki/How-ReCiter-works).
+It may be easy to become overwhelmed by the sheer number of options in application.properties. The purpose of this article is to help ReCiter users prioritize which values are the most important to configure. To understand how the application functions, please see [How ReCiter works](https://github.com/wcmc-its/ReCiter/wiki/How-ReCiter-works).
 
 Any changes you make to application.properties will only be used the next time you restart the application.
 
