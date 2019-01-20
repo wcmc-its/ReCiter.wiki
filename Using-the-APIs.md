@@ -1,4 +1,4 @@
-ReCiter ships with a set of microservices, each of which accomplishes function. For example, the `/reciter/identity/` API allows you to update identity information in the Identity DynamoDB table.
+ReCiter ships with a set of microservices, each of which accomplishes a function. For example, the `/reciter/identity/` API allows you to update identity information in the Identity DynamoDB table. 
 
 Most experienced developers will choose to interact with ReCiter's APIs through the command line. To understand what the APIs are and how they function, developers can refer to this article and to the Swagger-based user interfaces.
 
@@ -6,18 +6,18 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
 - [Identity controller](#identity-controller)
   - [/reciter/find/identity/by/uid/](#reciterfindidentitybyuid) - retrieve identity info for a user
   - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
-  - [/reciter/identity/](#reciteridentity) - update identity information in DynamoDB
+  - [/reciter/identity/](#reciteridentity) - update identity information
 - [ReCiter controller](#reciter-controller)
   - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
   - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
   - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
-- [Additional APIs](#additional-apis)
+- [Additional APIs](#additional-apis) - the ReCiter APIs pair with PubMed and Scopus APIs
 
 
 
 ## Using Swagger
 
-ReCiter comes with Swagger, a toolset that provides a user interface with helpful cues for how to interact with the application's RESTful APIs. 
+ReCiter is integrated with Swagger, a toolset that provides a user interface with helpful cues for how to interact with the application's RESTful APIs. 
 
 Upon navigating to the Swagger webpages, administrators can:
 - browse through the different APIs
