@@ -40,11 +40,11 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/findByUidUsingGET`
 - **Key parameters:** uid (primary identifier for the user)
 - **Step-by-step instructions:**
-  - 1. Go to the Swagger interface for ReCiter.
-  - 2. Go to `/reciter/find/identity/by/uid/`
-  - 3. Click "Try it out."
-  - 4. Enter person's "uid" or user ID.
-  - 5. Click execute.
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/find/identity/by/uid/`
+  3. Click "Try it out."
+  4. Enter person's "uid" or user ID.
+  5. Click execute.
 
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveIdentity.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveIdentity.gif)
 
@@ -55,13 +55,13 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/findByUidsUsingGET`
 - **Key parameters:** uids (primary identifier for the user) separated by comma
 - **Step-by-step instructions:**
-  - 1. Go to the Swagger interface for ReCiter.
-  - 2. Go to `/reciter/find/identity/by/uid/`
-  - 3. Click "Try it out."
-  - 4. Enter person's "uid" or user ID.
-  - 5. Click on the dash button to enter a second person.
-  - 6. Enter that second person's uid.
-  - 7. Click execute.
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/find/identity/by/uid/`
+  3. Click "Try it out."
+  4. Enter person's "uid" or user ID.
+  5. Click on the dash button to enter a second person.
+  6. Enter that second person's uid.
+  7. Click execute.
 
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveIdentities.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveIdentities.gif)
 
