@@ -147,11 +147,11 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **Key parameters:** 
   - **uid** - unique institutional identifier associated with your target person; no default
 - **Step-by-step instructions:**
-  # Go to the Swagger interface for ReCiter.
-  # Go to `/reciter/goldstandard`
-  # Click "Try it out."
-  # Enter person's "uid" or user ID.
-  # Click execute.
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/goldstandard`
+  3. Click "Try it out."
+  4. Enter person's "uid" or user ID.
+  5. Click execute.
 
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif)
 
