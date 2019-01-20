@@ -10,10 +10,9 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
 - [ReCiter controller](#reciter-controller)
   - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
   - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
-  - [](#)
-  - [](#)
-  - [](#)
-  - [](#)
+  - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
+- [Additional APIs](#additional-apis)
+
 
 
 ## Using Swagger
@@ -155,3 +154,10 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
   - 5. Click execute.
 
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif)
+
+
+## Additional APIs
+
+- [PubMed Retrieval Tool](https://github.com/wcmc-its/ReCiter-PubMed-Retrieval-Tool) - contains several ways you can search PubMed
+- [Scopus Retrieval Tool](https://github.com/wcmc-its/ReCiter-Scopus-Retrieval-Tool) - contains several ways you can search Scopus
+
