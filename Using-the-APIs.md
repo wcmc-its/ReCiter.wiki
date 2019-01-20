@@ -2,6 +2,19 @@ ReCiter ships with a set of microservices, each of which accomplishes function. 
 
 Most experienced developers will choose to interact with ReCiter's APIs through the command line. To understand what the APIs are and how they function, developers can refer to this article and to the Swagger-based user interfaces.
 
+- [Using Swagger](#using-swagger)
+- [Identity controller](#identity-controller)
+  - [/reciter/find/identity/by/uid/](#reciterfindidentitybyuid) - retrieve identity info for a user
+  - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
+  - [/reciter/identity/](#reciteridentity) - update identity information in DynamoDB
+- [ReCiter controller](#reciter-controller)
+  - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
+  - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
+  - [](#)
+  - [](#)
+  - [](#)
+  - [](#)
+
 
 ## Using Swagger
 
