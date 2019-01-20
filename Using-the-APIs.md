@@ -141,57 +141,17 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveArticles.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveArticles.gif)
 
+### /reciter/goldstandard/{uid}
 
-
-
-## Gold standard
-
-- **Purpose:** 
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html`
+- **Purpose:** retrieve accepted and rejected PMIDs from the GoldStandard table in DynamoDB
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#retrieveGoldStandardByUidUsingGET`
 - **Key parameters:** 
+  - **uid** - unique institutional identifier associated with your target person; no default
+- **Step-by-step instructions:**
+  - 1. Go to the Swagger interface for ReCiter.
+  - 2. Go to `/reciter/goldstandard`
+  - 3. Click "Try it out."
+  - 4. Enter person's "uid" or user ID.
+  - 5. Click execute.
 
-
-## Scopus
-
-- **Purpose:** 
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html`
-- **Key parameters:** 
-
-
-## PubMed
-
-- **Purpose:** 
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html`
-- **Key parameters:** 
-
-
-
-
-
-
-/reciter/feature-generator/by/uid
-This api generates all the suggestion for a given uid along with its relevant evidence.
-
-/reciter/goldstandard/
-Update the goldstandard by passing GoldStandard model(uid, knownPmids, rejectedPmids)
-
-/reciter/goldstandard/
-Update the goldstandard by passing a list of GoldStandard model(uid, knownPmids, rejectedPmids)
-This api updates the goldstandard by passing list of GoldStandard model(uid, knownPmids, rejectedPmids).
-
-/reciter/goldstandard/{uid}
-Get the goldStandard by passing an uid
-This api gets the goldStandard by passing an uid.
-
-
-
-
-
-
-/reciter/retrieve/articles/
-Retrieve Articles for all UID in Identity Table
-This API retrieves candidate articles for all uid in Identity Table from pubmed and its complementing articles from scopus
-
-/reciter/retrieve/articles/by/uid
-Retrieve Articles for an UID.
-This API retrieves candidate articles for a given uid from pubmed and its complementing articles from scopus
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif)
