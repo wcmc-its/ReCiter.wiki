@@ -55,7 +55,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ### /reciter/feature-generator/by/uid 
 
-- **Purpose:** Output suggestions for a given user ID including article metadata, evidence, and evidence scores
+- **Purpose:** The `/reciter/feature-generator/by/uid` API is full-featured, intended for use by admins for testing accuracy of ReCiter or as a system-level integration with a user interface that displays evidence. It will optionally take into account any existing accepted or rejected articles to improve the accuracy of scoring.
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#operations-re-citer-controller-runFeatureGeneratorUsingGET`
 - **Key parameters:** The following options that can be passed in as parameters at runtime.
   - **uid** - unique institutional identifier associated with your target person; no default
@@ -71,6 +71,42 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
     - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
     - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
     - Option #3: "FALSE" does not do any new search
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/feature-generator/by/uid`
+  3. Click "Try it out."
+  4. Enter person's "uid" or user ID.
+  5. Optional: enter totalStandardizedArticleScore. This is the minimum score. The default is set to 7.
+  6. Optional: select option in useGoldStandard. AS_EVIDENCE means that the API uses accepted articles to increase the score of articles in the same cluster and rejected articles to decrease the score of articles in the same cluster. The default selection is AS_EVIDENCE.
+  7. Optional: select option in filterByFeedback. The options are: ALL, ACCEPTED_ONLY, ACCEPTED_AND_NULL, etc. The default is set to ALL.
+  8. Optional: select option in analysisRefreshFlag. The options are: TRUE and FALSE. If TRUE is selected, the scoring (as opposed to the article retrieval) is recomputed.
+  9. Optional: under retrievalRefreshFlag, you may choose if you want a complete, partial, or no refresh of existing articles for your user. The options are: ALL_PUBLCATIONS, ONLY_NEWLY_ADDED_PUBLICATIONS, and FALSE. The default is FALSE.
+  10. Click execute.
+
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-FeatureGenerator.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-FeatureGenerator.gif)
+
+
+
+
+### /reciter/article-retrieval/by/uid
+
+- **Purpose:** The `/reciter/article-retrieval/by/uid` API is intended for departments and others who are interested in publishing publication data on public-facing webpages. This API does not provide confidential information such as personal email or names of student mentees output by the feature generator API (see below). It will always take into account any existing accepted or rejected articles to improve the accuracy of scoring. Additionally, this API does not allow its user to request a retrieval or analysis refresh.
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#operations-re-citer-controller-runArticleRetrievalUsingGET`
+- **Key parameters:** The following options that can be passed in as parameters at runtime.
+  - **uid** - unique institutional identifier associated with your target person; no default
+  - **totalStandardizedArticleScore** - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
+  - **filterByFeedback** - allows you to specify articles by the type of feedback you have on record in the GoldStandard table; you have the option to return varying combinations of articles that are accepted, rejected, and/or null 
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/article-retrieval/by/uid`
+  3. Click "Try it out."
+  4. Enter person's "uid" or user ID.
+  5. Optional: enter totalStandardizedArticleScore. This is the minimum score. The default is set to 7.
+  6. Optional: select option in filterByFeedback. The options are: ALL, ACCEPTED_ONLY, ACCEPTED_AND_NULL, etc. The default is set to ALL.
+  7. Click execute.
+
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveArticles.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveArticles.gif)
+
 
 
 
