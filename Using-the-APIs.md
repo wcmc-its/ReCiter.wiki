@@ -8,9 +8,11 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
   - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
   - [/reciter/identity/](#reciteridentity) - update identity information
 - [ReCiter controller](#reciter-controller)
-  - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
-  - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
-  - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
+  - Suggested articles
+    - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
+    - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
+  - Gold standard
+    - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
 - [Additional APIs](#additional-apis) - the ReCiter APIs pair with PubMed and Scopus APIs
 
 
