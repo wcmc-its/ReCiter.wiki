@@ -1,3 +1,548 @@
+## Update identity information in the Identity table in DynamoDB using POST
+
+```
+  {
+    "alternateNames": [
+      {
+        "firstInitial": "P",
+        "firstName": "Paul",
+        "lastName": "Albert",
+        "middleInitial": "J",
+        "middleName": "J."
+      },
+      {
+        "firstInitial": "P",
+        "firstName": "Paul",
+        "lastName": "Albert"
+      }
+    ],
+    "degreeYear": {
+      "bachelorYear": 1997,
+      "doctoralYear": 0
+    },
+    "emails": [
+      "paa2013@med.cornell.edu",
+      "palbert1@gmail.com"
+    ],
+    "grants": [
+      "RR029822"
+    ],
+    "institutions": [
+      "Colgate University",
+      "Weill Cornell Medical College, Cornell University",
+      "Columbia University, Teachers College",
+      "Pratt Institute"
+    ],
+    "knownRelationships": [
+      {
+        "name": {
+          "firstInitial": "G",
+          "firstName": "Grace",
+          "lastName": "Migliorisi"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "grm2001"
+      },
+      {
+        "name": {
+          "firstInitial": "J",
+          "firstName": "Jesse",
+          "lastName": "Turner",
+          "middleInitial": "C",
+          "middleName": "C"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "jet2013"
+      },
+      {
+        "name": {
+          "firstInitial": "J",
+          "firstName": "John",
+          "lastName": "Ruffing"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "jruffing"
+      },
+      {
+        "name": {
+          "firstInitial": "R",
+          "firstName": "Richard",
+          "lastName": "Hu"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "huh2009"
+      },
+      {
+        "name": {
+          "firstInitial": "M",
+          "firstName": "Mark",
+          "lastName": "Bronnimann"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "meb2001"
+      },
+      {
+        "name": {
+          "firstInitial": "E",
+          "firstName": "Eliza",
+          "lastName": "Chan"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "elc2013"
+      },
+      {
+        "name": {
+          "firstInitial": "D",
+          "firstName": "Dan",
+          "lastName": "Dickinson"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "dwd2001"
+      },
+      {
+        "name": {
+          "firstInitial": "C",
+          "firstName": "Curtis",
+          "lastName": "Cole",
+          "middleInitial": "L",
+          "middleName": "L"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "ccole"
+      },
+      {
+        "name": {
+          "firstInitial": "K",
+          "firstName": "Kenneth",
+          "lastName": "Lee"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "kel2011"
+      },
+      {
+        "name": {
+          "firstInitial": "V",
+          "firstName": "Victor",
+          "lastName": "Brodsky"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "vib9020"
+      },
+      {
+        "name": {
+          "firstInitial": "P",
+          "firstName": "Peter",
+          "lastName": "Michielini",
+          "middleInitial": "C",
+          "middleName": "C"
+        },
+        "type": "CO_INVESTIGATOR",
+        "uid": "pem2010"
+      },
+      {
+        "name": {
+          "firstInitial": "T",
+          "firstName": "Terrie",
+          "lastName": "Wheeler",
+          "middleInitial": "R",
+          "middleName": "Rose"
+        },
+        "type": "MANAGER",
+        "uid": "tew2004"
+      },
+      {
+        "name": {
+          "firstInitial": "M",
+          "firstName": "Mark",
+          "lastName": "Stasiak"
+        },
+        "type": "HR",
+        "uid": "mas2178"
+      },
+      {
+        "name": {
+          "firstInitial": "M",
+          "firstName": "Michelle",
+          "lastName": "Demetres"
+        },
+        "type": "HR",
+        "uid": "mrd2006"
+      },
+      {
+        "name": {
+          "firstInitial": "S",
+          "firstName": "Shauntae",
+          "lastName": "Alexander"
+        },
+        "type": "HR",
+        "uid": "shb2002"
+      },
+      {
+        "name": {
+          "firstInitial": "A",
+          "firstName": "Angela",
+          "lastName": "Reyes"
+        },
+        "type": "HR",
+        "uid": "anr2010"
+      },
+      {
+        "name": {
+          "firstInitial": "J",
+          "firstName": "Juan",
+          "lastName": "Ortiz troncoso"
+        },
+        "type": "HR",
+        "uid": "juo3001"
+      },
+      {
+        "name": {
+          "firstInitial": "C",
+          "firstName": "Colleen",
+          "lastName": "Cuddy"
+        },
+        "type": "HR",
+        "uid": "czc2003"
+      },
+      {
+        "name": {
+          "firstInitial": "R",
+          "firstName": "Ronald",
+          "lastName": "Phillips",
+          "middleInitial": "C",
+          "middleName": "C."
+        },
+        "type": "HR",
+        "uid": "rcphilli"
+      },
+      {
+        "name": {
+          "firstInitial": "R",
+          "firstName": "Raul",
+          "lastName": "Padilla"
+        },
+        "type": "HR",
+        "uid": "rap2022"
+      },
+      {
+        "name": {
+          "firstInitial": "L",
+          "firstName": "Lyubov",
+          "lastName": "Tmanova",
+          "middleInitial": "L",
+          "middleName": "L"
+        },
+        "type": "HR",
+        "uid": "lyt2002"
+      },
+      {
+        "name": {
+          "firstInitial": "K",
+          "firstName": "Kevin",
+          "lastName": "Pain",
+          "middleInitial": "J",
+          "middleName": "J."
+        },
+        "type": "HR",
+        "uid": "kjpain"
+      },
+      {
+        "name": {
+          "firstInitial": "D",
+          "firstName": "Daina",
+          "lastName": "Bouquin"
+        },
+        "type": "HR",
+        "uid": "dab2058"
+      },
+      {
+        "name": {
+          "firstInitial": "P",
+          "firstName": "Peter",
+          "lastName": "Oxley",
+          "middleInitial": "R",
+          "middleName": "Robert"
+        },
+        "type": "HR",
+        "uid": "pro2004"
+      },
+      {
+        "name": {
+          "firstInitial": "R",
+          "firstName": "Rachel",
+          "lastName": "Williamson",
+          "middleInitial": "L",
+          "middleName": "L."
+        },
+        "type": "HR",
+        "uid": "raw2004"
+      },
+      {
+        "name": {
+          "firstInitial": "K",
+          "firstName": "Kenneth",
+          "lastName": "Watson",
+          "middleInitial": "L",
+          "middleName": "L."
+        },
+        "type": "HR",
+        "uid": "klw2003"
+      },
+      {
+        "name": {
+          "firstInitial": "D",
+          "firstName": "Donald",
+          "lastName": "Lasorsa"
+        },
+        "type": "HR",
+        "uid": "dol4001"
+      },
+      {
+        "name": {
+          "firstInitial": "L",
+          "firstName": "Loretta",
+          "lastName": "Merlo"
+        },
+        "type": "HR",
+        "uid": "lamerlo"
+      },
+      {
+        "name": {
+          "firstInitial": "J",
+          "firstName": "Jie",
+          "lastName": "Lin"
+        },
+        "type": "HR",
+        "uid": "jil3004"
+      },
+      {
+        "name": {
+          "firstInitial": "A",
+          "firstName": "Alice",
+          "lastName": "Chin"
+        },
+        "type": "HR",
+        "uid": "alc2054"
+      },
+      {
+        "name": {
+          "firstInitial": "A",
+          "firstName": "Allison",
+          "lastName": "Piazza"
+        },
+        "type": "HR",
+        "uid": "alp7016"
+      },
+      {
+        "name": {
+          "firstInitial": "O",
+          "firstName": "Olaniyi",
+          "lastName": "Olaleye"
+        },
+        "type": "HR",
+        "uid": "olo2008"
+      },
+      {
+        "name": {
+          "firstInitial": "T",
+          "firstName": "Theresa",
+          "lastName": "Watkins"
+        },
+        "type": "HR",
+        "uid": "thw2002"
+      },
+      {
+        "name": {
+          "firstInitial": "J",
+          "firstName": "Jean",
+          "lastName": "Policard",
+          "middleInitial": "R",
+          "middleName": "R"
+        },
+        "type": "HR",
+        "uid": "jpolicar"
+      },
+      {
+        "name": {
+          "firstInitial": "E",
+          "firstName": "Erik",
+          "lastName": "Siu"
+        },
+        "type": "HR",
+        "uid": "ers2003"
+      },
+      {
+        "name": {
+          "firstInitial": "D",
+          "firstName": "Danita",
+          "lastName": "Norville"
+        },
+        "type": "HR",
+        "uid": "ddefreit"
+      },
+      {
+        "name": {
+          "firstInitial": "D",
+          "firstName": "Drew",
+          "lastName": "Wright"
+        },
+        "type": "HR",
+        "uid": "drw2004"
+      },
+      {
+        "name": {
+          "firstInitial": "W",
+          "firstName": "William",
+          "lastName": "Fisk",
+          "middleInitial": "R",
+          "middleName": "R."
+        },
+        "type": "HR",
+        "uid": "wrfisk"
+      },
+      {
+        "name": {
+          "firstInitial": "S",
+          "firstName": "Sherisse",
+          "lastName": "Brown"
+        },
+        "type": "HR",
+        "uid": "sbrown"
+      },
+      {
+        "name": {
+          "firstInitial": "B",
+          "firstName": "Becky",
+          "lastName": "Baltich nelson"
+        },
+        "type": "HR",
+        "uid": "blb2008"
+      },
+      {
+        "name": {
+          "firstInitial": "D",
+          "firstName": "Diana",
+          "lastName": "Delgado"
+        },
+        "type": "HR",
+        "uid": "did2005"
+      },
+      {
+        "name": {
+          "firstInitial": "J",
+          "firstName": "Joshua",
+          "lastName": "Richardson",
+          "middleInitial": "E",
+          "middleName": "E."
+        },
+        "type": "HR",
+        "uid": "jor2032"
+      },
+      {
+        "name": {
+          "firstInitial": "L",
+          "firstName": "Lisa",
+          "lastName": "Mix"
+        },
+        "type": "HR",
+        "uid": "lim2026"
+      },
+      {
+        "name": {
+          "firstInitial": "T",
+          "firstName": "Terrie",
+          "lastName": "Wheeler",
+          "middleInitial": "R",
+          "middleName": "Rose"
+        },
+        "type": "HR",
+        "uid": "tew2004"
+      },
+      {
+        "name": {
+          "firstInitial": "L",
+          "firstName": "Leonid",
+          "lastName": "Bukhatetsky"
+        },
+        "type": "HR",
+        "uid": "leb2008"
+      },
+      {
+        "name": {
+          "firstInitial": "A",
+          "firstName": "Anna",
+          "lastName": "Opryszko"
+        },
+        "type": "HR",
+        "uid": "alo2011"
+      },
+      {
+        "name": {
+          "firstInitial": "M",
+          "firstName": "Michael",
+          "lastName": "Bales",
+          "middleInitial": "E",
+          "middleName": "Eliot"
+        },
+        "type": "HR",
+        "uid": "meb7002"
+      },
+      {
+        "name": {
+          "firstInitial": "S",
+          "firstName": "Shelia",
+          "lastName": "Sinclair",
+          "middleInitial": "J",
+          "middleName": "J."
+        },
+        "type": "HR",
+        "uid": "sjs2007"
+      },
+      {
+        "name": {
+          "firstInitial": "E",
+          "firstName": "Edsel",
+          "lastName": "Watkins"
+        },
+        "type": "HR",
+        "uid": "ewatkins"
+      }
+    ],
+    "organizationalUnits": [
+      {
+        "organizationalUnitLabel": "Library",
+        "organizationalUnitType": "DEPARTMENT"
+      },
+      {
+        "organizationalUnitLabel": "Library",
+        "organizationalUnitType": "DEPARTMENT"
+      }
+    ],
+    "personTypes": [
+      "academic",
+      "academic-faculty",
+      "academic-faculty-associate",
+      "academic-faculty-weillfulltime",
+      "employee-academic",
+      "employee-exempt",
+      "employee",
+      "affiliate",
+      "affiliate-federated",
+      "affiliate-federated-affiliate"
+    ],
+    "primaryName": {
+      "firstInitial": "P",
+      "firstName": "Paul",
+      "lastName": "Albert",
+      "middleInitial": "J",
+      "middleName": "J"
+    },
+    "pubMedAlias": [],
+    "title": "Associate Librarian",
+    "uid": "testID"
+  } 
+```
+
 ## Update identity information for multiple users using PUT
 
 ```
