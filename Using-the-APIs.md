@@ -92,7 +92,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ### /reciter/retrieve/articles/by/uid
 
-- **Purpose:** triggers lookup of publications for a given user
+- **Purpose:** Triggers lookup of candidate publications for a given user. This sets into motion the construction of a query for an individual (e.g., `Bales M[au]`), retrieves PubMed articles, and, if configured, retrieves matching Scopus articles.
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/re-citer-controller/retrieveArticlesUsingGET`
 - **Key parameters:** The following options that can be passed in as parameters at runtime.
   - **uid** - unique institutional identifier associated with your target person; no default
