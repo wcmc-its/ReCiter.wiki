@@ -456,10 +456,14 @@ For more, see [Issue 47](https://github.com/wcmc-its/ReCiter/issues/47).
 Institutions generally have a wealth of data that speaks to different forms of working relationships target authors have with their colleagues. When a candidate article's co-author has the same name, particularly if it's verbose, as one of these individuals, that immediately increases the likelihood that our target person wrote a candidate article.
 
 At Weill Cornell Medicine, we have ready access to the following types of relationships:
-- HR - two people work in the same organizational unit; we load this data only for org units that have fewer than 200 individuals
-- Manager and managee - one person supervises another; if a subordinate's manager appears as the senior author, odds of authorship further increase
-- Mentor and mentee - one person serves as another's mentor; if a mentee's mentor appears as a senior author, odds of authorship further increase
-- Co-investigator - two individuals are listed together on the same grant; we only load grants where there are fewer than 100 co-investigators, excluding  
+
+
+| Type | Description | Enumerated value used in JSON (ENUM) |
+| ------------- | ------------- | ------------- |
+| **Shared organizational unit** | two people work in the same organizational unit; Weill Cornell chooses to load these data only for org units that have fewer than 200 individuals | `HR`  | 
+| **Manager and managee** | one person supervises another; if a subordinate's manager appears as the senior author, odds of authorship further increase | `MANAGER` or `REPORT`   |
+| **Mentor and mentee** | one person serves as another's mentor; if a mentee's mentor appears as a senior author, odds of authorship further increase | `MENTOR` or `MENTEE`   |
+| **Co-investigator** | two individuals are listed together on the same grant; we only load grants where there are fewer than 100 co-investigators, excluding | `CO_INVESTIGATOR`   | 
  
 Here's how ReCiter uses this evidence:
 
