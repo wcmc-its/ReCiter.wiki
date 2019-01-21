@@ -205,10 +205,44 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 
 ### /reciter/goldstandard/ (POST)
+
+
+- **Purpose:** update accepted and rejected PMIDs and audit log in the GoldStandard table in DynamoDB for single user
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#updateGoldStandardUsingPOST`
+- **Key parameters:** 
+  - **goldStandardUpdateFlag**
+    - UPDATE - adds to existing data
+    - REFRESH - deletes existing data entirely
+    - DELETE - deletes existing data entirely and adds additional information
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/goldstandard (POST)`
+  3. Click "Try it out."
+  4. Enter JSON data. A sample file can be [found here](https://github.com/wcmc-its/ReCiter/wiki/Sample-files#update-gold-standard-for-one-user).
+  5. OPTIONAL: set goldStandardUpdateFlag
+  6. Click execute.
+
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-UpdateGoldStandard.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-UpdateGoldStandard.gif)
 
 
 ### /reciter/goldstandard/ (PUT)
+
+- **Purpose:** update accepted and rejected PMIDs and audit log in the GoldStandard table in DynamoDB for multiple users
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/re-citer-controller/updateGoldStandardUsingPUT`
+- **Key parameters:** 
+  - **goldStandardUpdateFlag**
+    - UPDATE - adds to existing data
+    - REFRESH - deletes existing data entirely
+    - DELETE - deletes existing data entirely and adds additional information
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/goldstandard (PUT)`
+  3. Click "Try it out."
+  4. Enter JSON data. A sample file can be [found here](https://github.com/wcmc-its/ReCiter/wiki/Sample-files#update-gold-standard-for-multiple-users).
+  5. Click execute.
+
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-UpdateGoldStandard-MultipleUsers.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-UpdateGoldStandard-MultipleUsers.gif)
+
 
 
 ## Additional APIs
