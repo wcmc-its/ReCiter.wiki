@@ -9,7 +9,7 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
   - [/reciter/identity/](#reciteridentity) - update identity information
 - [ReCiter controller](#reciter-controller)
   - Retrieve suggested articles
-    - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - retrieve suggested articles for a given user
+    - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - retrieve candidate articles for a given user
   - View suggested articles
     - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
     - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
