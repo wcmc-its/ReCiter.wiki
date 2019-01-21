@@ -98,7 +98,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **Key parameters:** all fields in the Identity table
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
-  2. Go to `/reciter/identity/`
+  2. Go to `/reciter/save/identities/`
   3. Click "Try it out."
   4. Enter JSON. See Reciter-Identity repository for a [sample file](https://github.com/wcmc-its/ReCiter-Identity-Model#data-model).
   5. Click execute.
