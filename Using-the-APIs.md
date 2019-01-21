@@ -76,6 +76,14 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **Purpose:** update identity information in DynamoDB 
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/addIdentityUsingPOST`
 - **Key parameters:** all fields in the Identity table
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/identity/`
+  3. Click "Try it out."
+  4. Enter JSON. See Reciter-Identity repository for a [sample file](https://github.com/wcmc-its/ReCiter-Identity-Model#data-model).
+  5. Click execute.
+
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-PostIdentity.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-PostIdentity.gif)
 
 
 ### /reciter/save/identities/ (How is this different than above?)
@@ -83,6 +91,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **Purpose:** update identity information in DynamoDB 
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#operations-identity-controller-saveIdentitiesUsingPUT`
 - **Key parameters:** all fields in the Identity table
+
 
 
 ## ReCiter controller
