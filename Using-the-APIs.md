@@ -8,10 +8,12 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
   - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
   - [/reciter/identity/](#reciteridentity) - update identity information
 - [ReCiter controller](#reciter-controller)
-  - Suggested articles
+  - Retrieve suggested articles
+    - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - retrieve suggested articles for a given user
+  - View suggested articles
     - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
     - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
-  - Gold standard
+  - View / update Gold Standard
     - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
 - [Additional APIs](#additional-apis) - the ReCiter APIs pair with PubMed and Scopus APIs
 
@@ -86,6 +88,27 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ## ReCiter controller
 
 The following APIs come with the [main ReCiter codebase](https://github.com/wcmc-its/ReCiter).
+
+
+### /reciter/retrieve/articles/by/uid
+
+- **Purpose:** triggers lookup of publications for a given user
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/re-citer-controller/retrieveArticlesUsingGET`
+- **Key parameters:** The following options that can be passed in as parameters at runtime.
+  - **uid** - unique institutional identifier associated with your target person; no default
+  - **retrievalRefreshFlag**
+    - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
+    - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
+    - Option #3: "FALSE" does not do any new search
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/retrieve/articles/by/uid`
+  3. Click "Try it out."
+  4. Enter person's "uid" or user ID.
+  5. Optional: under retrievalRefreshFlag, you may choose if you want a complete, partial, or no refresh of existing articles for your user. The options are: ALL_PUBLCATIONS, ONLY_NEWLY_ADDED_PUBLICATIONS, and FALSE. The default is FALSE.
+  6. Click execute.
+
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-Retrieval.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-Retrieval.gif)
 
 
 ### /reciter/feature-generator/by/uid 
