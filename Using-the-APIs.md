@@ -8,7 +8,7 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
   - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
   - [/reciter/identity/](#reciteridentity) - update identity information
 - [ReCiter controller](#reciter-controller)
-  - Retrieve suggested articles
+  - Retrieve candidate articles
     - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - retrieve candidate articles for a given user
   - View suggested articles
     - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
