@@ -6,7 +6,7 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
 - [Identity controller](#identity-controller)
   - [/reciter/find/identity/by/uid/](#reciterfindidentitybyuid) - retrieve identity info for a user
   - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
-  - [/reciter/identity/](#reciteridentity) - update identity information
+  - [/reciter/identity/](#reciteridentity) - update identity information using POST
 - [ReCiter controller](#reciter-controller)
   - Trigger lookup of candidate articles
     - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - trigger lookup of candidate articles for a given user
@@ -73,7 +73,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ### /reciter/identity/
 
-- **Purpose:** update identity information in DynamoDB 
+- **Purpose:** update identity information in DynamoDB using POST
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/addIdentityUsingPOST`
 - **Key parameters:** all fields in the Identity table
 - **Step-by-step instructions:**
