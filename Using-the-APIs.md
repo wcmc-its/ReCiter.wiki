@@ -20,6 +20,7 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
     - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
   - View / update Gold Standard
     - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
+    - 
 - [Additional APIs](#additional-apis) - the ReCiter APIs pair with PubMed and Scopus APIs
 
 
@@ -199,6 +200,14 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
   5. Click execute.
 
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-RetrieveGoldStandard.gif)
+
+
+
+### /reciter/goldstandard/ (POST)
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-UpdateGoldStandard.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-UpdateGoldStandard.gif)
+
+
+### /reciter/goldstandard/ (PUT)
 
 
 ## Additional APIs
