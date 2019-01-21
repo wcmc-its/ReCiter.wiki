@@ -1,4 +1,4 @@
-## Update identity information in the Identity table in DynamoDB using POST
+## Update identity information for single user using POST
 
 ```
   {
