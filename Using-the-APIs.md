@@ -8,8 +8,8 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
   - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids) - retrieve identity info for multiple users
   - [/reciter/identity/](#reciteridentity) - update identity information
 - [ReCiter controller](#reciter-controller)
-  - Retrieve candidate articles
-    - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - retrieve candidate articles for a given user
+  - Trigger lookup of candidate articles
+    - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - trigger lookup of candidate articles for a given user
   - View suggested articles
     - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
     - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
@@ -92,14 +92,14 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ### /reciter/retrieve/articles/by/uid
 
-- **Purpose:** Triggers lookup of candidate publications for a given user. This sets into motion the construction of a query for an individual (e.g., `Bales M[au]`), retrieves PubMed articles, and, if configured, retrieves matching Scopus articles.
+- **Purpose:** Triggers system lookup of candidate publications for a given user. This sets into motion the construction of a query for an individual (e.g., `Bales M[au]`), retrieves PubMed articles, and, if configured, retrieves matching Scopus articles. Articles are stored in DynamoDB and not output via the API interface.
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/re-citer-controller/retrieveArticlesByUidUsingGET`
 - **Key parameters:** The following options that can be passed in as parameters at runtime.
   - **uid** - unique institutional identifier associated with your target person; no default
   - **retrievalRefreshFlag**
     - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
     - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
-    - Option #3: "FALSE" does not do any new search
+    - Option #3: "FALSE" does not do any new search and is largely pointless.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/retrieve/articles/by/uid`
