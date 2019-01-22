@@ -1,6 +1,10 @@
- .
+In order to run ReCiter, users must be set up an import of records from PubMed using the PubMed Retrieval Tool. Scopus, on the other hand, is optional.
 
-## How Scopus affects accuracy
+## Configuring
+
+To set up Scopus, please see [these directions](https://github.com/wcmc-its/ReCiter-Scopus-Retrieval-Tool/blob/master/README.md#configuring) in the Scopus Retrieval Tool repository.
+
+## Effect on accuracy
 
 Use of Scopus, which depends on a standard license, is optional but helpful. In one experiment, we found that using Scopus data improved algorithm recall by approximately 5% and precision by 0.2%, when compared against using PubMed data alone.
 Using Scopus data tends to be more useful in cases where affiliation data is not present in the PubMed record or the full name of authors isn't indexed. This is more common in older papers. For that reason, Scopus may offer less of an advantage for more recently published papers.
