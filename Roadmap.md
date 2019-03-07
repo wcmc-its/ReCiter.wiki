@@ -14,7 +14,6 @@
   - Use synonyms as a utility function, moving it to the bootstrap level.
   - Explore and implement SQS / other solutions for dealing with concurrency
 - Standardize the way we clean names. Global sanization of all names rather than each attribute level.
-- Web of Science integration
 - Better documentation
 - Test and improve sameAs relationships between Scopus and PubMed
 - Create integration with other source systems
