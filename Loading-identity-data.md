@@ -31,3 +31,4 @@ aws.dynamodb.settings.file.import=false
 ```
 If this setting is set to true, ReCiter will look in DynamoDB, whether DynamoDB is configured locally or on Amazon Web Services.
 
+Obviously, in this case, you will need to develop a method for loading data into DynamoDB. At Weill Cornell Medicine, this is done with a Java-based institutional client, which updates identity data on a nightly basis.
