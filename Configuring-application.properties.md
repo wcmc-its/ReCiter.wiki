@@ -5,6 +5,7 @@ It may be easy to become overwhelmed by the sheer number of options in applicati
 Any changes you make to application.properties will only be used the next time you restart the application.
 
 - [Local database configuration](#local-database-configuration)
+- [Source of identity data](#source-of-identity-data)
 - [Select evidence parameters and scores](#select-evidence-parameters-and-scores)
   - [Affiliation evidence](#affiliation-evidence)
   - [Email evidence](#email-evidence)
@@ -16,6 +17,14 @@ Any changes you make to application.properties will only be used the next time y
 ## Local database configuration 
 
 You have the option to install the DynamoDB database on Amazon AWS or locally. The latter is free. If you install it locally, you need to set `aws.dynamoDb.local=false`. The remaining fields are invoked in your environment variables.
+
+## Source of identity data
+
+If this setting is set to true, ReCiter will look for an "identity.json" file in /src/main/resources/files.
+```
+aws.dynamodb.settings.file.import=true
+```
+If false, it will get identity data from the DynamoDB connection.
 
 
 ## Select evidence parameters and scores
