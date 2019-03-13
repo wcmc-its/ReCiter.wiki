@@ -26,7 +26,7 @@
 ## User interface application
 - [Bulk feedback view](https://github.com/wcmc-its/asms/issues/144)
 - Manually add publication
-- User can maintain disambiguation profile
+- User can maintain disambiguation profile ([API](https://github.com/wcmc-its/ReCiter/issues/320) and UI)
 - [Show top concepts associated with accepted papers](https://github.com/wcmc-its/asms/issues/177)
 
 ## Testing 
