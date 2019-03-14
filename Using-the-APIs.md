@@ -49,7 +49,9 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 - **Purpose:** retrieve identity information from the Identity table in DynamoDB for a single identity
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/findByUidUsingGET`
-- **Key parameters:** uid (primary identifier for the user)
+- **Key parameters:** 
+  - **uid** - primary identifier for the user
+  - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/find/identity/by/uid/`
@@ -64,7 +66,9 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 - **Purpose:** retrieve identity information from DynamoDB for a single identity
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/findByUidsUsingGET`
-- **Key parameters:** uids (primary identifier for the user) separated by comma
+- **Key parameters:** 
+  - **uid** - primary identifier for the user separated by comma
+  - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/find/identity/by/uid/`
@@ -122,6 +126,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
     - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
     - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
     - Option #3: "FALSE" does not do any new search and is largely pointless.
+  - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/retrieve/articles/by/uid`
@@ -151,6 +156,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
     - Option #1: "ALL_PUBLICATIONS" reruns the search returning all publications
     - Option #2: "ONLY_NEWLY_ADDED_PUBLICATIONS" runs the search but only for publications that returned since the last time the search has been run; this option was put in place to allow institutions to easily run ReCiter on a daily basis for thousands of users without having re-retrieve all the existing articles
     - Option #3: "FALSE" does not do any new search
+  - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/feature-generator/by/uid`
@@ -176,6 +182,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
   - **uid** - unique institutional identifier associated with your target person; no default
   - **totalStandardizedArticleScore** - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
   - **filterByFeedback** - allows you to specify articles by the type of feedback you have on record in the GoldStandard table; you have the option to return varying combinations of articles that are accepted, rejected, and/or null 
+  - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/article-retrieval/by/uid`
@@ -193,6 +200,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#retrieveGoldStandardByUidUsingGET`
 - **Key parameters:** 
   - **uid** - unique institutional identifier associated with your target person; no default
+  - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/goldstandard`
