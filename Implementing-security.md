@@ -32,8 +32,9 @@ If you are deploying to an AWS instance, [add the environment variable](https://
 
 ### 3. In Eclipse application
 - Open Eclipse
-- Right-click on Application.java found here: ReCiter-Scopus-Retrieval-Tool --> src/main/java --> reciter --> Application.java
-- Click on "Run As..." --> "Run Configurations..."- Click on "ReCiter-Scopus-Retrieval-Tool" in sidebar
+- Right-click on Application.java found here: ReCiter --> src/main/java --> reciter --> Application.java
+- Click on "Run As..." --> "Run Configurations..."
+- Click on "ReCiter" in sidebar
 - Click on "Environment" tab
 - Under variable, add "ADMIN_API_KEY" and create the API key.
 - Under variable, add "CONSUMER_API_KEY" and create the API key.
