@@ -26,7 +26,9 @@ The following steps describe how you can set up security. There are are several 
 - Enter `export ADMIN_API_KEY=[enter your API key here]`
 - Enter `export CONSUMER_API_KEY=[enter your API key here]`
 
-### 2. Enter as an environment variable in AWS itself. If you are deploying to an AWS instance, [add the environment variable](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environments-cfg-softwaresettings.html#environments-cfg-softwaresettings-console) in the Elastic Beanstalk configuration section.
+### 2. Enter as an environment variable in AWS itself. 
+
+If you are deploying to an AWS instance, [add the environment variable](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environments-cfg-softwaresettings.html#environments-cfg-softwaresettings-console) in the Elastic Beanstalk configuration section.
 
 ### 3. In Eclipse application
 - Open Eclipse
