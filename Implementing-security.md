@@ -22,15 +22,24 @@ By default, ReCiter has two roles:
 
 The following steps describe how you can set up security. There are are several options for setting the ADMIN_API_KEY key and CONSUMER_API_KEY. 
 
-### 1. Command line
+
+
+### 1. Enable security in application.properties
+
+In [application.properties](https://github.com/wcmc-its/ReCiter/blob/master/src/main/resources/application.properties), set the following to be true:
+```
+spring.security.enabled=true
+```
+
+### 2. Command line
 - Enter `export ADMIN_API_KEY=[enter your API key here]`
 - Enter `export CONSUMER_API_KEY=[enter your API key here]`
 
-### 2. Enter as an environment variable in AWS itself. 
+### 3. Enter as an environment variable in AWS itself. 
 
 If you are deploying to an AWS instance, [add the environment variable](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environments-cfg-softwaresettings.html#environments-cfg-softwaresettings-console) in the Elastic Beanstalk configuration section.
 
-### 3. In Eclipse application
+### 4. In Eclipse application
 - Open Eclipse
 - Right-click on Application.java found here: ReCiter --> src/main/java --> reciter --> Application.java
 - Click on "Run As..." --> "Run Configurations..."
