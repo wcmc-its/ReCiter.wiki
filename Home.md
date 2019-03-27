@@ -4,11 +4,6 @@ ReCiter rapidly and accurately identifies articles, including those at previous 
 
 ReCiter is freely available and open source.  
 
-- [Technical](#technical)
-  - [Technological stack](#technological-stack)
-  - [Code repositories](#code-repositories)
-  - [APIs](#apis)
-  - [Architecture](#architecture)
 - [Functionality](#functionality)
   - [Data sources](#data-sources)
   - [Algorithm](#algorithm)
@@ -20,50 +15,6 @@ ReCiter is freely available and open source.
 - [Follow up](#follow-up)
 - [Citing this work](#citing-this-work)
 - [License](#license)
-
-
-## Technical
-
-### Technological stack
-
-Key technologies include:
-- ReCiter stores data about researchers and publications in **DynamoDB**, which can be hosted on Amazon AWS on installed locally.
-- Its main computation logic is written in **Java**.
-- It employs the **Spring Framework**, a Java-based application framework designed to manage RESTful web services and server requests.
-- ReCiter uses **Swagger**, a toolset that provides a user interface with helpful cues for how to interact with the application's RESTful APIs. 
-
-You may choose to run ReCiter on either:
-- **A server** - ReCiter will run on Linux, Mac OS X, and Windows versions 7 and higher. A minimum of 4GB of RAM is required; 16GB of RAM are recommended. An Internet connection is required to download article data from scholarly databases.
-- **A local machine** - ReCiter's APIs may be run in a browser on any modern machine. The ReCiter server must be accessible to the local machine via a local area network or internet connection.
-
-
-
-### Code repositories
-
-To fully use ReCiter, you will need to install at least two GitHub-hosted code repositories, and three if you want to integrate with Scopus:
-- **[ReCiter](https://github.com/wcmc-its/ReCiter)** - the Java-based engine for suggesting publications; this one
-- **[Reciter PubMed Retrieval Tool](https://github.com/wcmc-its/ReCiter-PubMed-Retrieval-Tool)** - a REST API for retrieving PubMed articles from [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/). You can pass a PubMed query to the REST API and it will return list of PubMed article objects.
-- **[ReCiter Scopus Retrieval Tool](https://github.com/wcmc-its/ReCiter-Scopus-Retrieval-Tool)** - a REST API for retrieving Scopus articles.
-
-### APIs
-
-These APIs ship with the main ReCiter codebase:
-- Identity
-- GoldStandard
-- FeatureGenerator
-
-This API ships with the ReCiter PubMed retrieval codebase:
-- PubMedRetrieval
-
-This API ships with the ReCiter Scopus retrieval codebase:
-- ScopusRetrieval
-
-### Architecture
-
-![https://github.com/wcmc-its/ReCiter/blob/master/files/ArchitecturalDiagram.png](https://github.com/wcmc-its/ReCiter/blob/master/files/ArchitecturalDiagram.png)
-
-
-
 
 ## Functionality
 
