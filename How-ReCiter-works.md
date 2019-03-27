@@ -7,6 +7,7 @@
   - [Strict mode](#strict-mode)
   - [Limit by date](#Limit-by-date)
   - [Get complimentary data from Scopus (optional)](#Get-complimentary-data-from-Scopus-(optional))
+  - [Store data](#Store-data)
 - [Identify target author](#Identify-target-author)
 - [Create clusters](#Create-clusters)
   - [Tepid clustering](#Tepid-clustering)
@@ -110,7 +111,9 @@ If number of results returned for any one of these additional searches exceeds s
 If ONLY_NEWLY_ADDED_PUBLICATIONS was invoked, we limit the search by publications that were added to PubMed only since the last time a search was run.
 
 
-## Get complimentary data from Scopus (optional)
+
+
+### Get complimentary data from Scopus (optional)
 
 If Scopus is set up, we store Scopus records in the ScopusArticle table. As with articles stored in PubMedArticle, PMID is the primary key and these records exist indepedent of any person-specific data. For this reason, if PersonA and PersonB co-author a lot of papers, and you already have looked up PersonA's candidate papers, the lookup should not require creating additional records in ScopusArticle or PubMedArticle in cases where both authors have the same candidate articles.
 
@@ -124,7 +127,12 @@ Scopus does have its flaws including duplicates, but by getting only some compli
 
 In truth, we haven't fully explored using Scopus rather than Web of Science. One possibility for additional development is to set up ReCiter so that it works with Web of Science. We may be wrong, but it is not clear that Web of Science's organizational disambiguation is on par with Scopus's.
 
-For more, see [Scopus configuration]](XXXXX)
+For more, see [Scopus configuration](https://github.com/wcmc-its/ReCiter-Scopus-Retrieval-Tool)
+
+
+### Store data
+
+Retrieved articles are stored in DynamoDB. ReCiter will replace existing articles even if looked up one was retrieved a minute ago.
 
 
 ## Identify target author
