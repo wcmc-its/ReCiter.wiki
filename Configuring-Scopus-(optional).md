@@ -12,3 +12,7 @@ Using Scopus data tends to be more useful in cases where affiliation data is not
 So long as it's okay with your license, it would be possible to use alternatives to Scopus such as Web of Science. Of course, you would need to figure out how to parse these records, among other things.
 
 Note that Scopus is only used as a compliment to PubMed. In other words, ReCiter only uses identifiers (PMID, DOI) to find additional data (namely affiliation and full name) about a candidate article.
+
+## Coverage
+
+Weill Cornell has thus far retrieved 1.595 million articles. Of these, 1.491 million or 93%, match to an equivalent record in Scopus.
