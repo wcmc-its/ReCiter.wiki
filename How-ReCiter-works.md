@@ -143,6 +143,7 @@ We will now try to designate one author per article as our putative targetAuthor
 2. Retrieve all the names from identity.primaryName and identity.alternateName. 
 3. Of these, discard names that are less complete versions of other names, e.g. Mark T. Jones vs. Mark Jones.
 4. Do a series of checks between the names in the Identity table and those in the Article metadata in the hopes of finding one and only one matching author per article. If you have three distinct names in Identity, you're doing three different sets of checks for each candidate article. The checks go from more to less rigorous.
+5. If there are two matches (e.g., [this article](https://www.ncbi.nlm.nih.gov/pubmed/18767114) has two authors by the name of Yi Wang), ReCiter will designate the first match as a targetAuthor.
 
 In cases where a targetAuthor is identified, targetAuthor = TRUE. Else, it is set to FALSE.
 
