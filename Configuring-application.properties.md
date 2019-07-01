@@ -27,6 +27,17 @@ aws.dynamodb.settings.file.import=true
 If false, it will get identity data from the DynamoDB connection.
 
 
+
+
+## S3 file storage 
+
+The S3 bucket name needs to have a *globally* unique name. If it isn't unique, you'll get an error during the build. Consider naming it like "myInstitution-reciter-dynamodb".
+```
+aws.s3.dynamodb.bucketName=reciter-dynamodb
+```
+
+
+
 ## Select evidence parameters and scores
 
 Most of application.properties consists of attributes and scores. This section highlights which fields ReCiter user might want to look most closely at updating. 
