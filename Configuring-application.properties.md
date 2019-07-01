@@ -6,6 +6,7 @@ Any changes you make to application.properties will only be used the next time y
 
 - [Local database configuration](#local-database-configuration)
 - [Source of identity data](#source-of-identity-data)
+- [S3 file storage](#s3-file-storage)
 - [Select evidence parameters and scores](#select-evidence-parameters-and-scores)
   - [Affiliation evidence](#affiliation-evidence)
   - [Email evidence](#email-evidence)
