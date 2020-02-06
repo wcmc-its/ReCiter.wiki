@@ -1,1 +1,12 @@
-.
+ReCiter's accuracy is tied to institutions' ability to [load a range of identity data](https://github.com/wcmc-its/ReCiter/wiki/Loading-identity-data) into the Identity table. The benefit of collecting data from a variety of sources increases the likelihood you pull in data that is consistent with data that appears in a bibliographic record. 
+
+We generally advise against using bibliographic metadata itself as being a reliable source for identity data. In other words, don't harvest Prof. X's relationships by grabbing co-authors from her published papers. Everything included among the identity data must be explicitly asserted or inferred. (For example, see Graduation Year).
+
+This article offers some suggestions as to which organizational units may have these data.
+
+Type of data | Sources WCM uses
+--- | ---
+**Name** |  Any identity source system including Human Resources (HR) system, Office of Faculty Affairs (OFA) system, student management system, directory, clinical profile system, affiliated hospital system.... 
+**Email** | WCM imports the following types of emails from all of the systems listed above. This includes emails created by WCM, those from prior affiliations which OFA collects, personal emails, and inferred emails. WCM will infer the presence of an email even if it isn't explicitly defined by defining the domain in the application.properties file. WCM has some people who have up to 4 different emails in these sources.
+**Relationships** | This requires some institutional savvy. These are the systems WCM uses: grants management system (A and B have a co-investigator relationship if they are both listed on the same grant); student management/mentoring system (A and B can have a mentor or mentee relationship), HR system (A and B can have an "HR" type relationship if they are in the same HR org unit, excluding cases where there are more than 100 people in a single unit). In all of the above examples, WCM will add A as a relationship to B in B's profile, and vise versa.
+**Institutions** | WCM collects institutions from: OFA (has institutions of undergraduate and graduate degrees) and clinical profile system (has institutions where researchers did their internship or residency). Everyone automatically gets "Weill Cornell Medicine", "Weill Cornell Graduate School", and "Weill Cornell Medical College." Additionally, if someone is active in the affiliated hospital system, they get "NewYork-Presbyterian Hospital." 
