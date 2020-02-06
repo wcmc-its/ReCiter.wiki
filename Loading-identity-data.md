@@ -1,4 +1,4 @@
-Tracking down identity information can be challenging and involve a lot of institutional politics, but the more complete picture ReCiter has of an individual, the better its performance. The application supports several methods for importing identity data.
+Tracking down identity information can be challenging and involve a lot of institutional politics, but the more complete picture ReCiter has of an individual, the better its performance. The application supports several methods for importing identity data. See also [Getting Identity Data](https://github.com/wcmc-its/ReCiter/wiki/Getting-identity-data).
 
 ## Data model
 
