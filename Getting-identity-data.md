@@ -15,7 +15,7 @@ How do you get these data? First, see if you can figure out where these data liv
 
 When you know which data you want, one approach is to try to get all the data first, one system owner at a time. This risks getting a clear "no" on the record, and then the people who gave you that no may feel compelled to justify their totally sensible choice. For a different project, we at WCM got shot down pretty early, so I would recommend option 2.
 
-Another approach is to stand up the application and run ReCiter for a couple profiles, perhaps grabbing identity from an available CV or two. Run ReCiter for these individuals and then present the results via the Publication Manager interface to a higher up - someone who can champion this effort. Talk about how this effort solves specific problems and use cases - especially current awareness.
+Another approach is to stand up the application and run ReCiter for a couple profiles, perhaps grabbing identity from an available CV or two. Run ReCiter for these individuals and then present the Publication Manager interface to a higher up who can champion this effort. Show a sample report. (paa2013@med.cornell.edu can share.) Talk about how this effort solves specific problems and use cases - especially current awareness. This last use case is especially appealing to External Affairs and Office of the Research Dean.
 
 The goal of this meeting is to get your would be champion to admit that this initiative is, in fact, kickass. If the higher up agrees, s/he may ask, "What do you need to proceed?" Give them your data wishlist. 
 
