@@ -1,8 +1,28 @@
-ReCiter's accuracy is tied to institutions' ability to [load a range of identity data](https://github.com/wcmc-its/ReCiter/wiki/Loading-identity-data) into the Identity table. The benefit of collecting data from a variety of sources increases the likelihood you pull in data that is consistent with data that appears in a bibliographic record. The less of a track record someone has, the challenging they are to disambiguate. This is why a lot of disambiguation projects that limit themselves to long-lived principal investigators are making it easy on themselves.
+ReCiter's accuracy is tied to institutions' ability to [load a range of identity data](https://github.com/wcmc-its/ReCiter/wiki/Loading-identity-data) into the Identity table. This article offers some suggestions as to which organizational units may have these data.
 
-We generally advise against using bibliographic metadata itself as being a reliable source for identity data. In other words, don't harvest Prof. X's relationships by grabbing co-authors or her grant identifiers from her published papers. Everything included among the identity data must be explicitly asserted or inferred. (For example, see "Degree year"). This limits the likelihood of a spurious feedback loop. We are considering developing some machine learning technology that would pull out key attributes and ask for feedback from the user. For example, "Did Prof. X ever work at University of Michigan? Did Prof. X ever use abc123@gmail.com?"
+The benefit of collecting data from a variety of sources increases the likelihood you pull in data that is consistent with data that appears in a bibliographic record. The less of a track record someone has, the challenging they are to disambiguate. This is why a lot of disambiguation projects that limit themselves to long-lived principal investigators are making it easy on themselves.
 
-This article offers some suggestions as to which organizational units may have these data. All this requires some cooperation from owners of these systems and some sort of championing from someone in leadership.
+## Use institutional data
+
+We generally advise against using bibliographic metadata itself as a source for identity data. In other words, don't harvest Prof. X's relationships by grabbing co-authors or her grant identifiers from her published papers or from RePORTER. Everything included among the identity data must be explicitly asserted or inferrable on the institution side. This limits the likelihood of a spurious feedback loop. For example, it's entirely possible that you can pull a grant from RePORTER, but your target individual is not associated with that grant! ReCiter does leverage certain features such as grants for clustering, which itself affects the overall evidence score.
+
+As an aside, we are considering developing some machine learning technology that would pull out key attributes and ask for explicit feedback from the user. For example, "Did Prof. X ever work at University of Michigan? Did Prof. X ever use abc123@gmail.com?" That said, ReCiter should work at scale of thousands without the need for feedback from users.
+
+
+## Pitching this effort
+
+How do you get these data? First, see if you can figure out where these data live. Do a bit of scouting. Sometimes institutional reporting is an effective ally to this end, especially if you intimate that you would be happy to provide them with regular reports.
+
+When you know which data you want, one approach is to try to get all the data first, one system owner at a time. This risks getting a clear "no" on the record, and then the people who gave you that no may feel compelled to justify their totally sensible choice. For a different project, we at WCM got shot down pretty early, so I would recommend option 2.
+
+Another approach is to stand up the application and run ReCiter for a couple profiles, perhaps grabbing identity from an available CV or two. Run ReCiter for these individuals and then present the results via the Publication Manager interface to a higher up - someone who can champion this effort. Talk about how this effort solves specific problems and use cases - especially current awareness.
+
+The goal of this meeting is to get your would be champion to admit that this initiative is, in fact, kickass. If the higher up agrees, s/he may ask, "What do you need to proceed?" Give them your data wishlist. 
+
+When you talk to data owners, say that you don't want or need database access. All you need is a view, and these data can be restricted from public view as per their requirements.
+
+
+## Sources
 
 Type of data | Sources WCM uses
 --- | ---
