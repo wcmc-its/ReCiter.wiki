@@ -13,13 +13,13 @@ As an aside, the ReCiter dev team is considering developing some machine learnin
 
 How do you get these data? First, see if you can figure out where these data live. Do a bit of scouting. Sometimes institutional reporting is an effective ally to this end, especially if you intimate that you would be happy to provide them with regular reports.
 
-When you know which data you want, one approach is to try to get all the data first, one system owner at a time. This risks getting a clear "no" on the record, and then the people who gave you that no may feel compelled to justify their totally sensible choice. After all, your initiative isn't even up and running. For a different project, we at WCM got shot down pretty early, so I would recommend a second option.
+When you know which data you want, one approach is to try to get all the data first, one system owner at a time. This risks getting a clear "no" on the record, and then the people who gave you that no may feel compelled to justify their "totally sensible choice." After all, your initiative isn't even up and running. For a different project that involved collecting data, we at WCM got shot down pretty early, so I would recommend a second option.
 
-Another approach is to stand up the application and run ReCiter for a couple profiles, perhaps grabbing a full set of identity attributes from an available CV or two. Run ReCiter for these individuals and then present the Publication Manager interface and the results to a higher up who can champion this effort. Show a sample report. (paa2013@med.cornell.edu can share.) Use a stopwatch to show long it takes to disambiguate a given person. Talk about how this effort solves specific problems and use cases - especially current awareness. This last use case is especially appealing to External Affairs and Office of the Research Dean.
+Another approach is to stand up the application and run ReCiter for a couple profiles, perhaps grabbing a full set of identity attributes from an available CV or two. Run ReCiter for these individuals and then present the Publication Manager interface and the results to a higher up who can champion this effort. Show a sample report. (paa2013@med.cornell.edu can share.) Maybe use a stopwatch to show long it takes to disambiguate a given person. Talk about how this effort solves specific problems and use cases - especially current awareness. This last use case is especially appealing to External Affairs and Office of the Research Dean.
 
 The goal of this meeting is to get your would be champion to admit that this initiative is, in fact, highly valuable. If the higher up agrees, s/he may ask, "What do you need to proceed?" Share your data wishlist and ask for an introduction to the relevant data owners.
 
-When you talk to data owners, say that you don't want or need database access. All you need is a view, and these data can be restricted from public view as per their requirements.
+When you talk to data owners, say that you don't want or need full system access. All you need is a view, and these data can be restricted from public view as per their requirements.
 
 
 ## Sources
