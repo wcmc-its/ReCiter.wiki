@@ -1,6 +1,6 @@
 ReCiter's accuracy is tied to institutions' ability to [load a range of identity data](https://github.com/wcmc-its/ReCiter/wiki/Loading-identity-data) into the Identity table. This article offers some suggestions as to which offices and organizational units may have these data, and how one might go about getting it.
 
-The benefit of collecting data from a variety of sources increases the likelihood you pull in data that is consistent with data that appears in a bibliographic record. Seeing that a research spells their names three ways in four systems is a good thing. The less of a track record someone has, the more challenging they are to disambiguate. (Incidentally, this is why a lot of disambiguation projects that limit themselves to long-lived principal investigators are making it easy on themselves.)
+The benefit of collecting data from a variety of sources increases the likelihood you pull in data that is consistent with data that appears in a bibliographic record. Having evidence that a given researcher spells their name three ways in four systems is a good thing. The less of a track record someone has, the more challenging they are to disambiguate. (Incidentally, this is why some disambiguation projects that limit themselves to long-lived principal investigators are making it a bit easier on themselves.)
 
 ## Use institutional data
 
