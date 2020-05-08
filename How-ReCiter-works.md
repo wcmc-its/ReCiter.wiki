@@ -23,6 +23,7 @@
   - [Education year evidence](#Education-year-evidence)
   - [Person type evidence](#Person-type-evidence)
   - [Article count evidence](#Article-count-evidence)
+  - [Gender evidence](#Gender-evidence)
   - [Average clustering evidence](#Average-clustering-evidence)
 - [Map article to a standardized score](#Map-article-to-a-standardized-score)
 - [Compute accuracy](#Compute-accuracy)
@@ -648,6 +649,15 @@ Sample output:
 
 See more in [Issue 228](https://github.com/wcmc-its/ReCiter/issues/228).
 
+### Gender evidence
+
+There are a number of cases where ReCiter suggests articles for someone of the opposite gender. 
+
+We can take advantage of the fact that certain names are more often associated with a particular gender - especially in cases when the inferred gender of the name of our target person does not match the inferred name of the target author of our candidate article.
+
+Caveat: yes, gender is a social construct, but people named Richard tend to be male more often than not (according to the Social Security Administration, 99.6% of the time), and people named Susan tend to be female more often than not (99.8%). If a person of interest named Susan happens to be a male, ReCiter would not entirely fail to suggest a candidate article where the targetAuthor is "Susananne," It would merely slightly downweight that result as a possible match.
+
+See more in [Issue 357](https://github.com/wcmc-its/ReCiter/issues/357).
 
 
 ### Average clustering evidence
