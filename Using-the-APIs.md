@@ -17,7 +17,7 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
     - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - trigger lookup of candidate articles for a given user
   - View suggested articles
     - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence for individuals
-    - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbygroup) - full-featured API; returns suggestions and corresponding evidence for groups
+    - [/reciter/feature-generator/by/group](#reciterfeature-generatorbygroup) - full-featured API; returns only pending suggestions and corresponding evidence for groups of individuals
     - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
   - View / update Gold Standard
     - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
@@ -141,7 +141,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ### /reciter/feature-generator/by/uid 
 
-- **Purpose:** The `/reciter/feature-generator/by/uid` API is full-featured, intended for use by admins for testing accuracy of ReCiter or as a system-level integration with a user interface that displays evidence. It will optionally take into account any existing accepted or rejected articles to improve the accuracy of scoring.
+- **Purpose:** The `/reciter/feature-generator/by/uid` API is intended for use by admins to display pending publications for dozens or even hundreds of users in a single view, allowing for more efficient review of pending publications 
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#operations-re-citer-controller-runFeatureGeneratorUsingGET`
 - **Key parameters:** The following options that can be passed in as parameters at runtime.
   - **uid** - unique institutional identifier associated with your target person; no default
