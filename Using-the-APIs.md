@@ -16,7 +16,8 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
   - Trigger lookup of candidate articles
     - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - trigger lookup of candidate articles for a given user
   - View suggested articles
-    - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence
+    - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbyuid) - full-featured API; returns suggestions and corresponding evidence for individuals
+    - [/reciter/feature-generator/by/uid](#reciterfeature-generatorbygroup) - full-featured API; returns suggestions and corresponding evidence for groups
     - [/reciter/article-retrieval/by/uid](#reciterarticle-retrievalbyuid) - intended for departments and others who are interested in publishing publication data on public-facing webpages; does not include evidence
   - View / update Gold Standard
     - [/reciter/goldstandard/{uid}](#recitergoldstandarduid) - returns accepted and rejected PMIDs and audit log from GoldStandard table
@@ -172,6 +173,27 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-FeatureGenerator.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-FeatureGenerator.gif)
 
 
+### /reciter/feature-generator/by/group 
+
+- **Purpose:** The `/reciter/feature-generator/by/group` API is full-featured, intended for use by admins for returning pending suggestions for groups of individuals. (It does not return articles that have been accepted or rejected.) Note that if you attempt to return candidate publications for too many individuals, the API will timeout. We have found that the threshold is around ~500 people.
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#operations-re-citer-controller-retrieveBulkFeatureGeneratorUsingGET`
+- **Key parameters:** The following options that can be passed in as parameters at runtime.
+  - **totalStandardizedArticleScore** - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
+  - **maxArticlesPerPerson** - allows you to specify the maximum number of pending articles returned per person 
+  - **personType** - only return publications in cases where a scholar has one of any specified person types (e.g, faculty, student)
+  - **organizationalAffiliation** - only return publications in cases where a scholar has one of any specified organizational affiliation (e.g., "Weill Cornell Medicine") 
+  - **departmentalAffiliation** - only return publications in cases where a scholar has one of any specified departmental affiliations (e.g., "Pediatrics") 
+- **Step-by-step instructions:**
+  1. Go to the Swagger interface for ReCiter.
+  2. Go to `/reciter/feature-generator/by/group`
+  3. Click "Try it out."
+  4. Optional: filter by personType, organizationalAffiliation, and/or departmentalAffiliation.
+  5. Specify the maxArticlesPerPerson.
+  6. Specify the totalStandardizedArticleScore threshold.
+  7. Input the API key.
+  8. Click execute.
+
+![https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-FeatureGeneratorBulk.gif](https://github.com/wcmc-its/ReCiter/blob/master/files/ReCiter-FeatureGeneratorBulk.gif)
 
 
 ### /reciter/article-retrieval/by/uid
