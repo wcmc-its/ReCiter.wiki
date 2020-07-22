@@ -175,14 +175,14 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 
 ### /reciter/feature-generator/by/group 
 
-- **Purpose:** The `/reciter/feature-generator/by/group` API is full-featured, intended for use by admins for returning pending suggestions for groups of individuals. (It does not return articles that have been accepted or rejected.) Note that if you attempt to return candidate publications for too many individuals, the API will timeout. We have found that the threshold is around ~500 people.
+- **Purpose:** The `/reciter/feature-generator/by/group` API is full-featured, intended for use by admins for returning pending suggestions for groups of individuals and displaying these results in a user interface that a librarian or department administrator can review. (It does not return articles that have been accepted or rejected.) Note that if you attempt to return candidate publications for too many individuals, the API may timeout. We have found that this threshold is around ~500 people.
 - **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#operations-re-citer-controller-retrieveBulkFeatureGeneratorUsingGET`
 - **Key parameters:** The following options that can be passed in as parameters at runtime.
   - **totalStandardizedArticleScore** - final standardized score on a scale of 1-10 for each candidate article for your target author; a score of 5 would only return articles that had a score of 5 or greater; the raw score (totalArticleScoreNonStandardized) is mapped to this score using the thresholds defined in the standardizedScoreMapping parameter in application.properties. If you do not select a score, the system defaults to only suggest articles that have a standardized score of greater than or equal to totalArticleScore-standardized-default.
   - **maxArticlesPerPerson** - allows you to specify the maximum number of pending articles returned per person 
+  - **departmentalAffiliation** - only return publications in cases where a scholar has one of any specified departmental affiliations (e.g., "Pediatrics"); note that the admin can select multiple items of the same type, e.g., "Infectious Diseases", "Medicine", "Pediatrics"
   - **personType** - only return publications in cases where a scholar has one of any specified person types (e.g, faculty, student)
   - **organizationalAffiliation** - only return publications in cases where a scholar has one of any specified organizational affiliation (e.g., "Weill Cornell Medicine") 
-  - **departmentalAffiliation** - only return publications in cases where a scholar has one of any specified departmental affiliations (e.g., "Pediatrics") 
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
   2. Go to `/reciter/feature-generator/by/group`
