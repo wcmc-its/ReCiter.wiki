@@ -49,7 +49,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ### /reciter/find/identity/by/uid/
 
 - **Purpose:** retrieve identity information from the Identity table in DynamoDB for a single identity
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/findByUidUsingGET`
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui/#/identity-controller/findByUidUsingGET`
 - **Key parameters:** 
   - **uid** - primary identifier for the user
   - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
@@ -66,7 +66,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ### /reciter/find/identity/by/uids/
 
 - **Purpose:** retrieve identity information from DynamoDB for a single identity
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/findByUidsUsingGET`
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui/#/identity-controller/findByUidsUsingGET`
 - **Key parameters:** 
   - **uid** - primary identifier for the user separated by comma
   - **fields** - API supports the [Squiggly filtering syntax](https://github.com/bohnman/squiggly-java), e.g., `reCiterArticleFeatures.pmid,reCiterArticleFeatures.userAssertion`, `reCiterArticleFeatures[userAssertion]`, etc.
@@ -86,7 +86,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ### /reciter/identity/
 
 - **Purpose:** update identity information in the Identity table in DynamoDB using POST
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/identity-controller/addIdentityUsingPOST`
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui/#/identity-controller/addIdentityUsingPOST`
 - **Key parameters:** all fields in the Identity table
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
@@ -120,7 +120,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ### /reciter/retrieve/articles/by/uid
 
 - **Purpose:** Triggers system lookup of candidate publications for a given user. This sets into motion the construction of a query for an individual (e.g., `Bales M[au]`), retrieves PubMed articles, and, if configured, retrieves matching Scopus articles. Articles are stored in DynamoDB and not output via the API interface.
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/re-citer-controller/retrieveArticlesByUidUsingGET`
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui/#/re-citer-controller/retrieveArticlesByUidUsingGET`
 - **Key parameters:** The following options that can be passed in as parameters at runtime.
   - **uid** - unique institutional identifier associated with your target person; no default
   - **retrievalRefreshFlag**
@@ -258,7 +258,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ### /reciter/goldstandard/ (PUT)
 
 - **Purpose:** update accepted and rejected PMIDs and audit log in the GoldStandard table in DynamoDB for multiple users
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#/re-citer-controller/updateGoldStandardUsingPUT`
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui/#/re-citer-controller/updateGoldStandardUsingPUT`
 - **Key parameters:** 
   - **goldStandardUpdateFlag**
     - UPDATE - adds to existing data
