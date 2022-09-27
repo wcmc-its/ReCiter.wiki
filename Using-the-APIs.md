@@ -8,12 +8,12 @@ Most experienced developers will choose to interact with ReCiter's APIs through 
     - [/reciter/find/identity/by/uid/](#reciterfindidentitybyuid)
   - Retrieve identity info for multiple users
     - [/reciter/find/identity/by/uids/](#reciterfindidentitybyuids)
+  - Retrieve all identities from Identity table
+    - [/reciter/find/all/identity](#reciterfindallidentity)
   - Update identity information for a single user using POST
     - [/reciter/identity/](#reciteridentity)
   - Update identity information for multiple users using PUT
     - [/reciter/save/identities/](#recitersaveidentities)
-  - Get all identity from Identity table
-    - [/reciter/find/all/identity](#reciterfindallidentity)
 - [ReCiter controller](#reciter-controller)
   - Trigger lookup of candidate articles
     - [/reciter/retrieve/articles/by/uid](#reciterretrievearticlesbyuid) - trigger lookup of candidate articles for a given user
@@ -119,7 +119,7 @@ The following APIs come with the [main ReCiter codebase](https://github.com/wcmc
 ### /reciter/find/all/identity
 
 - **Purpose:** get all identities in the Identity table in DynamoDB for multiple users
-- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#identity-controller/findAllUsingGET
+- **URL:** `https://[application-subdomain].[Amazon-region].elasticbeanstalk.com/swagger-ui.html#identity-controller/findAllUsingGET`
 - **Key parameters:** all users in the Identity table
 - **Step-by-step instructions:**
   1. Go to the Swagger interface for ReCiter.
